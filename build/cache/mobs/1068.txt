@@ -1,0 +1,53 @@
+===== #1068
+← Monstros
+Hidra
+#1068 · HYDRA
+Água 2 Planta Pequeno
+Nível
+14
+HP
+660
+Ataque
+22
+Defesa
+0
+EXP base
+59
+EXP classe
+40
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tentáculo Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Carne Curativo 100.00%
+Emveretarcon Diversos 5.00%
+Detrimindexta Diversos 4.00%
+Panaceia Curativo 1.00%
+Carta Hidra Carta 0.20%
+Onde encontrar
+12 mapas · 334 ao mesmo tempo
+treasure01 ×71
+iz_dun02 ×40
+iz_dun03 ×40
+pay_dun02 ×31
+beach_dun3 ×30
+iz_dun01 ×30
+iz_dun04 ×18
+treasure02 ×18
+pay_dun03 ×17
+iz_dun00 ×15
+ama_fild01 ×14
+beach_dun2 ×10

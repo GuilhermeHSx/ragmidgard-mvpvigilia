@@ -1,0 +1,44 @@
+===== #1301
+← Monstros
+Am Mut
+#1301 · AM_MUT
+Sombrio 1 Demônio Pequeno
+Nível
+61
+HP
+12.099
+Ataque
+1040
+Defesa
+50
+EXP base
+7.709
+EXP classe
+2.690
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre de Dokebi Diversos 100.00%
+Minério de Elunium Diversos 50.00%
+Bolinha de Gude Diversos 50.00%
+Ouro Diversos 1.00%
+Maça Espada [1] Arma 0.60%
+Auréola Armadura 0.20%
+Velho Álbum de Cartas Consumível 0.20%
+Carta Am Mut Carta 0.20%
+Onde encontrar
+2 mapas · 21 ao mesmo tempo
+gld_dun01 ×20
+pay_dun04 ×1

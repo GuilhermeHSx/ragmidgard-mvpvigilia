@@ -1,0 +1,44 @@
+===== #1169
+← Monstros
+Esqueleto Operário
+#1169 · SKEL_WORKER
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+30
+HP
+2.872
+Ataque
+242
+Defesa
+0
+EXP base
+397
+EXP classe
+240
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lampião Diversos 100.00%
+Minério de Ferro Diversos 100.00%
+Ferro Diversos 80.00%
+Carvão Diversos 40.00%
+Aço Diversos 20.00%
+Minério de Elunium Diversos 18.00%
+Capacete de Segurança Armadura 0.40%
+Carta Esqueleto Operário Carta 0.20%
+Onde encontrar
+2 mapas · 90 ao mesmo tempo
+mjo_dun03 ×70
+mjo_dun02 ×20

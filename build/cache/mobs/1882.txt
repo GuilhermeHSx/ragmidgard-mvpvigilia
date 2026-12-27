@@ -1,0 +1,43 @@
+===== #1882
+← Monstros
+Baba-Yaga
+#1882 · VAVAYAGA
+Água 1 Demihuman Médio
+Nível
+49
+HP
+7.444
+Ataque
+255
+Defesa
+4
+EXP base
+2.583
+EXP classe
+2.583
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pergaminho Antigo Diversos 100.00%
+Pilão Yaga Diversos 100.00%
+Pedaço de Bolo Curativo 100.00%
+Leite Curativo 100.00%
+Pão Curativo 100.00%
+Pílula Diversos 30.00%
+Liberação da Sabedoria Arma 2.00%
+Onde encontrar
+2 mapas · 80 ao mesmo tempo
+mosk_dun03 ×60
+mosk_dun02 ×20

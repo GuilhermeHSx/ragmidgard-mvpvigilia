@@ -1,0 +1,47 @@
+===== #1373
+← Monstros
+Senhor dos Mortos
+#1373 · LORD_OF_DEATH
+[dica: MVP] Sombrio 3 Demônio Grande
+Nível
+94
+HP
+603.383
+Ataque
+3430
+Defesa
+77
+EXP base
+131.343
+EXP classe
+43.345
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedaço de Escudo Colossal Diversos 100.00%
+Rondel Arma 1.00%
+Lâmina de Lança Colossal Diversos 1.00%
+Bardiche [1] Arma 0.50%
+Anel [1] Armadura 0.20%
+Taco Arma 0.20%
+Machado de Combate [1] Arma 0.10%
+Carta Senhor dos Mortos Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Diamante de 3 quilates 33.33%
+Velha Caixa Roxa 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

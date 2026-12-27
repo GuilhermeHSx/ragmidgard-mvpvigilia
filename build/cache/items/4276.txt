@@ -1,0 +1,32 @@
+===== #4276
+Carta Senhor dos Mortos
+#4276 · Lord_Of_Death_Card · Right_Hand
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus3 bAddEff,Eff_Stun,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Curse,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Silence,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Poison,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Bleeding,500,ATF_SHORT;
+bonus2 bComaClass,Class_Normal,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor dos Mortos [dica: MVP] Nv 94 0.01%
+Como aparece no jogo
+Carta Senhor dos Mortos
+Carta
+Efeito neste servidor
+bonus3 bAddEff,Eff_Stun,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Curse,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Silence,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Poison,500,ATF_SHORT;
+bonus3 bAddEff,Eff_Bleeding,500,ATF_SHORT;
+bonus2 bComaClass,Class_Normal,1;
+Peso: 1.0 Compra: 20z #4276

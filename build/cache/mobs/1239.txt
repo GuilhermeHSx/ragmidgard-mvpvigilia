@@ -1,0 +1,42 @@
+===== #1239
+← Monstros
+Deniro
+#1239 · META_DENIRO
+Terra 1 Inseto Pequeno
+Nível
+19
+HP
+760
+Ataque
+68
+Defesa
+15
+EXP base
+135
+EXP classe
+85
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Verme Diversos 100.00%
+Garleta Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Minério de Ferro Diversos 90.00%
+Sangue Escarlate Diversos 9.00%
+Minério de Elunium Diversos 6.80%
+Poeira Estelar Diversos 1.60%
+Carta Andre Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,842 @@
+{
+ "_sobre": "Troca do Erundek (Batalha Campal). Preços e emblemas: wiki do Midgard (wiki/batalha-campal); quais armas são de Bravura e quais Valorosas: Erundek oficial do rAthena. Os itens saem sem Bônus Aleatório.",
+ "items": [
+  {
+   "id": 13036,
+   "name": "Damascus Mercenária A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 13037,
+   "name": "Damascus Mercenária B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 13411,
+   "name": "Lâmina Gladiadora B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 13410,
+   "name": "Lâmina Gladiadora A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1183,
+   "name": "Katzbalger de Assalto A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1184,
+   "name": "Katzbalger de Assalto B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1425,
+   "name": "Lança de Assalto",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1482,
+   "name": "Lança de Assalto de Duas Mãos",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1632,
+   "name": "Varinha Mágica do Feiticeiro",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1633,
+   "name": "Varinha de Batalha do Feiticeiro",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1634,
+   "name": "Varinha da Recuperação Forte",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1635,
+   "name": "Varinha da Recuperação Rápida",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1543,
+   "name": "Maça de Campo de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1542,
+   "name": "Maça de Campo de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1380,
+   "name": "Machado de Batalha Insana B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1379,
+   "name": "Machado de Batalha Insana A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 13305,
+   "name": "Shuriken Huuma Frontal A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 13306,
+   "name": "Shuriken Huuma Frontal B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1739,
+   "name": "Besta de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1738,
+   "name": "Besta de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1279,
+   "name": "Katar da Carnificina A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1280,
+   "name": "Katar da Carnificina B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1924,
+   "name": "Guitarra de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1923,
+   "name": "Guitarra de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1978,
+   "name": "Serpente de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1977,
+   "name": "Serpente de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1574,
+   "name": "Livro de Estratégia de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1575,
+   "name": "Livro de Estratégia de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 1824,
+   "name": "Punho de Batalha B",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 1823,
+   "name": "Punho de Batalha A",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 13108,
+   "name": "Revólver do Soldado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 13171,
+   "name": "Rifle do Soldado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 13172,
+   "name": "Metralhadora Gatling do Soldado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Bravura",
+   "group": "Armas de Bravura"
+  },
+  {
+   "id": 13173,
+   "name": "Espingarda do Soldado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 13174,
+   "name": "Lança-Granadas do Soldado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 100,
+   "emblem": "Valor",
+   "group": "Armas Valorosas"
+  },
+  {
+   "id": 2376,
+   "name": "Armadura de Assalto [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2377,
+   "name": "Armadura de Elite [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2378,
+   "name": "Manto do Mercenário [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2379,
+   "name": "Manto de Batalha do Feiticeiro [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2380,
+   "name": "Manto do Médico [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2381,
+   "name": "Túnica do Arqueiro de Elite [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2382,
+   "name": "Túnica do Artilheiro de Elite [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 80,
+   "emblem": "Bravura ou Valor",
+   "group": "Armaduras de batalha"
+  },
+  {
+   "id": 2538,
+   "name": "Manteau do Capitão [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2539,
+   "name": "Manteau do Comandante [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2540,
+   "name": "Manteau do Xerife [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2435,
+   "name": "Grevas de Batalha [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2436,
+   "name": "Botas de Combate [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2437,
+   "name": "Botas de Batalha [1]",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 50,
+   "emblem": "Bravura ou Valor",
+   "group": "Manteaus e calçados de batalha"
+  },
+  {
+   "id": 2720,
+   "name": "Medalha de Honra (Espadachim)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2721,
+   "name": "Medalha de Honra (Gatuno)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2722,
+   "name": "Medalha de Honra (Noviço)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2723,
+   "name": "Medalha de Honra (Mago)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2724,
+   "name": "Medalha de Honra (Arqueiro)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2725,
+   "name": "Medalha de Honra (Mercador)",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 2733,
+   "name": "Estrela de Xerife",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 500,
+   "emblem": "Bravura ou Valor",
+   "group": "Medalhas de Honra"
+  },
+  {
+   "id": 1187,
+   "name": "Claymore Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1281,
+   "name": "Rugido Sangrento Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1282,
+   "name": "Jamadhar Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1310,
+   "name": "Retalhador Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1382,
+   "name": "Machado de Duas Mãos Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1426,
+   "name": "Lança Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1486,
+   "name": "Lança de Duas Mãos Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1546,
+   "name": "Maça de Guerra Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1576,
+   "name": "Tábula Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1577,
+   "name": "Livro do Apocalipse Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1640,
+   "name": "Cetro Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1641,
+   "name": "Varinha Gloriosa de Cura",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1743,
+   "name": "Arco de Caça Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1826,
+   "name": "Garra Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1827,
+   "name": "Punho Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1927,
+   "name": "Guitarra Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 1981,
+   "name": "Chicote Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 2002,
+   "name": "Cajado Glorioso da Destruição",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13042,
+   "name": "Gladius Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13110,
+   "name": "Pistola Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13176,
+   "name": "Rifle Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13177,
+   "name": "Metralhadora Gatling Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13178,
+   "name": "Espingarda Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13179,
+   "name": "Lança-Granadas Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13307,
+   "name": "Shuriken Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13416,
+   "name": "Flamberge Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13417,
+   "name": "Florete Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 13418,
+   "name": "Vingadora Sagrada Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 2000,
+   "emblem": "Guerra",
+   "group": "Armas Gloriosas"
+  },
+  {
+   "id": 2394,
+   "name": "Túnica Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 840,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2395,
+   "name": "Túnica Gloriosa Industrializada",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 120,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2396,
+   "name": "Túnica Gloriosa Barata",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 15,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2444,
+   "name": "Sapatos Gloriosos",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 580,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2445,
+   "name": "Sapatos Gloriosos Industrializados",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 70,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2446,
+   "name": "Sapatos Gloriosos Baratos",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 10,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2549,
+   "name": "Sobrepeliz Gloriosa",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 630,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2772,
+   "name": "Anel Glorioso",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 1200,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2773,
+   "name": "Anel Glorioso Industrializado",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 200,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  },
+  {
+   "id": 2774,
+   "name": "Anel Glorioso Barato",
+   "npc": "Erundek",
+   "where": "Prontera 109, 190",
+   "price": 30,
+   "emblem": "Guerra",
+   "group": "Equipamentos Gloriosos"
+  }
+ ]
+}

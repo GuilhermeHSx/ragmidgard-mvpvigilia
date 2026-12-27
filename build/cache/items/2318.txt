@@ -1,0 +1,36 @@
+===== #2318
+Vestimental Nobre [1]
+#2318 · Clothes_Of_The_Lord · Armor
+Armadura Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Defesa
+8
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus bMdef,5;
+bonus bInt,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mestre Ferreiro Howard [dica: MVP] Nv 99 100.00%
+Cavaleiro do Abismo Nv 79 0.20%
+Howard Alt-Eisen Nv 83 0.20%
+Baú do Tesouro Miniboss Nv 99 0.10%
+Como aparece no jogo
+Vestimental Nobre [1]
+Armadura
+Defesa: 8
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bMdef,5;
+bonus bInt,1;
+Classes: Alchemist, Blacksmith, Merchant
+Peso: 250.0 Compra: 20z #2318

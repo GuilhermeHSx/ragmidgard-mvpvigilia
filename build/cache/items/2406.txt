@@ -1,0 +1,33 @@
+===== #2406
+Botas [1]
+#2406 · Boots_ · Shoes
+Armadura Refinável
+Peso
+60.0
+Compra
+18.000z
+Venda
+—
+Defesa
+4
+Slots
+1
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ungoliant Nv 69 100.00%
+Egnigem Cenia [dica: MVP] Nv 79 100.00%
+Baú do Tesouro Miniboss Nv 99 2.73%
+Verme Ancião Nv 67 1.80%
+Larva de Centopeia Nv 80 1.80%
+Argiope Nv 41 1.00%
+Hodremlin Nv 61 0.40%
+Yao Jun Nv 56 0.20%
+Gremlin Nv 53 0.20%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Cavaleiro Tempestuoso Nv 77 16.67%
+Como aparece no jogo
+Botas [1]
+Armadura
+Defesa: 4
+Peso: 60.0 Compra: 18.000z #2406

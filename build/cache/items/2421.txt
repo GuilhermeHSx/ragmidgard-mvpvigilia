@@ -1,0 +1,39 @@
+===== #2421
+Sapatos das Valquírias [1]
+#2421 · Valkyrie_Shoes · Shoes
+Armadura Refinável
+Peso
+50.0
+Compra
+—
+Venda
+—
+Defesa
+4
+Slots
+1
+Nível mínimo
+1
+Efeito neste servidor
+bonus bUnbreakableShoes;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus bMaxHP,(BaseLevel*5);
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus bMaxSP,(JobLevel*2);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Valquíria Randgris [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Sapatos das Valquírias [1]
+Armadura
+Defesa: 4
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bUnbreakableShoes;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus bMaxHP,(BaseLevel*5);
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus bMaxSP,(JobLevel*2);
+Classes: All, Novice, SuperNovice
+Peso: 50.0 #2421

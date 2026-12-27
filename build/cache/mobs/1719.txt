@@ -1,0 +1,48 @@
+===== #1719
+← Monstros
+Detardeurus
+#1719 · DETALE
+[dica: MVP] Sombrio 3 Dragão Grande
+Nível
+90
+HP
+960.000
+Ataque
+4560
+Defesa
+66
+EXP base
+291.850
+EXP classe
+123.304
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arca de Tesouro Diversos 100.00%
+Escama de Dragão de Fogo Diversos 100.00%
+Coquetel do Dragão Curativo 100.00%
+Coroa Adornada Armadura 50.00%
+Bardiche [1] Arma 10.00%
+Bracelete de Morpheus Armadura 5.00%
+Anel de Morpheus Armadura 5.00%
+Carta Detardeurus Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+abyss_03 ×1

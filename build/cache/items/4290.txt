@@ -1,0 +1,24 @@
+===== #4290
+Carta Gato de Nove Caudas
+#4290 · Cat_O_Nine_Tail_Card · Shoes
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bMdef,3;
+bonus bMagicDamageReturn,5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gato de Nove Caudas Miniboss Nv 76 0.01%
+Como aparece no jogo
+Carta Gato de Nove Caudas
+Carta
+Efeito neste servidor
+bonus bMdef,3;
+bonus bMagicDamageReturn,5;
+Peso: 1.0 Compra: 20z #4290

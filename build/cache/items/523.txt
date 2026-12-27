@@ -1,0 +1,23 @@
+===== #523
+Água Benta
+#523 · Holy_Water
+Curativo
+Peso
+3.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+sc_end SC_Curse;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bispo Decadente [dica: MVP] Nv 80 100.00%
+Tritão Nv 53 60.00%
+Como aparece no jogo
+Água Benta
+Curativo
+Efeito neste servidor
+sc_end SC_Curse;
+Peso: 3.0 Compra: 20z #523

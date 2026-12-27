@@ -1,0 +1,37 @@
+===== #1844
+← Monstros
+Isis
+#1844 · G_ISIS_
+Miniboss Sombrio 1 Demônio Grande
+Nível
+47
+HP
+25
+Ataque
+423
+Defesa
+100
+EXP base
+1
+EXP classe
+1
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Moeda de Ouro Diversos 100.00%
+Líquido Verde Curativo 80.00%
+Baú de Tesouro Diversos 5.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

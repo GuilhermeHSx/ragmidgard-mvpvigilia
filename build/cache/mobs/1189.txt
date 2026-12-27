@@ -1,0 +1,45 @@
+===== #1189
+← Monstros
+Orc Arqueiro
+#1189 · ORC_ARCHER
+Terra 1 Demihuman Médio
+Nível
+49
+HP
+7.440
+Ataque
+310
+Defesa
+10
+EXP base
+1.729
+EXP classe
+1.787
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Presa Diversos 100.00%
+Flecha de Aço Munição 100.00%
+Flecha de Pedra Munição 100.00%
+Flecha de Vento Munição 100.00%
+Erva Vermelha Curativo 100.00%
+Erva Branca Curativo 100.00%
+Arco de Orc Arma 0.40%
+Carta Orc Arqueiro Carta 0.20%
+Onde encontrar
+3 mapas · 55 ao mesmo tempo
+gef_fild14 ×30
+alde_dun02 ×20
+orcsdun02 ×5

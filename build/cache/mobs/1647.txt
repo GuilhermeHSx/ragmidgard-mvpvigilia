@@ -1,0 +1,47 @@
+===== #1647
+← Monstros
+Algoz Eremes
+#1647 · B_EREMES
+[dica: MVP] Veneno 4 Demihuman Médio
+Nível
+99
+HP
+1.411.230
+Ataque
+4189
+Defesa
+37
+EXP base
+4.083.400
+EXP classe
+1.592.380
+Dano que recebe por elemento
+Veneno 4
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 0%
+Sagrado 125%
+Sombrio -25%
+Fantasma 25%
+Morto-Vivo -25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Walgwanggum Arma 100.00%
+Jaqueta Brilhante [1] Armadura 100.00%
+Adaga Exorcista Arma 100.00%
+Adaga do Algoz Arma 100.00%
+Rugido Sangrento Arma 100.00%
+Ginnungagap Arma 100.00%
+Rondel Arma 20.00%
+Carta Algoz Eremes Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

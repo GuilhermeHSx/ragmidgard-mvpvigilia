@@ -1,0 +1,49 @@
+===== #1048
+← Monstros
+Ovo de Besouro-Ladrão
+#1048 · THIEF_BUG_EGG
+Sombrio 1 Inseto Pequeno
+Nível
+4
+HP
+48
+Ataque
+13
+Defesa
+20
+EXP base
+8
+EXP classe
+4
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crisálida Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Fracon Diversos 60.00%
+Minério de Ferro Diversos 50.00%
+Gema Vermelha Diversos 20.00%
+Concha Preta Diversos 2.00%
+Vembrassa [1] Armadura 0.40%
+Carta Ovo de Besouro-Ladrão Carta 0.20%
+Onde encontrar
+7 mapas · 163 ao mesmo tempo
+prt_sewb1 ×80
+prt_sewb2 ×20
+prt_fild05 ×20
+prt_fild06 ×20
+prt_sewb3 ×10
+prt_sewb4 ×10
+ein_fild09 ×3

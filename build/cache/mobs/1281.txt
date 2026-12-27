@@ -1,0 +1,44 @@
+===== #1281
+← Monstros
+Minhoca Sage
+#1281 · SAGEWORM
+Neutro 3 Bruto Pequeno
+Nível
+43
+HP
+3.850
+Ataque
+120
+Defesa
+0
+EXP base
+1.155
+EXP classe
+1.320
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Página Deteriorada Diversos 100.00%
+Pele de Minhoca Diversos 100.00%
+Lanças de Fogo Nível 5 Consumível 20.00%
+Lanças de Gelo Nível 5 Consumível 20.00%
+Poção Azul Curativo 8.00%
+Luva de Bibliotecário [1] Armadura 1.00%
+Capelo Armadura 0.20%
+Carta Verme Sábio Carta 0.20%
+Onde encontrar
+2 mapas · 24 ao mesmo tempo
+gl_in01 ×14
+gl_cas01 ×10

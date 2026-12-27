@@ -1,0 +1,44 @@
+===== #1149
+← Monstros
+Minoroso
+#1149 · MINOROUS
+Fogo 2 Bruto Grande
+Nível
+52
+HP
+7.431
+Ataque
+590
+Defesa
+15
+EXP base
+2.750
+EXP classe
+1.379
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Argola Diversos 100.00%
+Batata Doce Curativo 100.00%
+Limão Curativo 60.00%
+Machado [3] Arma 40.00%
+Minério de Oridecon Diversos 39.20%
+Martelo de Ferreiro Diversos 2.00%
+Machado de Duas Mãos [2] Arma 0.40%
+Carta Minorous Carta 0.20%
+Onde encontrar
+2 mapas · 110 ao mesmo tempo
+moc_pryd05 ×60
+in_sphinx4 ×50

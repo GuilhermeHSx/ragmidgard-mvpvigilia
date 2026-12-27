@@ -1,0 +1,35 @@
+===== #1806
+← Monstros
+Algoz Eremes
+#1806 · B_EREMES_
+Miniboss Veneno 4 Demihuman Médio
+Nível
+99
+HP
+1.411.230
+Ataque
+4189
+Defesa
+37
+EXP base
+4.083.400
+EXP classe
+1.592.380
+Dano que recebe por elemento
+Veneno 4
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 0%
+Sagrado 125%
+Sombrio -25%
+Fantasma 25%
+Morto-Vivo -25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mente Maligna Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,46 @@
+===== #1026
+← Monstros
+Munak
+#1026 · MUNAK
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+30
+HP
+2.872
+Ataque
+150
+Defesa
+0
+EXP base
+601
+EXP classe
+318
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Trança Diversos 100.00%
+Túnica Armadura 20.00%
+Amuleto Consumível 4.00%
+Sem Destinatário Consumível 4.00%
+Sapatos [1] Armadura 3.00%
+Diário de Menina [1] Arma 1.00%
+Chapéu de Munak Armadura 0.40%
+Indumentária Ninja Armadura 0.20%
+Carta Munak Carta 0.20%
+Onde encontrar
+3 mapas · 68 ao mesmo tempo
+pay_dun02 ×40
+lou_dun02 ×25
+pay_dun03 ×3

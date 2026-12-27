@@ -1,0 +1,47 @@
+===== #1874
+← Monstros
+Belzebu
+#1874 · BEELZEBUB_
+[dica: MVP] Fantasma 4 Demônio Grande
+Nível
+98
+HP
+6.666.666
+Ataque
+10000
+Defesa
+40
+EXP base
+6.666.666
+EXP classe
+6.666.666
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coroa Quebrada Diversos 100.00%
+Chifres de Bisão [1] Armadura 100.00%
+Elunium Diversos 100.00%
+Boneco de Chonchon Diversos 100.00%
+Sapatos Divergentes Armadura 7.00%
+Death Note [2] Arma 7.00%
+Bastão da Destruição [1] Arma 7.00%
+Carta Belzebu Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Fruto de Yggdrasil 33.33%
+Caixa do Ressentimento 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

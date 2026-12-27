@@ -1,0 +1,23 @@
+===== #622
+Cenoura Arco-Íris
+#622 · Rainbow_Carrot
+Consumível
+Peso
+5.0
+Compra
+2.500z
+Venda
+—
+Efeito neste servidor
+pet;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Eclipse Miniboss Nv 6 5.00%
+Lunático Nv 3 4.00%
+Como aparece no jogo
+Cenoura Arco-Íris
+Consumível
+Efeito neste servidor
+pet;
+Peso: 5.0 Compra: 2.500z #622

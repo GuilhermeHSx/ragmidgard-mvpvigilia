@@ -1,0 +1,31 @@
+===== #2343
+Manto da Conjuração
+#2343 · Robe_Of_Casting · Armor
+Armadura Refinável
+Peso
+110.0
+Compra
+124.800z
+Venda
+—
+Defesa
+5
+Nível mínimo
+75
+Efeito neste servidor
+bonus bCastrate,-3;
+bonus bMdef,4;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arquimaga Kathryne [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Manto da Conjuração
+Armadura
+Defesa: 5
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bCastrate,-3;
+bonus bMdef,4;
+Classes: Sage, SoulLinker, Wizard
+Peso: 110.0 Compra: 124.800z #2343

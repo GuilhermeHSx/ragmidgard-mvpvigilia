@@ -1,0 +1,43 @@
+===== #1830
+← Monstros
+Arqueiro Guardião
+#1830 · BOW_GUARDIAN
+Miniboss Neutro 4 Demihuman Grande
+Nível
+80
+HP
+80.404
+Ataque
+1840
+Defesa
+40
+EXP base
+50.149
+EXP classe
+23.006
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Armadura Destruída Diversos 100.00%
+Arco [3] Arma 5.00%
+Arco de Luna [2] Arma 3.00%
+Traje de Atirador [1] Armadura 2.00%
+Luvas de Orleans [1] Armadura 0.90%
+Carta Arqueiro Guardião Carta 0.01%
+Onde encontrar
+3 mapas · 16 ao mesmo tempo
+thor_v03 ×10
+thor_v01 ×5
+thor_v02 ×1

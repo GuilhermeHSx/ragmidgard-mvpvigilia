@@ -1,0 +1,25 @@
+===== #7005
+Crânio
+#7005 · Skull
+Diversos
+Peso
+1.0
+Compra
+1.044z
+Venda
+—
+Dropado por (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Alarme Nv 58 100.00%
+Andarilho Nv 74 100.00%
+Xamã do Vento Nv 51 100.00%
+Gemini-S58 Miniboss Nv 72 100.00%
+Abrigo Miniboss Nv 80 100.00%
+Crânio Flamejante Nv 60 100.00%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Senhor das Trevas Nv 80 41.67%
+Como aparece no jogo
+Crânio
+Diversos
+Peso: 1.0 Compra: 1.044z #7005

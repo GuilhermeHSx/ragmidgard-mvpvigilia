@@ -1,0 +1,35 @@
+===== #1659
+← Monstros
+Wickebine Tres
+#1659 · G_WHIKEBAIN
+Veneno 3 Demihuman Médio
+Nível
+62
+HP
+7.320
+Ataque
+593
+Defesa
+9
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Veneno 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 125%
+Sombrio 0%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Caixa de Presente Consumível 2.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

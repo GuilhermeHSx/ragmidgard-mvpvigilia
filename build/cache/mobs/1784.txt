@@ -1,0 +1,55 @@
+===== #1784
+← Monstros
+Stapo
+#1784 · STAPO
+Terra 2 Amorfo Pequeno
+Nível
+23
+HP
+666
+Ataque
+135
+Defesa
+90
+EXP base
+332
+EXP classe
+221
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jellopy Diversos 100.00%
+Jubileu Diversos 100.00%
+Maçã Curativo 100.00%
+Jellopy Tamanho Família Diversos 20.00%
+Vida Verdejante Diversos 2.00%
+Punho Sísmico [3] Arma 0.60%
+Carta Stapo Carta 0.20%
+Onde encontrar
+14 mapas · 413 ao mesmo tempo
+ra_fild08 ×100
+ra_fild13 ×60
+ra_fild11 ×40
+ra_fild12 ×40
+ra_fild10 ×30
+ve_fild07 ×30
+ra_fild04 ×20
+ve_fild01 ×20
+ve_fild02 ×20
+ve_fild04 ×20
+ra_fild03 ×10
+ra_fild07 ×10
+ve_fild03 ×10
+ve_fild06 ×3

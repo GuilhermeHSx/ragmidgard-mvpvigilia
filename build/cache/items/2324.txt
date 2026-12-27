@@ -1,0 +1,25 @@
+===== #2324
+Escapulário [1]
+#2324 · Scapulare_ · Armor
+Armadura Refinável
+Peso
+40.0
+Compra
+6.500z
+Venda
+—
+Defesa
+4
+Slots
+1
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Angeling Miniboss Nv 20 6.00%
+Errende Ebecee Nv 59 2.00%
+Zumbi Mestre Nv 62 0.40%
+Como aparece no jogo
+Escapulário [1]
+Armadura
+Defesa: 4
+Classes: Acolyte, Monk, Priest
+Peso: 40.0 Compra: 6.500z #2324

@@ -1,0 +1,44 @@
+===== #1106
+← Monstros
+Lobo do Deserto
+#1106 · DESERT_WOLF
+Fogo 1 Bruto Médio
+Nível
+27
+HP
+1.716
+Ataque
+169
+Defesa
+0
+EXP base
+427
+EXP classe
+266
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Lobo do Deserto Diversos 100.00%
+Carne Curativo 100.00%
+Garra de Lobo Diversos 100.00%
+Stiletto [3] Arma 28.00%
+Minério de Oridecon Diversos 10.60%
+Katar [2] Arma 1.00%
+Casaco de Pele [1] Armadura 0.20%
+Carta Lobo do Deserto Carta 0.20%
+Onde encontrar
+2 mapas · 90 ao mesmo tempo
+ve_fild04 ×60
+moc_fild13 ×30

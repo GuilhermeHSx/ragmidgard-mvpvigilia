@@ -1,0 +1,22 @@
+===== #4403
+Carta Kiel-D-01
+#4403 · Kiel_Card · Head_Low, Head_Mid, Head_Top
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bDelayRate,-30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Kiel D-01 [dica: MVP] Nv 90 0.01%
+Como aparece no jogo
+Carta Kiel-D-01
+Carta
+Efeito neste servidor
+bonus bDelayRate,-30;
+Peso: 1.0 Compra: 20z #4403

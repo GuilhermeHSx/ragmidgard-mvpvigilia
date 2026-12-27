@@ -1,0 +1,43 @@
+===== #1305
+← Monstros
+Verme Ancião
+#1305 · ANCIENT_WORM
+Veneno 1 Inseto Grande
+Nível
+67
+HP
+22.598
+Ataque
+948
+Defesa
+35
+EXP base
+8.174
+EXP classe
+3.782
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata de Inseto Diversos 100.00%
+Zargônio Diversos 100.00%
+Casca Arredondada Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Brigan Diversos 100.00%
+Botas [1] Armadura 1.80%
+Xale do Arqueiro Armadura 1.00%
+Carta Verme Ancião Carta 0.20%
+Onde encontrar
+1 mapa · 5 ao mesmo tempo
+gld_dun02 ×5

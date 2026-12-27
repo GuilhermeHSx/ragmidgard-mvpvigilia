@@ -1,0 +1,44 @@
+===== #1061
+← Monstros
+Pesadelo
+#1061 · NIGHTMARE
+Fantasma 3 Demônio Grande
+Nível
+49
+HP
+4.437
+Ataque
+447
+Defesa
+0
+EXP base
+1.912
+EXP classe
+1.912
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ferradura Diversos 100.00%
+Erva Azul Curativo 100.00%
+Poção Azul Curativo 20.00%
+Oridecon Diversos 12.00%
+Velha Caixa Azul Consumível 6.00%
+Rosário Armadura 0.40%
+Infiltrador Arma 0.20%
+Carta Pesadelo Carta 0.20%
+Onde encontrar
+2 mapas · 70 ao mesmo tempo
+gef_dun02 ×40
+gef_dun01 ×30

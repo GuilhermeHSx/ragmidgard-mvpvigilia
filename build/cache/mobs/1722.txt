@@ -1,0 +1,38 @@
+===== #1722
+← Monstros
+Jakk
+#1722 · EVENT_JAKK
+Fogo 2 Amorfo Médio
+Nível
+99
+HP
+10.310
+Ataque
+115
+Defesa
+5
+EXP base
+103
+EXP classe
+100
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lanterna de Abóbora Diversos 100.00%
+Zé-Lanterna Diversos 100.00%
+Abóbora Curativo 100.00%
+Cabeça de Abóbora Armadura 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

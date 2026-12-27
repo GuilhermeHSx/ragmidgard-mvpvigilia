@@ -1,0 +1,43 @@
+===== #1158
+← Monstros
+Fen
+#1158 · PHEN
+Água 2 Peixe Médio
+Nível
+26
+HP
+3.347
+Ataque
+138
+Defesa
+0
+EXP base
+357
+EXP classe
+226
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cauda de Peixe Diversos 100.00%
+Escama Aquática Diversos 100.00%
+Carne Curativo 100.00%
+Nadadeira Diversos 100.00%
+Minério de Oridecon Diversos 5.00%
+Aquamarina Diversos 1.00%
+Carta Fen Carta 0.20%
+Onde encontrar
+2 mapas · 48 ao mesmo tempo
+iz_dun03 ×45
+jawaii ×3

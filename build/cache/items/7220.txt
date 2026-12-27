@@ -1,0 +1,20 @@
+===== #7220
+Ectoplasma
+#7220 · Ectoplasm
+Diversos
+Peso
+1.0
+Compra
+322z
+Venda
+—
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Quve Nv 40 100.00%
+Lude Nv 36 100.00%
+Poltergeist Nv 51 60.00%
+Lude Grotesco Nv 90 30.00%
+Como aparece no jogo
+Ectoplasma
+Diversos
+Peso: 1.0 Compra: 322z #7220

@@ -1,0 +1,36 @@
+===== #1164
+Muramasa
+#1164 · Muramasa · Both_Hand
+Arma 2hSword Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+155
+Nível mínimo
+48
+Efeito neste servidor
+bonus bCritical,30;
+bonus bAspdRate,8;
+bonus2 bAddEff2,Eff_Curse,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 0.50%
+Andarilho Nv 74 0.20%
+Como aparece no jogo
+Muramasa
+Arma · 2hSword
+Ataque: 155
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 48
+Efeito neste servidor
+bonus bCritical,30;
+bonus bAspdRate,8;
+bonus2 bAddEff2,Eff_Curse,10;
+Classes: Crusader, Knight, Swordman
+Peso: 100.0 Compra: 20z #1164

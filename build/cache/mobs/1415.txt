@@ -1,0 +1,43 @@
+===== #1415
+← Monstros
+Filhote de Leopardo
+#1415 · BABY_LEOPARD
+Fantasma 1 Bruto Pequeno
+Nível
+32
+HP
+2.590
+Ataque
+155
+Defesa
+0
+EXP base
+352
+EXP classe
+201
+Dano que recebe por elemento
+Fantasma 1
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 125%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Leopardo Diversos 100.00%
+Garras de Leopardo Diversos 100.00%
+Carne Curativo 100.00%
+Ração para Bichinho Curativo 100.00%
+Minério de Oridecon Diversos 30.00%
+Adaga [3] Arma 20.00%
+Carta Leopardo Filhote Carta 0.20%
+Onde encontrar
+2 mapas · 46 ao mesmo tempo
+gon_fild01 ×40
+gon_dun02 ×6

@@ -1,0 +1,43 @@
+===== #1639
+← Monstros
+Kathryne Keyron
+#1639 · KATRINN
+Fantasma 3 Demihuman Médio
+Nível
+92
+HP
+47.280
+Ataque
+497
+Defesa
+10
+EXP base
+100.000
+EXP classe
+116.470
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algema de Identificação Diversos 100.00%
+Velha Caixa Azul Consumível 10.00%
+Vembrassa [1] Armadura 6.00%
+Sapatos [1] Armadura 4.00%
+Bastão do Sobrevivente II [1] Arma 1.00%
+Bastão de Lágrimas [2] Arma 0.20%
+Lacinhos Armadura 0.20%
+Carta Kathryne Carta 0.20%
+Onde encontrar
+1 mapa · 57 ao mesmo tempo
+lhz_dun03 ×57

@@ -1,0 +1,45 @@
+===== #1094
+← Monstros
+Ambernite
+#1094 · AMBERNITE
+Água 1 Inseto Grande
+Nível
+13
+HP
+495
+Ataque
+39
+Defesa
+30
+EXP base
+57
+EXP classe
+38
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Caramujo Diversos 100.00%
+Garleta Diversos 100.00%
+Casca Diversos 100.00%
+Minério de Ferro Diversos 30.00%
+Cristal Azul Diversos 10.00%
+Minério de Elunium Diversos 2.80%
+Casca Rija Diversos 0.40%
+Carta Ambernite Carta 0.20%
+Onde encontrar
+3 mapas · 120 ao mesmo tempo
+gef_fild09 ×60
+gef_fild13 ×30
+mjolnir_07 ×30

@@ -1,0 +1,27 @@
+===== #932
+Osso
+#932 · Skel_Bone
+Diversos
+Peso
+1.0
+Compra
+232z
+Venda
+—
+Dropado por (11)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esqueleto Arqueiro Nv 31 100.00%
+Esqueleto Soldado Nv 29 100.00%
+Megalodon Nv 24 100.00%
+Esqueleto Pirata Nv 25 100.00%
+Esqueleto Nv 10 100.00%
+Khalitzburg Nv 63 100.00%
+Orc Esqueleto Nv 28 100.00%
+Xamã do Vento Nv 51 100.00%
+Zumbi Dilacerado Nv 75 100.00%
+Cão Infernal Nv 71 100.00%
+Necromante Miniboss Nv 88 100.00%
+Como aparece no jogo
+Osso
+Diversos
+Peso: 1.0 Compra: 232z #932

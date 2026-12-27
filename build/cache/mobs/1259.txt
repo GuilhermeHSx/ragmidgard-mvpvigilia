@@ -1,0 +1,45 @@
+===== #1259
+← Monstros
+Grifo
+#1259 · GRYPHON
+Miniboss Vento 4 Bruto Grande
+Nível
+72
+HP
+27.800
+Ataque
+880
+Defesa
+35
+EXP base
+5.896
+EXP classe
+4.400
+Dano que recebe por elemento
+Vento 4
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -50%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Grifo Diversos 100.00%
+Brigan Diversos 100.00%
+Guisarme [3] Arma 100.00%
+Oridecon Diversos 18.50%
+Vento Bruto Diversos 15.00%
+Pena Macia Diversos 12.00%
+Bardiche [1] Arma 0.10%
+Carta Grifo Carta 0.01%
+Onde encontrar
+3 mapas · 5 ao mesmo tempo
+ra_fild01 ×3
+cmd_fild08 ×1
+um_fild03 ×1

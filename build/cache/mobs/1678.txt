@@ -1,0 +1,45 @@
+===== #1678
+← Monstros
+Venatu
+#1678 · VENATU_3
+Terra 2 Amorfo Médio
+Nível
+78
+HP
+9.500
+Ataque
+800
+Defesa
+30
+EXP base
+4.500
+EXP classe
+2.000
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 100.00%
+Pedaço de Crista Diversos 80.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Kit de Culinária Profissional Consumível 20.00%
+Talismã da Armadura Armadura 2.00%
+Elunium Diversos 2.00%
+Carta Venatu Carta 0.20%
+Onde encontrar
+3 mapas · 160 ao mesmo tempo
+juperos_01 ×70
+juperos_02 ×65
+jupe_core ×25

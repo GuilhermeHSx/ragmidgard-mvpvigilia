@@ -1,0 +1,31 @@
+===== #5162
+Elmo de Osso [1]
+#5162 · Bone_Helm_ · Head_Top
+Armadura Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Defesa
+7
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus2 bSubEle,Ele_Dark,-15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor das Trevas [dica: MVP] Nv 80 1.00%
+Como aparece no jogo
+Elmo de Osso [1]
+Armadura
+Defesa: 7
+Nível Mínimo: 70
+Efeito neste servidor
+bonus2 bSubEle,Ele_Dark,-15;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 80.0 Compra: 20z #5162

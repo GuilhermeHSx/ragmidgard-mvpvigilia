@@ -1,0 +1,52 @@
+===== #1785
+← Monstros
+Atroce
+#1785 · ATROCE
+[dica: MVP] Sombrio 3 Bruto Grande
+Nível
+82
+HP
+1.008.420
+Ataque
+2526
+Defesa
+25
+EXP base
+295.550
+EXP classe
+118.895
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Runa Sangrenta Diversos 100.00%
+Semente de Yggdrasil Curativo 100.00%
+Anel [1] Armadura 100.00%
+Velha Caixa Roxa Consumível 100.00%
+Fruto de Yggdrasil Curativo 100.00%
+Chapéu de Ulle [1] Armadura 5.00%
+Zanbatô [1] Arma 5.00%
+Carta Atroce Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Velha Caixa Roxa 33.33%
+Velha Caixa Roxa 33.33%
+Onde encontrar
+5 mapas · 5 ao mesmo tempo
+ra_fild02 ×1
+ra_fild03 ×1
+ra_fild04 ×1
+ve_fild01 ×1
+ve_fild02 ×1

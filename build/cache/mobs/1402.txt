@@ -1,0 +1,44 @@
+===== #1402
+← Monstros
+Sapo Venenoso
+#1402 · POISON_TOAD
+Veneno 2 Bruto Médio
+Nível
+46
+HP
+6.629
+Ataque
+288
+Defesa
+5
+EXP base
+1.929
+EXP classe
+1.457
+Dano que recebe por elemento
+Veneno 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 25%
+Fantasma 75%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Sapo Diversos 100.00%
+Poeira Venenosa Diversos 100.00%
+Erva Verde Curativo 100.00%
+Cinquedea [2] Arma 2.00%
+Anel de Ouro Armadura 0.80%
+Rubi Amaldiçoado Diversos 0.40%
+Geleia Real Curativo 0.40%
+Carta Sapo Venenoso Carta 0.20%
+Onde encontrar
+2 mapas · 36 ao mesmo tempo
+ama_dun02 ×35
+ama_fild01 ×1

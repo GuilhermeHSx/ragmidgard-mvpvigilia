@@ -1,0 +1,42 @@
+===== #1884
+← Monstros
+Mavka
+#1884 · MAVKA
+Terra 3 Planta Médio
+Nível
+63
+HP
+19.200
+Ataque
+589
+Defesa
+32
+EXP base
+8.301
+EXP classe
+6.353
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espelho de Cristal Diversos 100.00%
+Erva Azul Curativo 100.00%
+Flor Cantante Consumível 60.00%
+Planta da Melodia Diversos 60.00%
+Rosa Eterna Diversos 60.00%
+Flor das Ilusões Diversos 10.00%
+Princípios da Magia [2] Arma 1.00%
+Onde encontrar
+1 mapa · 15 ao mesmo tempo
+mosk_dun03 ×15

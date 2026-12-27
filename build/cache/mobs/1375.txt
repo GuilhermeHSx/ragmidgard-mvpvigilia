@@ -1,0 +1,42 @@
+===== #1375
+← Monstros
+Papel
+#1375 · THE_PAPER
+Neutro 3 Amorfo Médio
+Nível
+56
+HP
+18.557
+Ataque
+845
+Defesa
+25
+EXP base
+2.849
+EXP classe
+1.998
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedaço de Papel Diversos 100.00%
+Lâmina de Papel Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Erva Verde Curativo 100.00%
+Kamaitachi Arma 1.00%
+Carta Papel Carta 0.20%
+Onde encontrar
+2 mapas · 21 ao mesmo tempo
+ama_dun03 ×20
+ama_dun02 ×1

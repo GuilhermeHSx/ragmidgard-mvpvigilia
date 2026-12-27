@@ -1,0 +1,37 @@
+===== #1472
+Cajado Cabalístico
+#1472 · Staff_Of_Soul · Both_Hand
+Arma 2hStaff Refinável
+Peso
+140.0
+Compra
+20z
+Venda
+—
+Ataque
+25
+Nível mínimo
+73
+Efeito neste servidor
+bonus bInt,5;
+bonus bAgi,2;
+bonus bMatkRate,15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.67%
+Succubus Nv 85 0.20%
+Barão Coruja Miniboss Nv 75 0.10%
+Como aparece no jogo
+Cajado Cabalístico
+Arma · 2hStaff
+Ataque: 25
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 73
+Efeito neste servidor
+bonus bInt,5;
+bonus bAgi,2;
+bonus bMatkRate,15;
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 140.0 Compra: 20z #1472

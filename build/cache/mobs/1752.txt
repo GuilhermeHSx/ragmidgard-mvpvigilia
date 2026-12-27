@@ -1,0 +1,45 @@
+===== #1752
+← Monstros
+Skogul
+#1752 · SKOGUL
+Sombrio 3 Demônio Médio
+Nível
+70
+HP
+87.544
+Ataque
+1110
+Defesa
+20
+EXP base
+27.620
+EXP classe
+10
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Runa da Escuridão Diversos 100.00%
+Brigan Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Batom Diversos 100.00%
+Minério de Elunium Diversos 100.00%
+Anel de Caveira Armadura 20.00%
+Lágrimas Sangrentas [2] Arma 1.00%
+Carta Skogul Carta 0.20%
+Onde encontrar
+3 mapas · 39 ao mesmo tempo
+odin_tem02 ×30
+odin_tem01 ×5
+odin_tem03 ×4

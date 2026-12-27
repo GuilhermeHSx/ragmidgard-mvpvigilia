@@ -1,0 +1,17 @@
+===== #7072
+Shuriken Gasto
+#7072 · Rust_Suriken
+Diversos
+Peso
+1.0
+Compra
+1.780z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Agressor Nv 71 100.00%
+Como aparece no jogo
+Shuriken Gasto
+Diversos
+Peso: 1.0 Compra: 1.780z #7072

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigília de MVP · Midgard</title>
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="img/mobs/1039.gif" alt="" class="brand-sprite">
+    <div>
+      <h1>Vigília de MVP</h1>
+      <p class="brand-sub">Midgard Eternal · pre-renewal</p>
+    </div>
+  </div>
+  <div class="clock" id="clock" aria-live="off">--:--:--</div>
+  <nav class="top-actions" aria-label="Ações">
+    <button class="btn ghost" id="btnBonus" title="Goma, Chicle, Mega Reborn, Manual e Raça do Dia">Bônus de drop e EXP<span class="pill" id="bonusPill"></span></button>
+    <button class="btn ghost" id="btnNews" title="O que mudou no servidor">Novidades<span class="pill" id="newsPill"></span></button>
+    <button class="btn ghost" id="btnHistory">Histórico</button>
+    <button class="btn ghost" id="btnSettings">Ajustes</button>
+    <button class="btn" id="btnNotify">Ativar avisos</button>
+  </nav>
+  <div class="viewbar">
+    <nav class="views" role="tablist" aria-label="Seções">
+      <button role="tab" data-view="vigil" aria-selected="true">Vigília de MVP</button>
+      <button role="tab" data-view="db" aria-selected="false">Database</button>
+      <button role="tab" data-view="farm" aria-selected="false">Farm de zeny</button>
+      <button role="tab" data-view="reliq" aria-selected="false">Relíquias</button>
+    </nav>
+    <label class="search">
+      <span class="sr">Buscar</span>
+      <input id="q" type="search" placeholder="Buscar qualquer coisa: monstro, item, carta, skill, efeito, mapa ou classe  ( / )" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<main>
+ <div id="viewVigil">
+  <section class="vigil" aria-labelledby="vigilTitle">
+    <div class="section-head">
+      <h2 id="vigilTitle">Lápides</h2>
+      <p class="section-note" id="vigilSummary"></p>
+    </div>
+    <div class="tombs" id="tombs"></div>
+  </section>
+
+  <section class="codex" aria-labelledby="codexTitle">
+    <div class="section-head">
+      <h2 id="codexTitle">Bestiário</h2>
+      <p class="section-note">Clique num monstro pra ver dano por elemento, carta, drops e registrar a morte.</p>
+    </div>
+    <div class="toolbar">
+      <div class="seg" role="tablist" id="kindSeg">
+        <button role="tab" data-k="all" aria-selected="true">Todos</button>
+        <button role="tab" data-k="mvp">MVP</button>
+        <button role="tab" data-k="mini">Miniboss</button>
+        <button role="tab" data-k="fav">Favoritos</button>
+      </div>
+      <label class="select">
+        <span>Fraco a</span>
+        <select id="weak"><option value="">qualquer</option></select>
+      </label>
+      <label class="select">
+        <span>Ordem</span>
+        <select id="sort">
+          <option value="name">Nome</option>
+          <option value="level">Nível</option>
+          <option value="hp">HP</option>
+          <option value="exp">EXP</option>
+          <option value="timer">Próximo a nascer</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+ </div>
+
+ <div id="viewDb" class="dbview" hidden>
+  <aside class="dbnav" id="dbNav" aria-label="Categorias"></aside>
+  <section class="dbmain" id="dbMain" aria-live="polite"></section>
+ </div>
+
+ <div id="viewFarm" class="farmview" hidden><section id="farmMain" aria-live="polite"></section></div>
+
+ <div id="viewReliq" class="relview" hidden><section id="reliqMain"></section></div>
+
+ <div id="viewResults" hidden><div class="results" id="results"></div></div>
+</main>
+
+<!-- Detalhe do monstro -->
+<aside class="drawer" id="detail" aria-hidden="true" aria-labelledby="dName">
+  <div class="drawer-panel wide">
+    <button class="x" data-close aria-label="Fechar">×</button>
+    <div id="detailBody"></div>
+  </div>
+</aside>
+
+<!-- Bônus -->
+<aside class="drawer" id="bonus" aria-hidden="true">
+  <div class="drawer-panel">
+    <button class="x" data-close aria-label="Fechar">×</button>
+    <h2 class="drawer-title">Bônus de drop e EXP</h2>
+    <p class="muted">Tudo que você marcar aqui muda as chances e a EXP mostradas no bestiário.</p>
+
+    <h3 class="h3">Drop</h3>
+    <fieldset class="radios" id="gum">
+      <legend>Consumível</legend>
+      <label><input type="radio" name="gum" value="0" checked> Nenhum</label>
+      <label><input type="radio" name="gum" value="100"> Goma de Mascar <em>+100% · 30 min</em></label>
+      <label><input type="radio" name="gum" value="200"> Chicle de Bola <em>+200% · 15 min</em></label>
+    </fieldset>
+    <label class="check"><input type="checkbox" id="mr4"> 4º Mega Reborn <em>+50% de drop</em></label>
+    <label class="num">Outro bônus de drop (%) <input type="number" id="dropExtra" min="0" max="1000" step="5" value="0"></label>
+    <div class="calc" id="dropCalc"></div>
+
+    <h3 class="h3">EXP</h3>
+    <label class="select block"><span>Mega Reborn do personagem</span>
+      <select id="mrLevel">
+        <option value="0">Nenhum · 40x</option>
+        <option value="1">1º · 20x</option>
+        <option value="2">2º · 10x</option>
+        <option value="3">3º · 5x</option>
+        <option value="4">4º · 1x</option>
+      </select>
+    </label>
+    <fieldset class="radios" id="manual">
+      <legend>Manual</legend>
+      <label><input type="radio" name="manual" value="0" checked> Nenhum</label>
+      <label><input type="radio" name="manual" value="25"> Manual de Campo Básico <em>+25%</em></label>
+      <label><input type="radio" name="manual" value="50"> Manual de Combate <em>+50%</em></label>
+      <label><input type="radio" name="manual" value="200"> Enciclopédia de Combate <em>+200% · 15 min</em></label>
+    </fieldset>
+    <div class="rotd">
+      <label class="select block"><span>Raça do Dia</span><select id="rotdRace"><option value="">nenhuma</option></select></label>
+      <label class="num">Bônus da raça (%) <input type="number" id="rotdPct" min="0" max="500" step="1" value="0"></label>
+    </div>
+    <div class="calc" id="expCalc"></div>
+    <p class="fine">Fonte: database e wiki do Midgard (Goma +100%, Chicle +200%, 4º Mega Reborn +50%, VIP não dá drop extra). A soma dos bônus e o teto de 100% seguem a regra padrão do rAthena. O Prêmio de MVP (o item que vai direto pra mochila) não muda com bônus.</p>
+  </div>
+</aside>
+
+<!-- Novidades do servidor -->
+<aside class="drawer" id="news" aria-hidden="true">
+  <div class="drawer-panel wide">
+    <button class="x" data-close aria-label="Fechar">×</button>
+    <h2 class="drawer-title">Novidades do servidor</h2>
+    <div id="newsList"></div>
+  </div>
+</aside>
+
+<!-- Histórico -->
+<aside class="drawer" id="history" aria-hidden="true">
+  <div class="drawer-panel wide">
+    <button class="x" data-close aria-label="Fechar">×</button>
+    <h2 class="drawer-title">Histórico de mortes</h2>
+    <div class="history-tools">
+      <input id="hq" type="search" placeholder="Filtrar por monstro, mapa ou jogador">
+      <button class="btn ghost" id="btnExport">Exportar backup</button>
+      <label class="btn ghost file">Importar backup<input type="file" id="fileImport" accept="application/json"></label>
+    </div>
+    <div class="stats" id="historyStats"></div>
+    <div id="historyList"></div>
+  </div>
+</aside>
+
+<!-- Ajustes -->
+<aside class="drawer" id="settings" aria-hidden="true">
+  <div class="drawer-panel">
+    <button class="x" data-close aria-label="Fechar">×</button>
+    <h2 class="drawer-title">Ajustes</h2>
+    <h3 class="h3">Avisos</h3>
+    <label class="num">Avisar antes de nascer (min) <input type="number" id="lead" min="0" max="120" value="5"></label>
+    <label class="check"><input type="checkbox" id="soundOn" checked> Tocar som no aviso</label>
+    <button class="btn ghost" id="btnTest">Testar aviso</button>
+    <h3 class="h3">Janela e relógio</h3>
+    <p class="fine" id="deskNote"></p>
+    <div id="deskForm">
+      <fieldset class="radios">
+        <legend>Ao fechar a janela (X)</legend>
+        <label><input type="radio" name="dclose" value="tray"> Continuar rodando perto do relógio</label>
+        <label><input type="radio" name="dclose" value="quit"> Fechar o programa de vez</label>
+      </fieldset>
+      <fieldset class="radios">
+        <legend>Ao minimizar (–)</legend>
+        <label><input type="radio" name="dmin" value="tray"> Esconder perto do relógio</label>
+        <label><input type="radio" name="dmin" value="taskbar"> Ficar na barra de tarefas</label>
+      </fieldset>
+      <label class="check"><input type="checkbox" id="dauto"> Ligar junto com o Windows (fica só perto do relógio, avisando)</label>
+    </div>
+    <h3 class="h3">Teu arsenal</h3>
+    <p class="muted">O que você usa pra cada elemento. O bestiário mostra a melhor opção que você tem contra cada monstro. Deixe vazio o que você não tem.</p>
+    <div id="toolsForm" class="tools-form"></div>
+    <h3 class="h3">Dados do Midgard</h3>
+    <div class="datasync" id="dataSync">
+      <p class="ds-when" id="dsWhen"></p>
+      <p class="muted">Busca no site do Midgard os MVPs, drops, chances, cartas, pets e preços de novo. Leva de 10 a 20 minutos e você pode continuar usando o programa.</p>
+      <label class="check"><input type="checkbox" id="dupd"> Atualizar sozinho (confere o site uma vez por dia e avisa o que mudou no servidor)</label>
+      <button class="btn" id="btnUpdate">Atualizar agora</button>
+      <div class="ds-progress" id="dsProgress" hidden><div class="ds-bar"><i id="dsBar"></i></div><p class="fine" id="dsMsg"></p></div>
+      <div id="dsChanges"></div>
+    </div>
+  </div>
+</aside>
+
+<!-- Registrar morte -->
+<dialog id="exactDlg" class="dlg">
+  <form method="dialog" id="exactForm">
+    <h2 class="drawer-title">Quando ele nasce?</h2>
+    <div class="kill-mob" id="exactMob"></div>
+    <fieldset class="when">
+      <legend>Hora exata, pelo aviso ou pelo espelho</legend>
+      <div class="quick">
+        <button type="button" data-in="1">Aviso do servidor: 1 min</button>
+      </div>
+      <label class="text">Nasce daqui a quantos minutos? <input type="number" id="exactMin" min="0" max="900" step="1" value="1"></label>
+      <p class="fine" id="exactWhen"></p>
+    </fieldset>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn ghost" formnovalidate>Cancelar</button>
+      <button value="ok" class="btn">Salvar</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="killDlg" class="dlg">
+  <form method="dialog" id="killForm">
+    <h2 class="drawer-title" id="killTitle">Registrar morte</h2>
+    <div class="kill-mob" id="killMob"></div>
+    <label class="select block" id="killMapWrap"><span>Mapa</span><select id="killMap"></select></label>
+    <fieldset class="radios inline">
+      <legend>Quem matou</legend>
+      <label><input type="radio" name="who" value="eu" checked> Eu</label>
+      <label><input type="radio" name="who" value="outro"> Outro jogador</label>
+    </fieldset>
+    <label class="text" id="playerWrap" hidden>Nome do jogador <input id="killPlayer" list="players" placeholder="Nome que aparece no túmulo"></label>
+    <datalist id="players"></datalist>
+    <fieldset class="when">
+      <legend>Quando</legend>
+      <div class="quick">
+        <button type="button" data-ago="0">Agora</button>
+        <button type="button" data-ago="5">5 min atrás</button>
+        <button type="button" data-ago="15">15 min atrás</button>
+        <button type="button" data-ago="30">30 min atrás</button>
+      </div>
+      <label class="text">Hora do túmulo <input type="time" id="killTime" step="60"></label>
+      <p class="fine" id="killWhen"></p>
+    </fieldset>
+    <label class="text">Observação <input id="killNote" maxlength="120" placeholder="Ex.: caiu a carta, dropou Anel [1]..."></label>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn ghost" formnovalidate>Cancelar</button>
+      <button value="ok" class="btn" id="killOk">Registrar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Item -->
+<dialog id="itemDlg" class="dlg item-dlg" aria-labelledby="itName">
+  <button class="x" type="button" data-close-item aria-label="Fechar">×</button>
+  <div id="itemBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="respawn.js"></script>
+<script src="efeitos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

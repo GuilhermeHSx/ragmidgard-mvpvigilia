@@ -1,0 +1,33 @@
+===== #5123
+Chapéu de Ulle [1]
+#5123 · Ulle_Cap · Head_Top
+Armadura Refinável
+Peso
+50.0
+Compra
+30.000z
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+65
+Efeito neste servidor
+bonus bDex,2;
+bonus bAgi,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Atroce [dica: MVP] Nv 82 5.00%
+Como aparece no jogo
+Chapéu de Ulle [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bDex,2;
+bonus bAgi,1;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 30.000z #5123

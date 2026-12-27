@@ -1,0 +1,46 @@
+===== #1687
+← Monstros
+Grove
+#1687 · GREEN_IGUANA
+Terra 2 Bruto Médio
+Nível
+54
+HP
+6.444
+Ataque
+550
+Defesa
+0
+EXP base
+2.400
+EXP classe
+2.050
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha de Aloe Curativo 100.00%
+Língua de Réptil Diversos 100.00%
+Folha de Hinalle Curativo 100.00%
+Erva Verde Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Ração para Monstros Curativo 100.00%
+Aloe Vera Consumível 2.00%
+Carta Grove Carta 0.20%
+Onde encontrar
+5 mapas · 180 ao mesmo tempo
+hu_fild03 ×70
+hu_fild05 ×60
+hu_fild02 ×20
+hu_fild04 ×20
+hu_fild07 ×10

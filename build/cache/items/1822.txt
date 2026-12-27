@@ -1,0 +1,38 @@
+===== #1822
+Luva de Combo [4]
+#1822 · Combo_Battle_Glove · Right_Hand
+Arma Knuckle Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+30
+Slots
+4
+Nível mínimo
+60
+Efeito neste servidor
+bonus2 bSkillAtk,"MO_TRIPLEATTACK",15;
+bonus2 bSkillAtk,"MO_CHAINCOMBO",15;
+bonus2 bSkillAtk,"MO_COMBOFINISH",20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Roween Nv 31 4.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Como aparece no jogo
+Luva de Combo [4]
+Arma · Knuckle
+Ataque: 30
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 60
+Efeito neste servidor
+bonus2 bSkillAtk,"MO_TRIPLEATTACK",15;
+bonus2 bSkillAtk,"MO_CHAINCOMBO",15;
+bonus2 bSkillAtk,"MO_COMBOFINISH",20;
+Classes: Monk, Priest
+Peso: 50.0 Compra: 20z #1822

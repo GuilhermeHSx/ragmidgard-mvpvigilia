@@ -1,0 +1,40 @@
+===== #2987
+← Monstros
+Árvore Maldita Decorada
+#2987 · XM_TREE
+Morto-Vivo 3 Demônio Grande
+Nível
+94
+HP
+86.666
+Ataque
+2038
+Defesa
+68
+EXP base
+64.320
+EXP classe
+67.790
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Corda Decomposta Diversos 30.00%
+Coluna de Madeira Diversos 30.00%
+Boneca Enforcada Diversos 20.00%
+Letra de Música Natalina Consumível 10.00%
+Gema Vermelha Diversos 10.00%
+Galho Antigo Diversos 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

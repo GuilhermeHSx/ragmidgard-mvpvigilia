@@ -1,0 +1,44 @@
+===== #1001
+← Monstros
+Escorpião
+#1001 · SCORPION
+Fogo 1 Inseto Pequeno
+Nível
+24
+HP
+1.109
+Ataque
+80
+Defesa
+30
+EXP base
+287
+EXP classe
+176
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cauda de Escorpião Diversos 100.00%
+Casca Rija Diversos 42.00%
+Erva Amarela Curativo 40.00%
+Torrão de Areia Fina Diversos 20.00%
+Sangue Escarlate Diversos 14.00%
+Minério de Elunium Diversos 11.40%
+Ferro Enferrujado Consumível 4.00%
+Carta Escorpião Carta 0.20%
+Onde encontrar
+2 mapas · 75 ao mesmo tempo
+moc_fild20 ×70
+moc_fild17 ×5

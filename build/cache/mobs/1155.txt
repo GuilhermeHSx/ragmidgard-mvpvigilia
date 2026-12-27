@@ -1,0 +1,48 @@
+===== #1155
+← Monstros
+Petite
+#1155 · PETIT
+Terra 1 Dragão Médio
+Nível
+44
+HP
+6.881
+Ataque
+360
+Defesa
+30
+EXP base
+1.677
+EXP classe
+1.034
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Canino de Dragão Diversos 100.00%
+Erva Branca Curativo 100.00%
+Zargônio Diversos 100.00%
+Cauda de Dragão Diversos 60.00%
+Mangual [2] Arma 30.00%
+Minério de Oridecon Diversos 28.00%
+Rabo de Petite Diversos 10.00%
+Pedra Brilhante Consumível 4.00%
+Aloe Vera Consumível 3.00%
+Carta Petite Carta 0.20%
+Onde encontrar
+4 mapas · 130 ao mesmo tempo
+hu_fild07 ×60
+mjolnir_02 ×50
+hu_fild04 ×10
+mjolnir_10 ×10

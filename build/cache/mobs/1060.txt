@@ -1,0 +1,50 @@
+===== #1060
+← Monstros
+Pé-Grande
+#1060 · BIGFOOT
+Terra 1 Bruto Grande
+Nível
+25
+HP
+1.619
+Ataque
+198
+Defesa
+10
+EXP base
+310
+EXP classe
+188
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata de Urso Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Batata Doce Curativo 100.00%
+Mel Curativo 90.00%
+Boneco de Pelúcia Diversos 16.00%
+Minério de Oridecon Diversos 8.60%
+Chapéu Fedorento Armadura 1.00%
+Carta Pé-Grande Carta 0.20%
+Onde encontrar
+8 mapas · 190 ao mesmo tempo
+pay_fild09 ×70
+mosk_fild02 ×40
+pay_fild07 ×30
+ama_fild01 ×15
+lou_fild01 ×15
+sec_in02 ×10
+prt_maze01 ×5
+prt_maze02 ×5

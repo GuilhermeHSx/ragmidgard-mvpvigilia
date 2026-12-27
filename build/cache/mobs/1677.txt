@@ -1,0 +1,45 @@
+===== #1677
+← Monstros
+Venatu
+#1677 · VENATU_2
+Vento 2 Amorfo Médio
+Nível
+80
+HP
+9.000
+Ataque
+900
+Defesa
+30
+EXP base
+4.000
+EXP classe
+2.000
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 100.00%
+Pedaço de Crista Diversos 100.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Kit de Culinária Profissional Consumível 20.00%
+Rifle de Alcance [1] Arma 2.00%
+Elunium Diversos 2.00%
+Carta Venatu Carta 0.20%
+Onde encontrar
+3 mapas · 160 ao mesmo tempo
+juperos_01 ×70
+juperos_02 ×65
+jupe_core ×25

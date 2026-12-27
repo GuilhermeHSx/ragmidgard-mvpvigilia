@@ -1,0 +1,23 @@
+===== #2655
+Bola de Ferro Ensanguentada
+#2655 · Bloody_Iron_Ball · Both_Accessory
+Armadura
+Peso
+400.0
+Compra
+50.000z
+Venda
+—
+Nível mínimo
+1
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bring it on! [dica: MVP] Nv 99 100.00%
+Bafomé Miniboss Nv 98 10.00%
+Memória de Thanatos [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Bola de Ferro Ensanguentada
+Armadura
+Nível Mínimo: 1
+Classes: All, Novice, SuperNovice
+Peso: 400.0 Compra: 50.000z #2655

@@ -1,0 +1,43 @@
+===== #1919
+← Monstros
+Sombra da Gula
+#1919 · MOROCC_2
+Miniboss Sombrio 3 Demônio Médio
+Nível
+97
+HP
+190.000
+Ataque
+3500
+Defesa
+20
+EXP base
+65.000
+EXP classe
+120.000
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal da Escuridão Diversos 100.00%
+Fragmento da Escuridão Diversos 100.00%
+Cyfar Diversos 100.00%
+Oridecon Diversos 16.00%
+Escudo Cruzado [1] Armadura 1.50%
+Pele de Ventus [1] Armadura 0.30%
+Onde encontrar
+3 mapas · 107 ao mesmo tempo
+moc_fild22 ×60
+moc_fild21 ×46
+moc_fild20 ×1

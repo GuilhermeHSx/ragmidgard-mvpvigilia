@@ -1,0 +1,28 @@
+===== #2407
+Sapatilha de Cristal
+#2407 · Chrystal_Pumps · Shoes
+Armadura Refinável
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bMdef,10;
+bonus bLuk,5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 4.29%
+Alice Nv 62 0.60%
+Succubus Nv 85 0.60%
+Marionete Nv 41 0.20%
+Como aparece no jogo
+Sapatilha de Cristal
+Armadura
+Efeito neste servidor
+bonus bMdef,10;
+bonus bLuk,5;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2407

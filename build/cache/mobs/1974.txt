@@ -1,0 +1,42 @@
+===== #1974
+← Monstros
+Senhora das Banshees
+#1974 · BANSHEE_MASTER
+Sombrio 2 Demônio Médio
+Nível
+84
+HP
+47.222
+Ataque
+2666
+Defesa
+20
+EXP base
+30.000
+EXP classe
+24.000
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Velha Vestimenta Branca Diversos 100.00%
+Espólio Diversos 100.00%
+Escudo das Sombras [1] Armadura 4.00%
+Bata de Orleans [1] Armadura 2.00%
+Cachecol de Lã [1] Armadura 2.00%
+Estrela Maldita Armadura 0.40%
+Carta Banshee Master Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

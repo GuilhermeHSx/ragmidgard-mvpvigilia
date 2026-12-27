@@ -1,0 +1,43 @@
+===== #1065
+← Monstros
+Strouf
+#1065 · STROUF
+Água 3 Peixe Grande
+Nível
+48
+HP
+11.990
+Ataque
+200
+Defesa
+5
+EXP base
+3.080
+EXP classe
+2.098
+Dano que recebe por elemento
+Água 3
+Neutro 100%
+Água -25%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Nadadeira Diversos 100.00%
+Pluma Diversos 100.00%
+Guelra Diversos 100.00%
+Minério de Oridecon Diversos 23.00%
+Aquamarina Diversos 4.00%
+Bigode Grisalho Armadura 0.40%
+Tridente [3] Arma 0.40%
+Carta Strouf Carta 0.20%
+Onde encontrar
+1 mapa · 50 ao mesmo tempo
+iz_dun04 ×50

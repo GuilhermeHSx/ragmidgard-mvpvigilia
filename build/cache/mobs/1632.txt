@@ -1,0 +1,45 @@
+===== #1632
+← Monstros
+Gremlin
+#1632 · GREMLIN
+Sombrio 2 Demônio Grande
+Nível
+53
+HP
+9.280
+Ataque
+329
+Defesa
+29
+EXP base
+4.355
+EXP classe
+1.768
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Desejo das Trevas Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Ametista Diversos 20.00%
+Pedaço de Aeroplano Consumível 4.00%
+Velha Caixa Azul Consumível 0.40%
+Botas [1] Armadura 0.20%
+Rugido Sangrento Arma 0.20%
+Carta Gremlin Carta 0.20%
+Onde encontrar
+3 mapas · 25 ao mesmo tempo
+ra_san01 ×10
+ra_san02 ×10
+ra_san03 ×5

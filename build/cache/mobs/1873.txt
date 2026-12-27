@@ -1,0 +1,33 @@
+===== #1873
+← Monstros
+Belzebu
+#1873 · BEELZEBUB
+Miniboss Fantasma 4 Demônio Pequeno
+Nível
+98
+HP
+6.666.666
+Ataque
+4100
+Defesa
+40
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+abbey03 ×1

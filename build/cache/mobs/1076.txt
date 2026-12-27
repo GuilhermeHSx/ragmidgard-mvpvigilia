@@ -1,0 +1,42 @@
+===== #1076
+← Monstros
+Esqueleto
+#1076 · SKELETON
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+10
+HP
+234
+Ataque
+39
+Defesa
+10
+EXP base
+18
+EXP classe
+14
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osso Diversos 100.00%
+Jellopy Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Fracon Diversos 18.00%
+Maça [4] Arma 16.00%
+Anel de Caveira Armadura 6.00%
+Carta Esqueleto Carta 0.20%
+Onde encontrar
+1 mapa · 35 ao mesmo tempo
+pay_dun00 ×35

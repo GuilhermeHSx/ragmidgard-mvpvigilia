@@ -1,0 +1,26 @@
+===== #2515
+Asa de Águia [1]
+#2515 · Wing_Of_Eagle · Garment
+Armadura Refinável
+Peso
+30.0
+Compra
+20.000z
+Venda
+—
+Defesa
+1
+Slots
+1
+Nível mínimo
+85
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Memória de Thanatos [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Asa de Águia [1]
+Armadura
+Defesa: 1
+Nível Mínimo: 85
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 30.0 Compra: 20.000z #2515

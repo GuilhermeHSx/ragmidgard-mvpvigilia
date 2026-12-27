@@ -1,0 +1,26 @@
+===== #2229
+Elmo [1]
+#2229 · Helm_ · Head_Top
+Armadura Refinável
+Peso
+60.0
+Compra
+44.000z
+Venda
+—
+Defesa
+6
+Slots
+1
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Valquíria Randgris [dica: MVP] Nv 99 100.00%
+Cavaleiro Sangrento Nv 82 9.00%
+Seyren Windsor Nv 91 2.40%
+Baú do Tesouro Miniboss Nv 99 0.50%
+Como aparece no jogo
+Elmo [1]
+Armadura
+Defesa: 6
+Classes: Crusader, Knight, Swordman
+Peso: 60.0 Compra: 44.000z #2229

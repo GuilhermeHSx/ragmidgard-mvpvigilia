@@ -1,0 +1,43 @@
+===== #1716
+← Monstros
+Wyvern Dourado
+#1716 · ACIDUS_
+Vento 2 Dragão Grande
+Nível
+76
+HP
+39.111
+Ataque
+1180
+Defesa
+21
+EXP base
+14.392
+EXP classe
+4.203
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Canino de Dragão Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Bijuteria Azul Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Poção Azul Curativo 30.00%
+Erva Azul Curativo 30.00%
+Vento Bruto Diversos 4.00%
+Carta Acidus Azul Carta 0.20%
+Onde encontrar
+2 mapas · 70 ao mesmo tempo
+abyss_02 ×60
+abyss_03 ×10

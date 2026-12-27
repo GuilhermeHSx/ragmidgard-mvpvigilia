@@ -1,0 +1,43 @@
+===== #1995
+← Monstros
+Pinguicula
+#1995 · PINGUICULA
+Terra 3 Planta Médio
+Nível
+80
+HP
+13.680
+Ataque
+600
+Defesa
+25
+EXP base
+6.840
+EXP classe
+3.420
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha Afiada Diversos 100.00%
+Folha Gigante Diversos 100.00%
+Raiz Marrom Diversos 100.00%
+Flor Diversos 100.00%
+Chicote do Desequilíbrio [3] Arma 2.00%
+Folha Romântica Armadura 2.00%
+Broche de Pinguicula [1] Armadura 0.20%
+Onde encontrar
+2 mapas · 145 ao mesmo tempo
+spl_fild02 ×95
+spl_fild01 ×50

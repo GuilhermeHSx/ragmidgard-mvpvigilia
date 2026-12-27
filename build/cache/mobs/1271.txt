@@ -1,0 +1,45 @@
+===== #1271
+← Monstros
+Crocodilo
+#1271 · ALLIGATOR
+Água 1 Bruto Médio
+Nível
+42
+HP
+6.962
+Ataque
+315
+Defesa
+2
+EXP base
+1.379
+EXP classe
+866
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Uniforme Velho de Presidiário Diversos 100.00%
+Pele de Anolian Diversos 100.00%
+Minério de Oridecon Diversos 25.80%
+Semente de Yggdrasil Curativo 10.00%
+Carta Crocodilo Carta 0.20%
+Onde encontrar
+5 mapas · 140 ao mesmo tempo
+cmd_fild01 ×60
+cmd_fild04 ×40
+cmd_fild05 ×20
+cmd_fild02 ×10
+um_fild03 ×10

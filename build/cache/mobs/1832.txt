@@ -1,0 +1,48 @@
+===== #1832
+← Monstros
+Ifrit
+#1832 · IFRIT
+[dica: MVP] Fogo 4 Amorfo Grande
+Nível
+99
+HP
+7.700.000
+Ataque
+13530
+Defesa
+40
+EXP base
+3.154.321
+EXP classe
+3.114.520
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Flamejante Diversos 100.00%
+Fogo Infernal Arma 100.00%
+Língua de Fogo Arma 100.00%
+Couraça da Fúria Flamejante [1] Armadura 10.00%
+Anel Espiritual Armadura 5.00%
+Anel do Senhor das Chamas Armadura 5.00%
+Anel da Ressonância Armadura 5.00%
+Carta Ifrit Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Velho Álbum de Cartas 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+thor_v03 ×1

@@ -1,0 +1,35 @@
+===== #1662
+← Monstros
+Kavach Icarus
+#1662 · G_KAVAC
+Vento 2 Demihuman Médio
+Nível
+60
+HP
+7.899
+Ataque
+584
+Defesa
+12
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Caixa de Presente Consumível 2.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

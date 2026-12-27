@@ -1,0 +1,35 @@
+===== #1231
+Bazerald
+#1231 · Bazerald · Right_Hand
+Arma Dagger Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+70
+Nível mínimo
+36
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+bonus bInt,5;
+bonus bMatkRate,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rei Anubis [dica: MVP] Nv 99 8.00%
+Faraó [dica: MVP] Nv 93 2.00%
+Como aparece no jogo
+Bazerald
+Arma · Dagger
+Ataque: 70
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 36
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+bonus bInt,5;
+bonus bMatkRate,10;
+Peso: 50.0 Compra: 20z #1231

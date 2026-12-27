@@ -1,0 +1,37 @@
+===== #1189
+Krasnaya [3]
+#1189 · Krasnaya · Both_Hand
+Arma 2hSword Refinável
+Peso
+380.0
+Compra
+20z
+Venda
+—
+Ataque
+200
+Slots
+3
+Nível mínimo
+50
+Efeito neste servidor
+if (readparam(bStr)>=95) {
+bonus bBaseAtk,20;
+}
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Drake [dica: MVP] Nv 70 10.00%
+Como aparece no jogo
+Krasnaya [3]
+Arma · 2hSword
+Ataque: 200
+Alcance: 2
+Nível da Arma: 2
+Nível Mínimo: 50
+Efeito neste servidor
+if (readparam(bStr)>=95) {
+bonus bBaseAtk,20;
+}
+Classes: Crusader, Knight, Swordman
+Peso: 380.0 Compra: 20z #1189

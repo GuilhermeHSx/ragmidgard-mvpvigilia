@@ -1,0 +1,44 @@
+===== #1291
+← Monstros
+Aparição
+#1291 · WRAITH_DEAD
+Morto-Vivo 4 Morto-Vivo Grande
+Nível
+74
+HP
+43.021
+Ataque
+1366
+Defesa
+25
+EXP base
+10.341
+EXP classe
+3.618
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tecido Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Limão Curativo 60.00%
+Velha Caixa Azul Consumível 20.00%
+Véu de Noiva Armadura 2.00%
+Manteau [1] Armadura 1.60%
+Diamante de 3 quilates Diversos 1.00%
+Carta Aparição Carta 0.20%
+Onde encontrar
+2 mapas · 22 ao mesmo tempo
+gld_dun04 ×20
+gef_dun03 ×2

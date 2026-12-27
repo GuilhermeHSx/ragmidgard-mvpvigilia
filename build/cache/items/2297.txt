@@ -1,0 +1,24 @@
+===== #2297
+Máscara de Goblin
+#2297 · Goblini_Mask · Head_Low, Head_Mid
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Defesa
+1
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Goblin Nv 25 0.60%
+Goblin Nv 24 0.60%
+Goblin Arqueiro Nv 28 0.60%
+Kublin [dica: MVP] Nv 85 0.30%
+Como aparece no jogo
+Máscara de Goblin
+Armadura
+Defesa: 1
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2297

@@ -1,0 +1,67 @@
+===== #1261
+← Monstros
+Rosa Selvagem
+#1261 · WILD_ROSE
+Vento 1 Bruto Pequeno
+Nível
+38
+HP
+2.980
+Ataque
+315
+Defesa
+0
+EXP base
+1.113
+EXP classe
+688
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cyfar Diversos 100.00%
+Flecha Sombria Munição 100.00%
+Ração para Monstros Curativo 100.00%
+Casca de Maçã Armadura 24.00%
+Rosa Eterna Diversos 10.00%
+Peixe Podre Consumível 7.00%
+Coleira Vermelha Equipamento de Pet 0.60%
+Laço Grande Armadura 0.40%
+Carta Rosa Selvagem Carta 0.20%
+Onde encontrar
+24 mapas · 94 ao mesmo tempo
+gef_fild05 ×50
+ra_fild04 ×10
+yuno_fild02 ×5
+yuno_fild08 ×5
+yuno_fild09 ×5
+prontera ×1
+morocc ×1
+alberta ×1
+aldebaran ×1
+geffen ×1
+payon ×1
+comodo ×1
+izlude ×1
+yuno ×1
+einbroch ×1
+lighthalzen ×1
+hugel ×1
+umbala ×1
+amatsu ×1
+gonryun ×1
+louyang ×1
+ayothaya ×1
+moscovia ×1
+einbech ×1

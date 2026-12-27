@@ -1,0 +1,41 @@
+===== #1240
+← Monstros
+Picky
+#1240 · META_PICKY
+Fogo 1 Bruto Pequeno
+Nível
+3
+HP
+80
+Ataque
+9
+Defesa
+0
+EXP base
+4
+EXP classe
+3
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Plumas de Ave Diversos 100.00%
+Pluma Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Leite Curativo 70.00%
+Camisa de Algodão [1] Armadura 30.00%
+Gema Amarela Diversos 12.00%
+Carta Picky Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

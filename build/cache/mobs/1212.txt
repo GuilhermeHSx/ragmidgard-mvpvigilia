@@ -1,0 +1,40 @@
+===== #1212
+← Monstros
+Mão de Ferro
+#1212 · IRON_FIST
+Neutro 3 Inseto Médio
+Nível
+47
+HP
+4.221
+Ataque
+430
+Defesa
+40
+EXP base
+1.435
+EXP classe
+1.520
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cauda de Escorpião de Aço Diversos 100.00%
+Minério de Ferro Diversos 100.00%
+Ferro Diversos 60.00%
+Minério de Elunium Diversos 48.18% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Aço Diversos 36.00%
+Carta Mão de Ferro Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

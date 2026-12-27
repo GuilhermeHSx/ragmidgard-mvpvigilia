@@ -1,0 +1,52 @@
+===== #509
+Erva Branca
+#509 · White_Herb
+Curativo
+Peso
+0.8
+Compra
+120z
+Venda
+—
+Efeito neste servidor
+itemheal rand(75,115),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (32)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Verit Nv 38 100.00%
+Carniçal Nv 40 100.00%
+Sorrateiro Nv 43 100.00%
+Cavalo-Marinho Nv 36 100.00%
+Planta Branca Nv 1 100.00%
+Planta Brilhante Nv 1 100.00%
+Angeling Miniboss Nv 20 100.00%
+Druida Maligno Nv 58 100.00%
+Khalitzburg Nv 63 100.00%
+Petite Nv 44 100.00%
+Petite Nv 45 100.00%
+Orc Arqueiro Nv 49 100.00%
+Jirtas Nv 63 100.00%
+Rybio Nv 71 100.00%
+Fendark Nv 73 100.00%
+Escaravelho Nv 46 100.00%
+Talo de Verme Nv 40 100.00%
+Sasquatch Nv 30 100.00%
+Carat Nv 51 100.00%
+Relógio Nv 60 100.00%
+Ilusão das Trevas Miniboss Nv 77 100.00%
+Majoruros Nv 66 100.00%
+Coelho Nv 58 100.00%
+Golem de Lava Nv 77 100.00%
+Labareda Nv 43 100.00%
+Incubus Nv 75 100.00%
+Miyabi Ningyo Nv 33 100.00%
+Yeti Nv 60 100.00%
+Cavalo-Marinho Nv 36 100.00%
+Sapo de Thara Nv 22 6.00%
+Mostrando 30 de 32.
+Como aparece no jogo
+Erva Branca
+Curativo
+Efeito neste servidor
+itemheal rand(75,115),0;
+Peso: 0.8 Compra: 120z #509

@@ -1,0 +1,40 @@
+===== #2071
+← Monstros
+Mula Sem Cabeça
+#2071 · HEADLESS_MULE
+Fogo 3 Demônio Grande
+Nível
+80
+HP
+20.065
+Ataque
+903
+Defesa
+33
+EXP base
+6.666
+EXP classe
+4.111
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ferradura em Chamas Diversos 100.00%
+Coração Incandescente Diversos 100.00%
+Pelugem Incandescente Diversos 100.00%
+Armadura Metálica [1] Armadura 1.20% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Jamadhar [1] Arma 0.40%
+Escama Invertida Arma 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

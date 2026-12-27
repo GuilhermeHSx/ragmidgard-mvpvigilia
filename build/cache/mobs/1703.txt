@@ -1,0 +1,49 @@
+===== #1703
+← Monstros
+Senhora do Conforto
+#1703 · SOLACE
+Miniboss Sagrado 3 Anjo Médio
+Nível
+77
+HP
+25.252
+Ataque
+1392
+Defesa
+21
+EXP base
+21.000
+EXP classe
+25.110
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Granada Diversos 100.00%
+Pena Azul Diversos 20.00%
+Harpa [1] Arma 10.00%
+Pedra do Sábio Consumível 5.00%
+Harpa [2] Arma 5.00%
+Selo Maldito Diversos 5.00%
+Anel [1] Armadura 0.10%
+Carta Conforto Carta 0.01%
+Onde encontrar
+7 mapas · 51 ao mesmo tempo
+tha_t09 ×20
+tha_t07 ×7
+tha_t08 ×5
+tha_t10 ×5
+tha_t11 ×5
+tha_t12 ×5
+tha_t01 ×4

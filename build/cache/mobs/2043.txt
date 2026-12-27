@@ -1,0 +1,35 @@
+===== #2043
+← Monstros
+Artilharia Arcana
+#2043 · MAGICDECOY_FIRE
+Fogo 1 Amorfo Médio
+Nível
+100
+HP
+2.500
+Ataque
+150
+Defesa
+16
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Aço Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

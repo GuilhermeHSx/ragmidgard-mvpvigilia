@@ -1,0 +1,43 @@
+===== #1864
+← Monstros
+Massacre
+#1864 · ZOMBIE_SLAUGHTER
+Morto-Vivo 3 Morto-Vivo Médio
+Nível
+77
+HP
+43.000
+Ataque
+1055
+Defesa
+35
+EXP base
+12.000
+EXP classe
+8.500
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Atordoante Diversos 100.00%
+Espólio Diversos 100.00%
+Utensílio Rural Quebrado Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Foice de Platina [1] Arma 2.00%
+Carta Massacre Carta 0.20%
+Onde encontrar
+3 mapas · 252 ao mesmo tempo
+abbey02 ×210
+abbey01 ×30
+nameless_n ×12

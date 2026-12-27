@@ -1,0 +1,30 @@
+===== #1217
+Stiletto [3]
+#1217 · Stiletto_ · Right_Hand
+Arma Dagger Refinável
+Peso
+70.0
+Compra
+19.500z
+Venda
+—
+Ataque
+87
+Slots
+3
+Nível mínimo
+12
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pasana Nv 61 30.00%
+Lobo do Deserto Nv 27 28.00%
+Tirfing Miniboss Nv 71 4.00%
+Sohee Nv 33 1.00%
+Como aparece no jogo
+Stiletto [3]
+Arma · Dagger
+Ataque: 87
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 12
+Peso: 70.0 Compra: 19.500z #1217

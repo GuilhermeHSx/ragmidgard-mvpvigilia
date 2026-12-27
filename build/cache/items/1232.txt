@@ -1,0 +1,38 @@
+===== #1232
+Adaga do Algoz
+#1232 · Assasin_Dagger · Right_Hand
+Arma Dagger Refinável
+Peso
+60.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+36
+Efeito neste servidor
+bonus bMaxHPrate,20;
+bonus bMaxSPrate,15;
+bonus bAspdRate,2;
+bonus bAtkEle,Ele_Dark;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algoz Eremes [dica: MVP] Nv 99 100.00%
+Osíris [dica: MVP] Nv 78 15.00%
+Como aparece no jogo
+Adaga do Algoz
+Arma · Dagger
+Ataque: 140
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 36
+Efeito neste servidor
+bonus bMaxHPrate,20;
+bonus bMaxSPrate,15;
+bonus bAspdRate,2;
+bonus bAtkEle,Ele_Dark;
+Classes: Assassin
+Peso: 60.0 Compra: 20z #1232

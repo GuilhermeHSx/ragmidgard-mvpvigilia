@@ -1,0 +1,42 @@
+===== #1514
+← Monstros
+Zhu Po Long
+#1514 · DANCING_DRAGON
+Vento 2 Dragão Médio
+Nível
+54
+HP
+9.136
+Ataque
+550
+Defesa
+39
+EXP base
+3.030
+EXP classe
+769
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dentadura da Máscara do Dragão Diversos 100.00%
+Chifre de Dragão Diversos 100.00%
+Pequena Boneca Fantasma Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Novelo Diversos 100.00%
+Carta Zhu Po Long Carta 0.20%
+Onde encontrar
+2 mapas · 30 ao mesmo tempo
+lou_dun03 ×25
+lou_dun02 ×5

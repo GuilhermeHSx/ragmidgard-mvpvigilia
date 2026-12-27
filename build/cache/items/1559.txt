@@ -1,0 +1,35 @@
+===== #1559
+Herança do Dragão
+#1559 · Legacy_Of_Dragon · Right_Hand
+Arma Book Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+130
+Nível mínimo
+70
+Efeito neste servidor
+bonus bInt,3;
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bSPGainRace,RC_Dragon,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dragão Mutante Miniboss Nv 65 10.00%
+Como aparece no jogo
+Herança do Dragão
+Arma · Book
+Ataque: 130
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bInt,3;
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bSPGainRace,RC_Dragon,10;
+Classes: Priest, Sage, StarGladiator
+Peso: 70.0 Compra: 20z #1559

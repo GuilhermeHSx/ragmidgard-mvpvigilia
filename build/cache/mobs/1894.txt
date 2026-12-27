@@ -1,0 +1,35 @@
+===== #1894
+← Monstros
+Aguaring
+#1894 · POURING
+Miniboss Fantasma 3 Planta Pequeno
+Nível
+50
+HP
+100.000
+Ataque
+550
+Defesa
+20
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Anti-Térmico Curativo 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

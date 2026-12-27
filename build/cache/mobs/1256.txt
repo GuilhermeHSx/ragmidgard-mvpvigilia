@@ -1,0 +1,46 @@
+===== #1256
+← Monstros
+Peste
+#1256 · PEST
+Sombrio 2 Bruto Pequeno
+Nível
+40
+HP
+3.240
+Ataque
+375
+Defesa
+0
+EXP base
+1.238
+EXP classe
+752
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Minhoca Diversos 100.00%
+Gema Vermelha Diversos 50.00%
+Brigan Diversos 40.00%
+Minério de Oridecon Diversos 23.00%
+Analgésico Consumível 20.00%
+Sangue de Animal Diversos 2.00%
+Carta Peste Carta 0.20%
+Onde encontrar
+5 mapas · 85 ao mesmo tempo
+cmd_fild03 ×30
+beach_dun ×20
+tur_dun01 ×15
+tur_dun02 ×15
+cmd_fild05 ×5

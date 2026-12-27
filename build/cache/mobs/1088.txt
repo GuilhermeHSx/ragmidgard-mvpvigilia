@@ -1,0 +1,45 @@
+===== #1088
+← Monstros
+Vocal
+#1088 · VOCAL
+Terra 1 Inseto Médio
+Nível
+18
+HP
+3.016
+Ataque
+71
+Defesa
+10
+EXP base
+110
+EXP classe
+88
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Perna de Gafanhoto Diversos 100.00%
+Esmeralda Diversos 100.00%
+Boneco de Rocker Diversos 100.00%
+Reencarnação do Anjo [1] Armadura 100.00%
+Poção da Concentração Consumível 100.00%
+Chapéu Romântico Armadura 10.00%
+Violão da Brisa Gentil Arma 2.00%
+Carta Vocal Carta 0.20%
+Onde encontrar
+3 mapas · 3 ao mesmo tempo
+prt_maze03 ×1
+prt_fild04 ×1
+prt_fild07 ×1

@@ -1,0 +1,25 @@
+===== #1019
+Tronco
+#1019 · Wooden_Block
+Diversos
+Peso
+1.0
+Compra
+60z
+Venda
+—
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Névoa Nv 38 100.00%
+Relógio Nv 60 100.00%
+Guardião da Floresta Nv 40 100.00%
+Batedor Nv 63 100.00%
+Agressor Nv 59 100.00%
+Karakasa Nv 30 100.00%
+Atirador de Pedras Nv 42 100.00%
+Salgueiro Ancião Nv 20 70.00%
+Salgueiro Nv 4 20.00%
+Como aparece no jogo
+Tronco
+Diversos
+Peso: 1.0 Compra: 60z #1019

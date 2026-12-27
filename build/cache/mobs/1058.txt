@@ -1,0 +1,44 @@
+===== #1058
+← Monstros
+Metaller
+#1058 · METALLER
+Fogo 1 Inseto Médio
+Nível
+22
+HP
+926
+Ataque
+131
+Defesa
+15
+EXP base
+241
+EXP classe
+152
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Perna de Gafanhoto Diversos 100.00%
+Casca Diversos 100.00%
+Scell Diversos 80.00%
+Sangue Escarlate Diversos 12.00%
+Minério de Elunium Diversos 9.80%
+Planta da Melodia Diversos 4.00%
+Violão da Paixão Ardente Arma 2.00%
+Carta Metaller Carta 0.20%
+Onde encontrar
+2 mapas · 30 ao mesmo tempo
+moc_fild20 ×20
+moc_fild18 ×10

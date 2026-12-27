@@ -1,0 +1,47 @@
+===== #1401
+← Monstros
+Shinobi
+#1401 · SHINOBI
+Sombrio 3 Demihuman Médio
+Nível
+69
+HP
+12.700
+Ataque
+460
+Defesa
+34
+EXP base
+4.970
+EXP classe
+3.010
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Shuriken Despedaçado Diversos 100.00%
+Cyfar Diversos 100.00%
+Máscara Ninja Diversos 100.00%
+Cinto Shinobi Armadura 20.00%
+Kuloren Consumível 4.00%
+Murasame [2] Arma 1.00%
+Cantil de Vinho Equipamento de Pet 0.60%
+Indumentária Ninja Armadura 0.40%
+Traje de Gatuno [1] Armadura 0.20%
+Carta Shinobi Carta 0.20%
+Onde encontrar
+3 mapas · 59 ao mesmo tempo
+ama_dun03 ×55
+ama_dun01 ×2
+ama_dun02 ×2

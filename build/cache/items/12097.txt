@@ -1,0 +1,24 @@
+===== #12097
+Espetinho Sortido
+#12097 · Luk_Dish07
+Curativo
+Peso
+5.0
+Compra
+40.000z
+Venda
+—
+Efeito neste servidor
+sc_start SC_LUKFOOD,1200000,7;
+percentheal 7,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Antonio Sombrio Miniboss Nv 90 2.00%
+Como aparece no jogo
+Espetinho Sortido
+Curativo
+Efeito neste servidor
+sc_start SC_LUKFOOD,1200000,7;
+percentheal 7,3;
+Peso: 5.0 Compra: 40.000z #12097

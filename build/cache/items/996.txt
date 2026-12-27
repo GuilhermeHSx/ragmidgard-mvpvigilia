@@ -1,0 +1,28 @@
+===== #996
+Vento Bruto
+#996 · Rough_Wind
+Diversos
+Peso
+30.0
+Compra
+3.000z
+Venda
+—
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Xamã do Vento Nv 51 20.00%
+Beholder Invasor Nv 56 20.00%
+Mestre Beholder Nv 70 20.00%
+Grifo Miniboss Nv 72 15.00%
+Mosca Caçadora Nv 42 6.00%
+Wyvern Dourado Nv 76 4.00%
+Breeze Nv 56 2.00%
+Soldadinho de Chumbo Nv 35 1.00%
+Galion Miniboss Nv 44 1.00%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Abelha-Rainha Nv 74 33.33%
+Como aparece no jogo
+Vento Bruto
+Diversos
+Peso: 30.0 Compra: 3.000z #996

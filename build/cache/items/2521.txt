@@ -1,0 +1,31 @@
+===== #2521
+Cardigã Angelical [1]
+#2521 · Angel's_Warmth · Garment
+Armadura Refinável
+Peso
+40.0
+Compra
+10.000z
+Venda
+—
+Defesa
+2
+Slots
+1
+Nível mínimo
+20
+Efeito neste servidor
+bonus bHPrecovRate,5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lobo Errante Miniboss Nv 24 100.00%
+Como aparece no jogo
+Cardigã Angelical [1]
+Armadura
+Defesa: 2
+Nível Mínimo: 20
+Efeito neste servidor
+bonus bHPrecovRate,5;
+Classes: Novice, SuperNovice
+Peso: 40.0 Compra: 10.000z #2521

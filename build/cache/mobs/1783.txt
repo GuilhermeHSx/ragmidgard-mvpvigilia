@@ -1,0 +1,46 @@
+===== #1783
+← Monstros
+Galion
+#1783 · GALION
+Miniboss Vento 2 Bruto Médio
+Nível
+44
+HP
+32.240
+Ataque
+336
+Defesa
+11
+EXP base
+10.020
+EXP classe
+3.368
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Carne Estragada Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Vento Bruto Diversos 1.00%
+Ulfhedinn [1] Armadura 0.50%
+Carta Galion Carta 0.01%
+Onde encontrar
+7 mapas · 103 ao mesmo tempo
+ra_fild03 ×35
+ra_fild07 ×20
+ra_fild10 ×20
+ra_fild02 ×15
+ra_fild01 ×5
+ve_fild05 ×5
+ra_fild04 ×3

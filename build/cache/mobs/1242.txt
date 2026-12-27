@@ -1,0 +1,47 @@
+===== #1242
+← Monstros
+Marin
+#1242 · MARIN
+Água 2 Planta Médio
+Nível
+15
+HP
+742
+Ataque
+39
+Defesa
+0
+EXP base
+66
+EXP classe
+44
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garleta Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Bala Curativo 70.00%
+Rajada Congelante Nível 1 Consumível 20.00%
+Erva Azul Curativo 15.00%
+Aquamarina Diversos 8.00%
+Chapéu de Poring Armadura 0.20%
+Carta Marin Carta 0.20%
+Onde encontrar
+5 mapas · 90 ao mesmo tempo
+xmas_fild01 ×35
+xmas_dun01 ×20
+yuno_fild03 ×20
+pay_fild04 ×10
+sec_in02 ×5

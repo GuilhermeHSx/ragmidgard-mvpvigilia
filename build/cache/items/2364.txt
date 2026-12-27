@@ -1,0 +1,33 @@
+===== #2364
+Armadura de Meteo [1]
+#2364 · Meteo_Plate_Armor · Armor
+Armadura Refinável
+Peso
+300.0
+Compra
+20z
+Venda
+—
+Defesa
+10
+Slots
+1
+Nível mínimo
+55
+Efeito neste servidor
+bonus2 bResEff,Eff_Stun,3000;
+bonus2 bResEff,Eff_Freeze,3000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Salamandra Miniboss Nv 91 2.00%
+Como aparece no jogo
+Armadura de Meteo [1]
+Armadura
+Defesa: 10
+Nível Mínimo: 55
+Efeito neste servidor
+bonus2 bResEff,Eff_Stun,3000;
+bonus2 bResEff,Eff_Freeze,3000;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 300.0 Compra: 20z #2364

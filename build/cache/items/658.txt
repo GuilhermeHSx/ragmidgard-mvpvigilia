@@ -1,0 +1,51 @@
+===== #658
+União da Tribo
+#658 · Union_Of_Tribe
+Consumível
+Peso
+50.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+guildgetexp rand(600000,1200000);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (30)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+General Tartaruga [dica: MVP] Nv 97 0.10%
+Como aparece no jogo
+União da Tribo
+Consumível
+Efeito neste servidor
+guildgetexp rand(600000,1200000);
+Peso: 50.0 Compra: 2z #658

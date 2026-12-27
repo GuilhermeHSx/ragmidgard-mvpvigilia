@@ -1,0 +1,48 @@
+===== #1174
+← Monstros
+Percevejo
+#1174 · STAINER
+Vento 1 Inseto Pequeno
+Nível
+16
+HP
+538
+Ataque
+53
+Defesa
+10
+EXP base
+105
+EXP classe
+70
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco Arco-Íris Diversos 100.00%
+Garleta Diversos 100.00%
+Minério de Ferro Diversos 60.00%
+Frescor do Vento Diversos 14.00%
+Emveretarcon Diversos 6.00%
+Minério de Elunium Diversos 5.00%
+Casca Rija Diversos 2.00%
+Carta Percevejo Carta 0.20%
+Onde encontrar
+6 mapas · 155 ao mesmo tempo
+mjolnir_06 ×70
+mjolnir_01 ×20
+mjolnir_09 ×20
+yuno_fild09 ×20
+yuno_fild10 ×20
+prt_maze01 ×5

@@ -1,0 +1,28 @@
+===== #4408
+Carta Pesar Noturno
+#4408 · Gloom_Under_Night_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bAddEle,Ele_Holy,40;
+bonus2 bAddEle,Ele_Dark,40;
+bonus2 bAddRace,RC_Angel,40;
+bonus2 bAddRace,RC_Demon,40;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pesar Noturno [dica: MVP] Nv 89 0.01%
+Como aparece no jogo
+Carta Pesar Noturno
+Carta
+Efeito neste servidor
+bonus2 bAddEle,Ele_Holy,40;
+bonus2 bAddEle,Ele_Dark,40;
+bonus2 bAddRace,RC_Angel,40;
+bonus2 bAddRace,RC_Demon,40;
+Peso: 1.0 Compra: 20z #4408

@@ -1,0 +1,31 @@
+===== #5128
+Elmo de Goibne
+#5128 · Goibne's_Helmet · Head_Top
+Armadura Refinável
+Peso
+50.0
+Compra
+30.000z
+Venda
+—
+Defesa
+5
+Nível mínimo
+54
+Efeito neste servidor
+bonus bVit,3;
+bonus bMdef,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pesar de Thanatos Miniboss Nv 83 100.00%
+Como aparece no jogo
+Elmo de Goibne
+Armadura
+Defesa: 5
+Nível Mínimo: 54
+Efeito neste servidor
+bonus bVit,3;
+bonus bMdef,3;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 30.000z #5128

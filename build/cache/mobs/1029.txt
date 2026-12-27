@@ -1,0 +1,45 @@
+===== #1029
+← Monstros
+Isis
+#1029 · ISIS
+Sombrio 1 Demônio Grande
+Nível
+47
+HP
+7.003
+Ataque
+423
+Defesa
+10
+EXP base
+3.709
+EXP classe
+1.550
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Escamada Diversos 100.00%
+Escama Brilhante Diversos 100.00%
+Diamante Rachado Diversos 30.00%
+Diamante de 3 quilates Diversos 4.00%
+Bracelete da Obediência Consumível 4.00%
+Tiara [1] Armadura 1.00%
+Diamante de 2 quilates Diversos 1.00%
+Colar Armadura 0.20%
+Carta Ísis Carta 0.20%
+Onde encontrar
+2 mapas · 55 ao mesmo tempo
+moc_pryd04 ×50
+moc_pryd02 ×5

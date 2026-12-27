@@ -1,0 +1,38 @@
+===== #13303
+Shuriken de Fogo Huuma
+#13303 · Huuma_Blaze · Both_Hand
+Arma Huuma Refinável
+Peso
+150.0
+Compra
+78.000z
+Venda
+—
+Ataque
+185
+Nível mínimo
+55
+Efeito neste servidor
+bonus bUnbreakableWeapon;
+bonus bAtkEle,Ele_Fire;
+bonus bDex,-2;
+bonus3 bAutoSpell,"MG_FIREBALL",5,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Samurai Encarnado [dica: MVP] Nv 71 100.00%
+Imp Nv 76 0.60%
+Como aparece no jogo
+Shuriken de Fogo Huuma
+Arma · Huuma
+Ataque: 185
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bUnbreakableWeapon;
+bonus bAtkEle,Ele_Fire;
+bonus bDex,-2;
+bonus3 bAutoSpell,"MG_FIREBALL",5,30;
+Classes: Ninja
+Peso: 150.0 Compra: 78.000z #13303

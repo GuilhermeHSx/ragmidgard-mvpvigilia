@@ -1,0 +1,43 @@
+===== #1044
+← Monstros
+Obeaune
+#1044 · OBEAUNE
+Água 2 Peixe Médio
+Nível
+31
+HP
+3.952
+Ataque
+141
+Defesa
+0
+EXP base
+644
+EXP classe
+407
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração de Sereia Diversos 100.00%
+Nadadeira Diversos 100.00%
+Rosa Eterna Diversos 6.00%
+Gelo Místico Diversos 2.60%
+Manto Sagrado [1] Armadura 2.00%
+Aquamarina Diversos 2.00%
+Barbatanas Armadura 0.20%
+Carta Obeaune Carta 0.20%
+Onde encontrar
+1 mapa · 40 ao mesmo tempo
+iz_dun02 ×40

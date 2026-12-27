@@ -1,0 +1,36 @@
+===== #1877
+← Monstros
+Cristal
+#1877 · CRYSTAL_5
+Miniboss Neutro 1 Amorfo Pequeno
+Nível
+1
+HP
+15
+Ataque
+0
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Caixa de Presente Consumível 10.00%
+Ouro Especial Diversos 1.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

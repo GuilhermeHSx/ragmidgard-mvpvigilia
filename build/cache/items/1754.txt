@@ -1,0 +1,29 @@
+===== #1754
+Flecha de Cristal
+#1754 · Crystal_Arrow · Ammo
+Munição Arrow
+Peso
+0.2
+Compra
+3z
+Venda
+—
+Ataque
+30
+Nível mínimo
+1
+Efeito neste servidor
+bonus bAtkEle,Ele_Water;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Anolian Nv 61 100.00%
+Como aparece no jogo
+Flecha de Cristal
+Munição · Arrow
+Ataque: 30
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bAtkEle,Ele_Water;
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.2 Compra: 3z #1754

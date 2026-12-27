@@ -1,0 +1,30 @@
+===== #1152
+Espada Matadora [3]
+#1152 · Slayer_ · Both_Hand
+Arma 2hSword Refinável
+Peso
+130.0
+Compra
+15.000z
+Venda
+—
+Ataque
+90
+Slots
+3
+Nível mínimo
+18
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Egnigem Cenia Nv 58 16.00%
+Mysteltainn Miniboss Nv 76 7.00%
+Besouro-Ladrão Macho Nv 19 2.00%
+Como aparece no jogo
+Espada Matadora [3]
+Arma · 2hSword
+Ataque: 90
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 18
+Classes: Crusader, Knight, Swordman
+Peso: 130.0 Compra: 15.000z #1152

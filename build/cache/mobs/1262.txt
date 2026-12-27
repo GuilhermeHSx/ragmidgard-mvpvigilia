@@ -1,0 +1,44 @@
+===== #1262
+← Monstros
+Dragão Mutante
+#1262 · MUTANT_DRAGON
+Miniboss Fogo 2 Dragão Grande
+Nível
+65
+HP
+62.600
+Ataque
+2400
+Defesa
+15
+EXP base
+4.730
+EXP classe
+3.536
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Piroxênio Diversos 100.00%
+Canino de Dragão Diversos 50.00%
+Escama de Dragão Diversos 50.00%
+Bandagem Estragada Diversos 50.00%
+Herança do Dragão Arma 10.00%
+Sopro do Dragão [1] Armadura 5.00%
+Carta Dragão Mutante Carta 0.01%
+Onde encontrar
+2 mapas · 5 ao mesmo tempo
+hu_fild05 ×4
+cmd_fild03 ×1

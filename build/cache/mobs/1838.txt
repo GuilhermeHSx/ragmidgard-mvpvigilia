@@ -1,0 +1,43 @@
+===== #1838
+← Monstros
+Golpeador
+#1838 · KNOCKER
+Terra 1 Demônio Pequeno
+Nível
+50
+HP
+7.755
+Ataque
+889
+Defesa
+28
+EXP base
+2.202
+EXP classe
+4.023
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bigode de Anão Ancião Diversos 100.00%
+Carvão Diversos 30.00%
+Natureza Grandiosa Diversos 6.00%
+Laço Armadura 2.00%
+Arco da Terra [1] Arma 1.00%
+Escudo Farpado [1] Armadura 0.60%
+Orelhas de Elfo Armadura 0.20%
+Carta Golpeador Carta 0.20%
+Onde encontrar
+1 mapa · 55 ao mesmo tempo
+thor_v02 ×55

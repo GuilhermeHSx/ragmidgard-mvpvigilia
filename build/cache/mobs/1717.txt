@@ -1,0 +1,42 @@
+===== #1717
+← Monstros
+Ferus
+#1717 · FERUS_
+Terra 2 Dragão Grande
+Nível
+69
+HP
+21.182
+Ataque
+930
+Defesa
+14
+EXP base
+6.750
+EXP classe
+2.230
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Peixe Fresco Curativo 100.00%
+Canino de Dragão Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Bijuteria Verde Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Natureza Grandiosa Diversos 4.00%
+Carta Ferus Verde Carta 0.20%
+Onde encontrar
+2 mapas · 65 ao mesmo tempo
+abyss_01 ×55
+abyss_03 ×10

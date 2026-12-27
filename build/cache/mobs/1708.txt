@@ -1,0 +1,48 @@
+===== #1708
+← Monstros
+Memória de Thanatos
+#1708 · THANATOS
+[dica: MVP] Fantasma 4 Demônio Grande
+Nível
+99
+HP
+445.660
+Ataque
+3812
+Defesa
+35
+EXP base
+3.666.000
+EXP classe
+2.145.060
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arca de Tesouro Diversos 100.00%
+Manteau de Morrigane Armadura 100.00%
+Peça de Armadura de Esqueleto Diversos 100.00%
+Armadura Legionária [1] Armadura 100.00%
+Grevas [1] Armadura 100.00%
+Asa de Águia [1] Armadura 100.00%
+Bola de Ferro Ensanguentada Armadura 7.00%
+Carta Memória de Thanatos Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+thana_boss ×1

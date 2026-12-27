@@ -1,0 +1,25 @@
+===== #4147
+Carta Bafomé
+#4147 · Baphomet_Card · Right_Hand
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bHit,-10;
+bonus bSplashRange,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 81 0.01%
+Bafomé Miniboss Nv 98 0.01%
+Como aparece no jogo
+Carta Bafomé
+Carta
+Efeito neste servidor
+bonus bHit,-10;
+bonus bSplashRange,1;
+Peso: 1.0 Compra: 20z #4147

@@ -1,0 +1,42 @@
+===== #1980
+← Monstros
+Kublin
+#1980 · KUBLIN
+[dica: MVP] Terra 1 Demihuman Médio
+Nível
+85
+HP
+1.176.000
+Ataque
+1180
+Defesa
+20
+EXP base
+100.000
+EXP classe
+100.000
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Ferro Diversos 27.00%
+Minério de Oridecon Diversos 4.30%
+Máscara de Goblin Armadura 0.30%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Picareta 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

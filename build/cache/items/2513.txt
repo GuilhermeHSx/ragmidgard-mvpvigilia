@@ -1,0 +1,35 @@
+===== #2513
+Robe da Donzela Celestial [1]
+#2513 · Celestial_Robe · Garment
+Armadura Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+80
+Dropado por (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Margaretha Sorin [dica: MVP] Nv 99 100.00%
+Arquimaga Kathryne [dica: MVP] Nv 99 100.00%
+Pesar Noturno [dica: MVP] Nv 89 100.00%
+Bafomé Miniboss Nv 98 100.00%
+Entweihen Crothen Miniboss Nv 90 100.00%
+Cavaleiro Sangrento Miniboss Nv 82 20.00%
+Baú do Tesouro Miniboss Nv 99 0.40%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Lady Branca Nv 85 33.33%
+Como aparece no jogo
+Robe da Donzela Celestial [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 80
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 20z #2513

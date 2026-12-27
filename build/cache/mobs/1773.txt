@@ -1,0 +1,47 @@
+===== #1773
+← Monstros
+Hodremlin
+#1773 · HODREMLIN
+Sombrio 3 Demônio Médio
+Nível
+61
+HP
+12.180
+Ataque
+845
+Defesa
+29
+EXP base
+6.782
+EXP classe
+2.022
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fruta Espinhosa Escarlate Curativo 100.00%
+Desejo das Trevas Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Runa Sangrenta Diversos 100.00%
+Areia Estelar de Bruxa Diversos 100.00%
+Passo das Sombras Armadura 2.00%
+Botas [1] Armadura 0.40%
+Carta Hodremlin Carta 0.20%
+Onde encontrar
+5 mapas · 99 ao mesmo tempo
+ra_san03 ×60
+ra_san05 ×20
+ra_san04 ×10
+ra_san01 ×6
+ra_san02 ×3

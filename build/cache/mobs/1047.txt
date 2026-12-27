@@ -1,0 +1,46 @@
+===== #1047
+← Monstros
+Ovo de PecoPeco
+#1047 · PECOPECO_EGG
+Neutro 3 Amorfo Pequeno
+Nível
+3
+HP
+420
+Ataque
+1
+Defesa
+20
+EXP base
+4
+EXP classe
+4
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Diversos 100.00%
+Garrafa Vazia Diversos 100.00%
+Erva Vermelha Curativo 96.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Fracon Diversos 50.00%
+Prato de Porcelana Diversos 2.00%
+Vembrassa [1] Armadura 0.40%
+Carta Ovo de PecoPeco Carta 0.20%
+Onde encontrar
+5 mapas · 165 ao mesmo tempo
+moc_fild07 ×50
+moc_fild02 ×40
+moc_fild12 ×35
+moc_fild01 ×20
+prt_fild09 ×20

@@ -1,0 +1,30 @@
+===== #1701
+Arco [3]
+#1701 · Bow · Both_Hand
+Arma Bow Refinável
+Peso
+50.0
+Compra
+1.000z
+Venda
+—
+Ataque
+15
+Slots
+3
+Nível mínimo
+4
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esqueleto Arqueiro Nv 31 30.00%
+Raydric Arqueiro Nv 52 30.00%
+Arqueiro Guardião Miniboss Nv 80 5.00%
+Como aparece no jogo
+Arco [3]
+Arma · Bow
+Ataque: 15
+Alcance: 5
+Nível da Arma: 1
+Nível Mínimo: 4
+Classes: Archer, BardDancer, Hunter, Rogue, Thief
+Peso: 50.0 Compra: 1.000z #1701

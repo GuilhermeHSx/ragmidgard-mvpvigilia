@@ -1,0 +1,30 @@
+===== #1158
+Espada de Duas Mãos [2]
+#1158 · Two_Hand_Sword_ · Both_Hand
+Arma 2hSword Refinável
+Peso
+220.0
+Compra
+60.000z
+Venda
+—
+Ataque
+160
+Slots
+2
+Nível mínimo
+33
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Egnigem Cenia Nv 58 4.00%
+Retribuição Miniboss Nv 79 1.00%
+Raydric Nv 52 0.40%
+Como aparece no jogo
+Espada de Duas Mãos [2]
+Arma · 2hSword
+Ataque: 160
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 33
+Classes: Crusader, Knight, Swordman
+Peso: 220.0 Compra: 60.000z #1158

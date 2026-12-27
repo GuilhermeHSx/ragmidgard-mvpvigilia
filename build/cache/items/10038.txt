@@ -1,0 +1,17 @@
+===== #10038
+Protetor de Chifre
+#10038 · Horn_Protector
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Imp Nv 76 0.60%
+Como aparece no jogo
+Protetor de Chifre
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10038

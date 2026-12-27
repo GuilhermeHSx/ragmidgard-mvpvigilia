@@ -1,0 +1,46 @@
+===== #1321
+← Monstros
+Lavadeira
+#1321 · DRAGON_TAIL
+Vento 2 Inseto Médio
+Nível
+61
+HP
+8.368
+Ataque
+520
+Defesa
+25
+EXP base
+3.587
+EXP classe
+1.453
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Asas de Libélula Diversos 100.00%
+Casca Rija Diversos 100.00%
+Casca Arredondada Diversos 80.00%
+Asa de Mosca Consumível 60.00%
+Asa de Borboleta Consumível 30.00%
+Florzinha Armadura 1.60%
+Barrete Armadura 0.40%
+Carta Lavadeira Carta 0.20%
+Onde encontrar
+4 mapas · 100 ao mesmo tempo
+pay_fild11 ×50
+tur_dun01 ×25
+um_fild03 ×20
+pay_fild05 ×5

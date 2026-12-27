@@ -1,0 +1,44 @@
+===== #1207
+← Monstros
+Sting
+#1207 · STING
+Terra 3 Amorfo Médio
+Nível
+61
+HP
+9.500
+Ataque
+850
+Defesa
+5
+EXP base
+4.081
+EXP classe
+2.970
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Monte de Lama Diversos 100.00%
+Flecha de Pedra Munição 100.00%
+Carvão Diversos 26.00%
+Natureza Grandiosa Diversos 5.00%
+Laço de Seda Equipamento de Pet 2.00%
+Ametista Diversos 0.60%
+Luva [1] Armadura 0.20%
+Carta Sting Carta 0.20%
+Onde encontrar
+2 mapas · 110 ao mesmo tempo
+gl_sew03 ×70
+gl_dun01 ×40

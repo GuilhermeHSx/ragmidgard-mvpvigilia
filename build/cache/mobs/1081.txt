@@ -1,0 +1,98 @@
+===== #1081
+← Monstros
+Planta Amarela
+#1081 · YELLOW_PLANT
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+10
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Amarela Curativo 100.00%
+Flor Diversos 100.00%
+Broto Diversos 100.00%
+Caule Diversos 100.00%
+Felpa Diversos 100.00%
+Escama Afiada Diversos 60.00%
+Planta da Melodia Diversos 1.00%
+Flor Romântica Armadura 0.40%
+Onde encontrar
+56 mapas · 521 ao mesmo tempo
+yuno_fild01 ×23
+ein_fild10 ×20
+hu_fild07 ×20
+ein_fild03 ×15
+lhz_fild02 ×15
+moc_fild13 ×15
+ra_fild11 ×15
+ra_fild12 ×15
+yuno_fild03 ×15
+gon_dun01 ×10
+gon_dun02 ×10
+mosk_dun03 ×10
+ayo_fild02 ×10
+ein_fild04 ×10
+ein_fild06 ×10
+ein_fild07 ×10
+ein_fild08 ×10
+ein_fild09 ×10
+hu_fild04 ×10
+hu_fild06 ×10
+lhz_fild01 ×10
+lou_fild01 ×10
+moc_fild01 ×10
+moc_fild12 ×10
+um_fild01 ×10
+ve_fild01 ×10
+ve_fild02 ×10
+ve_fild03 ×10
+ve_fild04 ×10
+yuno_fild02 ×10
+yuno_fild04 ×10
+yuno_fild05 ×10
+yuno_fild06 ×10
+yuno_fild07 ×10
+yuno_fild08 ×10
+yuno_fild09 ×10
+yuno_fild11 ×10
+cmd_fild08 ×8
+moc_fild18 ×8
+moc_fild02 ×7
+cmd_fild05 ×6
+moc_fild17 ×6
+odin_tem01 ×5
+um_dun01 ×5
+um_dun02 ×5
+yggdrasil01 ×5
+cmd_fild06 ×5
+moc_fild07 ×5
+mosk_fild02 ×5
+um_fild02 ×5
+um_fild04 ×5
+prt_fild09 ×3
+prt_maze01 ×2
+gef_dun00 ×1
+pay_dun03 ×1
+prt_maze03 ×1

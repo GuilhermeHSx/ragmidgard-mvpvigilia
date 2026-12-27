@@ -1,0 +1,30 @@
+===== #1451
+Guisarme [2]
+#1451 · Guisarme · Both_Hand
+Arma 2hSpear Refinável
+Peso
+100.0
+Compra
+13.000z
+Venda
+—
+Ataque
+84
+Slots
+2
+Nível mínimo
+18
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Muka Nv 17 10.00%
+Muka Nv 17 10.00%
+Duque Coruja Miniboss Nv 75 0.30%
+Como aparece no jogo
+Guisarme [2]
+Arma · 2hSpear
+Ataque: 84
+Alcance: 3
+Nível da Arma: 2
+Nível Mínimo: 18
+Classes: Crusader, Knight, Swordman
+Peso: 100.0 Compra: 13.000z #1451

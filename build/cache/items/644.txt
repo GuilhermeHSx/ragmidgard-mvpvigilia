@@ -1,0 +1,39 @@
+===== #644
+Caixa de Presente
+#644 · Gift_Box
+Consumível
+Peso
+20.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+getgroupitem(IG_GIFTBOX);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (18)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Egnigem Cenia [dica: MVP] Nv 79 100.00%
+Mímico Antigo Nv 60 10.00%
+Cristal Miniboss Nv 1 10.00%
+Jakk Natalino Nv 38 4.00%
+Orc Natalino Nv 24 3.00%
+Goblin Natalino Nv 25 2.00%
+Wickebine Tres Nv 62 2.00%
+Armeyer Dinze Nv 66 2.00%
+Errende Ebecee Nv 59 2.00%
+Kavach Icarus Nv 60 2.00%
+Laurell Weinder Nv 61 2.00%
+Plasma Nv 56 2.00%
+Plasma Nv 43 2.00%
+Plasma Nv 47 2.00%
+Plasma Nv 49 2.00%
+Plasma Nv 44 2.00%
+Cookie Natalino Nv 28 1.00%
+Antonio Nv 10 0.40%
+Como aparece no jogo
+Caixa de Presente
+Consumível
+Efeito neste servidor
+getgroupitem(IG_GIFTBOX);
+Peso: 20.0 Compra: 1.000z #644

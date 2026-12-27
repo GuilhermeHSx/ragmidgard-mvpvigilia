@@ -1,0 +1,36 @@
+===== #1926
+← Monstros
+Jakk
+#1926 · JAKK_H
+Fogo 2 Amorfo Médio
+Nível
+38
+HP
+300
+Ataque
+5
+Defesa
+5
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zé-Lanterna Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Abóbora Curativo 100.00% [dica: Este item ocupa 3 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 3 slots
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

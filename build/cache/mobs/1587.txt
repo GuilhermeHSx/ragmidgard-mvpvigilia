@@ -1,0 +1,44 @@
+===== #1587
+← Monstros
+Kraben
+#1587 · KRABEN
+Fantasma 2 Amorfo Médio
+Nível
+50
+HP
+5.880
+Ataque
+125
+Defesa
+5
+EXP base
+206
+EXP classe
+1.322
+Dano que recebe por elemento
+Fantasma 2
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 150%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Leite Curativo 100.00%
+Folha de Aloe Curativo 100.00%
+Cesto de Palha Diversos 100.00%
+Pimenta Vermelha Diversos 100.00%
+Velha Caixa Azul Consumível 2.00%
+Vembrassa [1] Armadura 0.20%
+Carta Kraben Carta 0.20%
+Onde encontrar
+2 mapas · 25 ao mesmo tempo
+ayo_dun02 ×20
+ayo_dun01 ×5

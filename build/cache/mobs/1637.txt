@@ -1,0 +1,43 @@
+===== #1637
+← Monstros
+Margaretha Sorin
+#1637 · MAGALETA
+Sagrado 3 Demihuman Médio
+Nível
+90
+HP
+61.282
+Ataque
+1300
+Defesa
+35
+EXP base
+100.000
+EXP classe
+117.800
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tabela de Pesquisa Diversos 100.00%
+Bastão [4] Arma 40.00%
+Velha Caixa Azul Consumível 10.00%
+Livro Capa Dura [1] Arma 2.00%
+Sobrepeliz [1] Armadura 2.00%
+Cajado da Cruz [1] Arma 0.40%
+Batina Armadura 0.20%
+Carta Margaretha Carta 0.20%
+Onde encontrar
+1 mapa · 42 ao mesmo tempo
+lhz_dun03 ×42

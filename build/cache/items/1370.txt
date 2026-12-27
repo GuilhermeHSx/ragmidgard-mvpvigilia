@@ -1,0 +1,43 @@
+===== #1370
+Machado do Apocalipse
+#1370 · Doom_Slayer · Both_Hand
+Arma 2hAxe Refinável
+Peso
+600.0
+Compra
+20z
+Venda
+—
+Ataque
+10
+Nível mínimo
+80
+Efeito neste servidor
+bonus bAspdRate,-40;
+bonus bUseSPrate,100;
+if (readparam(bStr)>=95) {
+bonus bBaseAtk,340;
+bonus2 bAddEff,Eff_Stun,3000;
+bonus bBreakArmorRate,500;
+}
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espadachim Guardião Miniboss Nv 86 3.00%
+Como aparece no jogo
+Machado do Apocalipse
+Arma · 2hAxe
+Ataque: 10
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 80
+Efeito neste servidor
+bonus bAspdRate,-40;
+bonus bUseSPrate,100;
+if (readparam(bStr)>=95) {
+bonus bBaseAtk,340;
+bonus2 bAddEff,Eff_Stun,3000;
+bonus bBreakArmorRate,500;
+}
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 600.0 Compra: 20z #1370

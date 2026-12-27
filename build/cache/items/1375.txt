@@ -1,0 +1,36 @@
+===== #1375
+Bardiche Dentilhado [2]
+#1375 · Berdysz · Both_Hand
+Arma 2hAxe Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Ataque
+200
+Slots
+2
+Nível mínimo
+70
+Efeito neste servidor
+bonus2 bSubSize,Size_Medium,13;
+bonus2 bSubSize,Size_Large,15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rastreador Nv 65 4.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Como aparece no jogo
+Bardiche Dentilhado [2]
+Arma · 2hAxe
+Ataque: 200
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 70
+Efeito neste servidor
+bonus2 bSubSize,Size_Medium,13;
+bonus2 bSubSize,Size_Large,15;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 250.0 Compra: 20z #1375

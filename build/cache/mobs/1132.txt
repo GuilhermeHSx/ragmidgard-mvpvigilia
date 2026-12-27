@@ -1,0 +1,45 @@
+===== #1132
+← Monstros
+Khalitzburg
+#1132 · KHALITZBURG
+Morto-Vivo 1 Morto-Vivo Grande
+Nível
+63
+HP
+19.276
+Ataque
+875
+Defesa
+45
+EXP base
+4.378
+EXP classe
+2.750
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osso Diversos 100.00%
+Erva Branca Curativo 100.00%
+Elunium Diversos 38.20%
+Insígnia da Cavalaria Diversos 2.00%
+Escudo Espelhado [1] Armadura 0.40%
+Sabre [3] Arma 0.40%
+Elmo de Osso Armadura 0.20%
+Carta Khalitzburg Carta 0.20%
+Onde encontrar
+3 mapas · 56 ao mesmo tempo
+gl_knt02 ×40
+gl_knt01 ×10
+gl_cas02 ×6

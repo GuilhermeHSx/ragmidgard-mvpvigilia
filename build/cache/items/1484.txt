@@ -1,0 +1,36 @@
+===== #1484
+Pilares [1]
+#1484 · Cardo · Both_Hand
+Arma 2hSpear Refinável
+Peso
+560.0
+Compra
+20z
+Venda
+—
+Ataque
+150
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus bAspdRate,-10;
+bonus bDef,getrefine()/2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra de Nidhogg [dica: MVP] Nv 117 50.00%
+Apocalipse Infernal Nv 86 0.20%
+Como aparece no jogo
+Pilares [1]
+Arma · 2hSpear
+Ataque: 150
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bAspdRate,-10;
+bonus bDef,getrefine()/2;
+Classes: Knight
+Peso: 560.0 Compra: 20z #1484

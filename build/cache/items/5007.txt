@@ -1,0 +1,38 @@
+===== #5007
+Coroa do Líder
+#5007 · Loard_Circlet · Head_Top
+Armadura Refinável
+Peso
+20.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Nível mínimo
+55
+Efeito neste servidor
+bonus bStr,1;
+bonus bInt,1;
+bonus bLuk,1;
+bonus bMdef,4;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor dos Orcs [dica: MVP] Nv 74 40.00%
+Baú do Tesouro Miniboss Nv 99 0.19%
+Cavaleiro Tempestuoso [dica: MVP] Nv 77 0.10%
+Gorynych [dica: MVP] Nv 85 0.10%
+Como aparece no jogo
+Coroa do Líder
+Armadura
+Defesa: 3
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bStr,1;
+bonus bInt,1;
+bonus bLuk,1;
+bonus bMdef,4;
+Classes: All, Novice, SuperNovice
+Peso: 20.0 Compra: 20z #5007

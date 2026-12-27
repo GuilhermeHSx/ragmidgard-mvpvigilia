@@ -1,0 +1,49 @@
+===== #1018
+← Monstros
+Creamy
+#1018 · CREAMY
+Vento 1 Inseto Pequeno
+Nível
+16
+HP
+595
+Ataque
+53
+Defesa
+0
+EXP base
+105
+EXP classe
+70
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Borboleta Diversos 100.00%
+Flor Diversos 100.00%
+Mel Curativo 30.00%
+Asa de Borboleta Consumível 20.00%
+Relâmpago Nível 3 Consumível 20.00%
+Manto de Seda [1] Armadura 2.00%
+Florzinha Armadura 0.40%
+Carta Creamy Carta 0.20%
+Onde encontrar
+7 mapas · 141 ao mesmo tempo
+gef_fild13 ×40
+prt_fild04 ×40
+mjolnir_01 ×20
+mjolnir_02 ×20
+mjolnir_03 ×10
+prt_fild00 ×10
+prt_maze01 ×1

@@ -1,0 +1,26 @@
+===== #1003
+Carvão
+#1003 · Coal
+Diversos
+Peso
+5.0
+Compra
+500z
+Venda
+—
+Dropado por (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Panzer Goblin Nv 59 100.00%
+Obsidiana Nv 50 100.00%
+Goblin a Vapor Nv 35 64.00%
+Golem Nv 25 42.00%
+Esqueleto Operário Nv 30 40.00%
+Kaho Nv 60 30.00%
+Giearth Nv 29 30.00%
+Golpeador Nv 50 30.00%
+Sting Nv 61 26.00%
+Mineiros Nv 43 20.00%
+Como aparece no jogo
+Carvão
+Diversos
+Peso: 5.0 Compra: 500z #1003

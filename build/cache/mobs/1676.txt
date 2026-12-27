@@ -1,0 +1,45 @@
+===== #1676
+← Monstros
+Venatu
+#1676 · VENATU_1
+Neutro 2 Amorfo Médio
+Nível
+72
+HP
+8.900
+Ataque
+800
+Defesa
+30
+EXP base
+4.000
+EXP classe
+2.000
+Dano que recebe por elemento
+Neutro 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 100.00%
+Pedaço de Crista Diversos 70.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Kit de Culinária Profissional Consumível 20.00%
+Elunium Diversos 2.00%
+Andarilho [1] Arma 1.00%
+Carta Venatu Carta 0.20%
+Onde encontrar
+3 mapas · 160 ao mesmo tempo
+juperos_01 ×70
+juperos_02 ×65
+jupe_core ×25

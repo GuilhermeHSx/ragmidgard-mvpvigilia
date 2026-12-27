@@ -1,0 +1,29 @@
+===== #568
+Limão
+#568 · Lemon
+Curativo
+Peso
+4.0
+Compra
+60z
+Venda
+—
+Efeito neste servidor
+itemheal 0,rand(10,20);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Quimera Miniboss Nv 70 100.00%
+Tritão Nv 53 80.00%
+Relógio Nv 60 64.00%
+Minoroso Nv 52 60.00%
+Aparição Nv 74 60.00%
+Majoruros Nv 66 60.00%
+Cãibra Nv 56 50.00%
+Gato de Folha Nv 38 50.00%
+Como aparece no jogo
+Limão
+Curativo
+Efeito neste servidor
+itemheal 0,rand(10,20);
+Peso: 4.0 Compra: 60z #568

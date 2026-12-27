@@ -1,0 +1,39 @@
+===== #16000
+Erde [2]
+#16000 · Erde · Right_Hand
+Arma Mace Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+130
+Slots
+2
+Nível mínimo
+50
+Efeito neste servidor
+bonus2 bSkillAtk,"AM_ACIDTERROR",20;
+bonus2 bSkillAtk,"AM_DEMONSTRATION",20;
+bonus bMaxSP,50;
+bonus bHealPower,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor dos Orcs [dica: MVP] Nv 74 100.00%
+Como aparece no jogo
+Erde [2]
+Arma · Mace
+Ataque: 130
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus2 bSkillAtk,"AM_ACIDTERROR",20;
+bonus2 bSkillAtk,"AM_DEMONSTRATION",20;
+bonus bMaxSP,50;
+bonus bHealPower,10;
+Classes: Acolyte, Alchemist, Blacksmith, Crusader, Knight, Merchant, Monk, Priest, Swordman
+Peso: 50.0 Compra: 20z #16000

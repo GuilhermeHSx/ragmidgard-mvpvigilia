@@ -1,0 +1,26 @@
+===== #1722
+Balista
+#1722 · Balistar · Both_Hand
+Arma Bow Refinável
+Peso
+350.0
+Compra
+124.000z
+Venda
+—
+Ataque
+145
+Nível mínimo
+77
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Drácula [dica: MVP] Nv 85 0.50%
+Como aparece no jogo
+Balista
+Arma · Bow
+Ataque: 145
+Alcance: 5
+Nível da Arma: 4
+Nível Mínimo: 77
+Classes: BardDancer, Hunter
+Peso: 350.0 Compra: 124.000z #1722

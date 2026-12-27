@@ -1,0 +1,46 @@
+===== #1627
+← Monstros
+Anopheles
+#1627 · ANOPHELES
+Vento 3 Inseto Pequeno
+Nível
+23
+HP
+100
+Ataque
+48
+Defesa
+0
+EXP base
+99
+EXP classe
+55
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Asa de Mosca Consumível 100.00%
+Bactérias Diversos 100.00%
+Carta Anopheles Carta 0.20%
+Onde encontrar
+9 mapas · 293 ao mesmo tempo
+lhz_dun01 ×70
+hu_fild05 ×53
+ein_fild05 ×30
+hu_fild02 ×30
+hu_fild04 ×30
+hu_fild07 ×30
+lhz_fild03 ×20
+ra_fild06 ×20
+lhz_fild02 ×10

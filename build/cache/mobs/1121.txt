@@ -1,0 +1,47 @@
+===== #1121
+← Monstros
+Giearth
+#1121 · GIEARTH
+Terra 1 Demônio Pequeno
+Nível
+29
+HP
+2.252
+Ataque
+154
+Defesa
+10
+EXP base
+495
+EXP classe
+301
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bigode de Anão Ancião Diversos 100.00%
+Carvão Diversos 30.00%
+Poeira Estelar Diversos 20.00%
+Natureza Grandiosa Diversos 6.00%
+Barrete [1] Armadura 2.00%
+Orelhas de Elfo Armadura 0.20%
+Carta Giearth Carta 0.20%
+Onde encontrar
+6 mapas · 56 ao mesmo tempo
+mjo_dun02 ×35
+ein_fild04 ×10
+mjo_dun03 ×5
+anthell02 ×3
+ein_fild06 ×2
+anthell01 ×1

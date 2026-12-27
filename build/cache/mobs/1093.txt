@@ -1,0 +1,44 @@
+===== #1093
+← Monstros
+Eclipse
+#1093 · ECLIPSE
+Miniboss Neutro 3 Bruto Médio
+Nível
+6
+HP
+1.800
+Ataque
+20
+Defesa
+0
+EXP base
+60
+EXP classe
+55
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Vermelha Curativo 100.00%
+Opala Diversos 100.00%
+Bolinha de Gude Diversos 100.00%
+Proteção Angelical [1] Armadura 100.00%
+Laço Meigo Armadura 20.00%
+Cenoura Arco-Íris Consumível 5.00%
+Trevo de Quatro Folhas Diversos 3.00%
+Carta Eclipse Carta 0.01%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+prt_maze03 ×1
+prt_fild02 ×1

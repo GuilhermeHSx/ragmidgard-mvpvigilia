@@ -1,0 +1,43 @@
+===== #1024
+← Monstros
+Rabo de Verme
+#1024 · WORM_TAIL
+Terra 1 Planta Médio
+Nível
+14
+HP
+426
+Ataque
+42
+Defesa
+5
+EXP base
+59
+EXP classe
+40
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escama Afiada Diversos 100.00%
+Laço Verde Equipamento de Pet 20.00%
+Erva Amarela Curativo 14.00%
+Vida Verdejante Diversos 12.00%
+Pique [4] Arma 6.00%
+Emveretarcon Diversos 5.00%
+Esmeralda Diversos 1.00%
+Carta Rabo-de-Verme Carta 0.20%
+Onde encontrar
+1 mapa · 90 ao mesmo tempo
+pay_fild06 ×90

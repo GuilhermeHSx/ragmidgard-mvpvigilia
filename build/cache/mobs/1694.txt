@@ -1,0 +1,46 @@
+===== #1694
+← Monstros
+Plasma
+#1694 · PLASMA_R
+Fogo 4 Amorfo Pequeno
+Nível
+43
+HP
+5.700
+Ataque
+300
+Defesa
+0
+EXP base
+2.000
+EXP classe
+1.000
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 20.00%
+Gema Vermelha Diversos 20.00%
+Sangue Escarlate Diversos 9.00%
+Caixa de Presente Consumível 2.00%
+Diamante de 2 quilates Diversos 0.40%
+Carta Plasma Carta 0.20%
+Onde encontrar
+6 mapas · 53 ao mesmo tempo
+tha_t04 ×20
+tha_t05 ×10
+tha_t06 ×10
+tha_t09 ×5
+hu_fild01 ×5
+odin_tem01 ×3

@@ -1,0 +1,23 @@
+===== #2268
+Cachimbo
+#2268 · Smoking_Pipe · Head_Low
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bSubRace,RC_Insect,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Eddga [dica: MVP] Nv 65 25.00%
+Como aparece no jogo
+Cachimbo
+Armadura
+Efeito neste servidor
+bonus2 bSubRace,RC_Insect,3;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2268

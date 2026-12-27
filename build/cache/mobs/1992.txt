@@ -1,0 +1,44 @@
+===== #1992
+← Monstros
+Cornus
+#1992 · CORNUS
+Sagrado 3 Bruto Médio
+Nível
+108
+HP
+41.220
+Ataque
+12000
+Defesa
+35
+EXP base
+30.854
+EXP classe
+4.427
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre Místico Diversos 100.00%
+Pena Macia Diversos 100.00%
+Ferradura Diversos 100.00%
+Armadura de Corrida [1] Armadura 2.00%
+Chifre de Unicórnio Armadura 0.40%
+Anel Angelical Armadura 0.20%
+Lança Longa [1] Arma 0.20%
+Carta Cornus Carta 0.20%
+Onde encontrar
+2 mapas · 50 ao mesmo tempo
+spl_fild01 ×25
+spl_fild03 ×25

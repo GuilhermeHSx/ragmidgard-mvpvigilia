@@ -1,0 +1,25 @@
+===== #60017
+Caixa de Visuais
+#60017 · Visual_Surprise_Box
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Chances ao abrir
+Um item por uso. Sem espaço ou peso no inventário, a caixa não é gasta.
+Ver chances Ver na wiki, com as outras caixas
+Efeito neste servidor
+callfunc "F_CaixaVisuais";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Deus do Desespero [dica: MVP] Nv 99 0.80%
+Como aparece no jogo
+Caixa de Visuais
+Consumível
+Efeito neste servidor
+callfunc "F_CaixaVisuais";
+Peso: 1.0 #60017

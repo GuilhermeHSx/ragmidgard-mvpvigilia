@@ -1,0 +1,35 @@
+===== #1932
+← Monstros
+Jardineiro
+#1932 · GARDEN_KEEPER
+Miniboss Terra 2 Amorfo Pequeno
+Nível
+80
+HP
+100
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chave de Cristal Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

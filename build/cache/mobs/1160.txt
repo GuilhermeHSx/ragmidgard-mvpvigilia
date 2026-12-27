@@ -1,0 +1,46 @@
+===== #1160
+← Monstros
+Piere
+#1160 · PIERE
+Terra 1 Inseto Pequeno
+Nível
+18
+HP
+733
+Ataque
+64
+Defesa
+15
+EXP base
+122
+EXP classe
+78
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Verme Diversos 100.00%
+Garleta Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Minério de Ferro Diversos 80.00%
+Minério de Elunium Diversos 6.20%
+Frescor do Vento Diversos 6.00%
+Poeira Estelar Diversos 1.00%
+Carta Andre Carta 0.20%
+Onde encontrar
+4 mapas · 95 ao mesmo tempo
+anthell01 ×50
+moc_fild20 ×20
+anthell02 ×15
+moc_fild11 ×10

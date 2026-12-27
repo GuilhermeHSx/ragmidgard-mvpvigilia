@@ -1,0 +1,45 @@
+===== #1737
+← Monstros
+Aliza
+#1737 · ALIZA
+Neutro 3 Demihuman Médio
+Nível
+69
+HP
+19.000
+Ataque
+750
+Defesa
+8
+EXP base
+6.583
+EXP classe
+3.400
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Kit de Culinária Real Consumível 10.00%
+Véu de Morpheus Armadura 2.00%
+Rosário [1] Armadura 2.00%
+Avental de Alice Diversos 1.00%
+Travessa de Orleans [1] Armadura 1.00%
+Avental Elegante Consumível 0.20%
+Carta Aliza Carta 0.20%
+Onde encontrar
+3 mapas · 56 ao mesmo tempo
+kh_dun01 ×45
+kh_dun02 ×10
+kh_kiehl01 ×1

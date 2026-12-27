@@ -1,0 +1,42 @@
+===== #1969
+← Monstros
+Cavalo-Marinho
+#1969 · E_MARC
+Água 2 Peixe Médio
+Nível
+36
+HP
+6.900
+Ataque
+220
+Defesa
+5
+EXP base
+1.976
+EXP classe
+1.250
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Guelra Diversos 100.00%
+Nadadeira Diversos 100.00%
+Erva Branca Curativo 100.00%
+Gema Azul Diversos 40.00%
+Minério de Oridecon Diversos 38.00%
+Gelo Místico Diversos 7.20%
+Aquamarina Diversos 4.00%
+Carta Cavalo-Marinho Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

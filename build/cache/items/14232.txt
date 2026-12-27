@@ -1,0 +1,32 @@
+===== #14232
+Caixa de Fruto de Yggdrasil(10)
+#14232 · Yggdrasilberry_Box_
+Cash
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+if (!checkweight(607, 10)) {
+dispbottom "Você não aguenta o peso dos 10 frutos ou não tem espaço livre na mochila.";
+end;
+}
+delitem 14232, 1;
+getitem 607, 10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Deus do Desespero [dica: MVP] Nv 99 50.00%
+Como aparece no jogo
+Caixa de Fruto de Yggdrasil(10)
+Cash
+Efeito neste servidor
+if (!checkweight(607, 10)) {
+dispbottom "Você não aguenta o peso dos 10 frutos ou não tem espaço livre na mochila.";
+end;
+}
+delitem 14232, 1;
+getitem 607, 10;
+Peso: 1.0 Compra: 20z #14232

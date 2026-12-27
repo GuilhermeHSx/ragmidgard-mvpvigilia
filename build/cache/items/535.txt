@@ -1,0 +1,25 @@
+===== #535
+Abóbora
+#535 · Pumpkin
+Curativo
+Peso
+2.0
+Compra
+15z
+Venda
+—
+Efeito neste servidor
+itemheal 19,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jakk Nv 38 100.00%
+Jakk Nv 99 100.00%
+Lude Miniboss Nv 99 100.00%
+Jakk Nv 38 100.00%
+Como aparece no jogo
+Abóbora
+Curativo
+Efeito neste servidor
+itemheal 19,0;
+Peso: 2.0 Compra: 15z #535

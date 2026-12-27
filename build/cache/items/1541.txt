@@ -1,0 +1,39 @@
+===== #1541
+Nêmesis
+#1541 · Nemesis · Right_Hand
+Arma Mace Refinável
+Peso
+90.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Nível mínimo
+60
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus2 bAddRace,RC_Undead,10;
+bonus2 bAddRace,RC_Demon,10;
+bonus3 bAutoSpell,"AL_CRUCIS",1+getrefine(),100;
+autobonus "{ bonus bBaseAtk,50; }",10,20000,BF_WEAPON,"{ specialeffect2 EF_BLOODDRAIN; }";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Inveja Miniboss Nv 97 2.00%
+Como aparece no jogo
+Nêmesis
+Arma · Mace
+Ataque: 120
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus2 bAddRace,RC_Undead,10;
+bonus2 bAddRace,RC_Demon,10;
+bonus3 bAutoSpell,"AL_CRUCIS",1+getrefine(),100;
+autobonus "{ bonus bBaseAtk,50; }",10,20000,BF_WEAPON,"{ specialeffect2 EF_BLOODDRAIN; }";
+Classes: Acolyte, Monk, Priest
+Peso: 90.0 Compra: 20z #1541

@@ -1,0 +1,45 @@
+===== #1213
+← Monstros
+Grand Orc
+#1213 · HIGH_ORC
+Fogo 2 Demihuman Grande
+Nível
+52
+HP
+6.890
+Ataque
+428
+Defesa
+15
+EXP base
+3.618
+EXP classe
+1.639
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dente de Ogro Diversos 100.00%
+Amuleto dos Orcs Diversos 100.00%
+Zargônio Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Minério de Oridecon Diversos 39.20%
+Aço Diversos 18.00%
+Machado dos Orcs Arma 2.00%
+Carta Grand Orc Carta 0.20%
+Onde encontrar
+3 mapas · 121 ao mesmo tempo
+gef_fild14 ×70
+alde_dun02 ×50
+gef_fild03 ×1

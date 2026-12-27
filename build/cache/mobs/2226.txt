@@ -1,0 +1,33 @@
+===== #2226
+← Monstros
+Alphoccio
+#2226 · ALPHOCCIO
+Vento 3 Demihuman Médio
+Nível
+95
+HP
+116.844
+Ataque
+1516
+Defesa
+26
+EXP base
+22.192
+EXP classe
+26.824
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Onde encontrar
+1 mapa · 42 ao mesmo tempo
+lhz_dun04 ×42

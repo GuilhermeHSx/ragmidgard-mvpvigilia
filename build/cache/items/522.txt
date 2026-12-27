@@ -1,0 +1,35 @@
+===== #522
+Mastela
+#522 · Fruit_Of_Mastela
+Curativo
+Peso
+3.0
+Compra
+8.500z
+Venda
+—
+Efeito neste servidor
+itemheal rand(400,600),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (11)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Incubus Nv 75 100.00%
+Estrondo Nv 46 80.00%
+Grand Peco Nv 58 60.00%
+Succubus Nv 85 60.00%
+Tengu Nv 65 30.00%
+Kikimora Nv 61 20.00%
+Ilusão das Trevas Miniboss Nv 77 12.00%
+Planta Azul Nv 1 10.00%
+Creamy Ameaçador Nv 62 10.00%
+Batedor Nv 63 5.00%
+Zangão Gigante Nv 56 2.40%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Drácula Nv 85 33.33%
+Como aparece no jogo
+Mastela
+Curativo
+Efeito neste servidor
+itemheal rand(400,600),0;
+Peso: 3.0 Compra: 8.500z #522

@@ -1,0 +1,45 @@
+===== #1013
+← Monstros
+Lobo
+#1013 · WOLF
+Terra 1 Bruto Médio
+Nível
+25
+HP
+919
+Ataque
+37
+Defesa
+0
+EXP base
+329
+EXP classe
+199
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Lobo Diversos 100.00%
+Carne Curativo 100.00%
+Ração para Monstros Curativo 100.00%
+Couro de Animal Diversos 100.00%
+Morango Curativo 100.00%
+Emveretarcon Diversos 4.00%
+Capote [1] Armadura 2.00%
+Carta Lobo Carta 0.20%
+Onde encontrar
+3 mapas · 105 ao mesmo tempo
+pay_fild02 ×70
+mjolnir_09 ×30
+prt_maze01 ×5

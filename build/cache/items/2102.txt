@@ -1,0 +1,31 @@
+===== #2102
+Vembrassa [1]
+#2102 · Guard_ · Left_Hand
+Armadura Refinável
+Peso
+30.0
+Compra
+500z
+Venda
+—
+Defesa
+3
+Slots
+1
+Dropado por (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 8.34%
+Kathryne Keyron Nv 92 6.00%
+Laurell Weinder Nv 61 1.00%
+Pupa Nv 2 0.40%
+Ovo de PecoPeco Nv 3 0.40%
+Ovo de Besouro-Ladrão Nv 4 0.40%
+Pupa Nv 2 0.40%
+Ovo de PecoPeco Nv 3 0.40%
+Encouraçado Nv 34 0.20%
+Kraben Nv 50 0.20%
+Como aparece no jogo
+Vembrassa [1]
+Armadura
+Defesa: 3
+Peso: 30.0 Compra: 500z #2102

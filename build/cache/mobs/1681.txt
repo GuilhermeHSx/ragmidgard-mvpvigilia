@@ -1,0 +1,44 @@
+===== #1681
+← Monstros
+Gemini-S58
+#1681 · GEMINI
+Miniboss Água 1 Amorfo Médio
+Nível
+72
+HP
+57.870
+Ataque
+2150
+Defesa
+60
+EXP base
+22.024
+EXP classe
+9.442
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Diversos 100.00%
+Velha Caixa Azul Consumível 100.00%
+Poção Amarela Compacta Curativo 50.00%
+Poção Branca Compacta Curativo 40.00%
+Pedra do Sábio Consumível 30.00%
+Receitas de Nível 8 Diversos 0.60%
+Retalhadora [1] Arma 0.50%
+Carta Gemini-S58 Carta 0.01%
+Onde encontrar
+2 mapas · 11 ao mesmo tempo
+lhz_dun02 ×10
+lhz_dun01 ×1

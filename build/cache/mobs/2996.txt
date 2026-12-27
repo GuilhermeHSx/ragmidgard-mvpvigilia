@@ -1,0 +1,37 @@
+===== #2996
+← Monstros
+Celine Atormentada
+#2996 · XM_CELINE_KIMI
+[dica: MVP] Fantasma 1 Morto-Vivo Grande
+Nível
+95
+HP
+600.000
+Ataque
+3000
+Defesa
+45
+EXP base
+290.000
+EXP classe
+120.000
+Dano que recebe por elemento
+Fantasma 1
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 125%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ovo Surpresa Natalino Cash 20.00%
+[Visual] Tiara de Papai Noel Armadura 20.00%
+Lágrimas de Arrependimento Diversos 5.50%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

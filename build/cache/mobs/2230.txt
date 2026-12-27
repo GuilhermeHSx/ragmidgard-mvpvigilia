@@ -1,0 +1,33 @@
+===== #2230
+← Monstros
+Professor Celia
+#2230 · G_CELIA
+Miniboss Fantasma 3 Demihuman Médio
+Nível
+99
+HP
+450.000
+Ataque
+4514
+Defesa
+56
+EXP base
+24.000
+EXP classe
+14.000
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+lhz_dun04 ×1

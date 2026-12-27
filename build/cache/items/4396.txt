@@ -1,0 +1,22 @@
+===== #4396
+Carta Odium de Thanatos
+#4396 · Tha_Odium_Card · Shoes
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bAgi,getrefine()-5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Odium de Thanatos Miniboss Nv 92 0.01%
+Como aparece no jogo
+Carta Odium de Thanatos
+Carta
+Efeito neste servidor
+bonus bAgi,getrefine()-5;
+Peso: 1.0 Compra: 20z #4396

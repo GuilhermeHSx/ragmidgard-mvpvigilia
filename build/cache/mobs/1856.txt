@@ -1,0 +1,42 @@
+===== #1856
+← Monstros
+Magnólia
+#1856 · E_MAGNOLIA
+Água 1 Demônio Pequeno
+Nível
+26
+HP
+3.195
+Ataque
+120
+Defesa
+5
+EXP base
+393
+EXP classe
+248
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Frigideira Velha Diversos 100.00%
+Garleta Diversos 100.00%
+Pudim de Leite Diversos 80.00%
+Scell Diversos 20.00%
+Concha Preta Diversos 8.00%
+Zargônio Diversos 2.00%
+Kit de Culinária Profissional Consumível 1.00%
+Carta Magnólia Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

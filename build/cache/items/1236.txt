@@ -1,0 +1,35 @@
+===== #1236
+Sucsamad
+#1236 · Sucsamad · Right_Hand
+Arma Dagger Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+36
+Efeito neste servidor
+bonus2 bAddEle,Ele_Earth,10;
+bonus2 bAddEle,Ele_Wind,10;
+bonus bUnbreakableWeapon;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Atirador de Elite Cecil [dica: MVP] Nv 99 100.00%
+Freeoni [dica: MVP] Nv 69 15.00%
+Como aparece no jogo
+Sucsamad
+Arma · Dagger
+Ataque: 140
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 36
+Efeito neste servidor
+bonus2 bAddEle,Ele_Earth,10;
+bonus2 bAddEle,Ele_Wind,10;
+bonus bUnbreakableWeapon;
+Peso: 80.0 Compra: 20z #1236

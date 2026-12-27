@@ -1,0 +1,29 @@
+===== #1552
+Tábula [1]
+#1552 · Tablet · Right_Hand
+Arma Book Refinável
+Peso
+80.0
+Compra
+51.000z
+Venda
+—
+Ataque
+125
+Slots
+1
+Nível mínimo
+27
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Faraó [dica: MVP] Nv 93 30.00%
+Amon Ra [dica: MVP] Nv 88 1.00%
+Como aparece no jogo
+Tábula [1]
+Arma · Book
+Ataque: 125
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 27
+Classes: Priest, Sage, StarGladiator
+Peso: 80.0 Compra: 51.000z #1552

@@ -1,0 +1,32 @@
+===== #2531
+Ulfhedinn [1]
+#2531 · Ulfhedinn · Garment
+Armadura Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus3 bAutoSpellWhenHit,"NPC_STONESKIN",6,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Galion Miniboss Nv 44 0.50%
+Baú do Tesouro Miniboss Nv 99 0.50%
+Como aparece no jogo
+Ulfhedinn [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 70
+Efeito neste servidor
+bonus3 bAutoSpellWhenHit,"NPC_STONESKIN",6,20;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 70.0 Compra: 20z #2531

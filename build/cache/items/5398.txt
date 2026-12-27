@@ -1,0 +1,37 @@
+===== #5398
+Capacete de Crânio [1]
+#5398 · Bone_Head · Head_Top
+Armadura Refinável
+Peso
+120.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Slots
+1
+Nível mínimo
+85
+Efeito neste servidor
+bonus bStr,2;
+bonus bMdef,5;
+bonus2 bResEff,Eff_Stun,500;
+bonus2 bResEff,Eff_Bleeding,500;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mamute Rochoso Miniboss Nv 115 10.00%
+Como aparece no jogo
+Capacete de Crânio [1]
+Armadura
+Defesa: 5
+Nível Mínimo: 85
+Efeito neste servidor
+bonus bStr,2;
+bonus bMdef,5;
+bonus2 bResEff,Eff_Stun,500;
+bonus2 bResEff,Eff_Bleeding,500;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 120.0 Compra: 20z #5398

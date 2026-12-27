@@ -1,0 +1,26 @@
+===== #12040
+Pedra do Sábio
+#12040 · Stone_Of_Intelligence_
+Consumível
+Peso
+30.0
+Compra
+100.000z
+Venda
+—
+Efeito neste servidor
+homevolution;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gemini-S58 Miniboss Nv 72 30.00%
+Anjo da Observação Miniboss Nv 81 10.00%
+Abrigo Miniboss Nv 80 5.00%
+Retribuição Miniboss Nv 79 5.00%
+Senhora do Conforto Miniboss Nv 77 5.00%
+Como aparece no jogo
+Pedra do Sábio
+Consumível
+Efeito neste servidor
+homevolution;
+Peso: 30.0 Compra: 100.000z #12040

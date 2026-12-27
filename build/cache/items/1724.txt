@@ -1,0 +1,34 @@
+===== #1724
+Asa de Dragão
+#1724 · Dragon_Wing · Both_Hand
+Arma Bow Refinável
+Peso
+120.0
+Compra
+20z
+Venda
+—
+Ataque
+100
+Nível mínimo
+60
+Efeito neste servidor
+bonus3 bAddMonsterDropItem,1765,RC_Dragon,3000;
+bonus bIgnoreDefRace,RC_Dragon;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Atirador de Elite Cecil [dica: MVP] Nv 99 100.00%
+Detardeurus Miniboss Nv 99 50.00%
+Como aparece no jogo
+Asa de Dragão
+Arma · Bow
+Ataque: 100
+Alcance: 5
+Nível da Arma: 4
+Nível Mínimo: 60
+Efeito neste servidor
+bonus3 bAddMonsterDropItem,1765,RC_Dragon,3000;
+bonus bIgnoreDefRace,RC_Dragon;
+Classes: Archer, BardDancer, Hunter, Rogue, Thief
+Peso: 120.0 Compra: 20z #1724

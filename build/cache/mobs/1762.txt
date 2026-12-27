@@ -1,0 +1,37 @@
+===== #1762
+← Monstros
+Frus
+#1762 · G_FRUS
+Sombrio 3 Demônio Médio
+Nível
+69
+HP
+53.422
+Ataque
+1110
+Defesa
+20
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Runa da Escuridão Diversos 100.00%
+Onde encontrar
+2 mapas · 8 ao mesmo tempo
+odin_tem03 ×5
+odin_tem02 ×3

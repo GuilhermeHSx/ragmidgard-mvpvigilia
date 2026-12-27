@@ -1,0 +1,42 @@
+===== #1859
+← Monstros
+Mandrágora
+#1859 · E_MANDRAGORA
+Terra 3 Planta Médio
+Nível
+12
+HP
+405
+Ataque
+26
+Defesa
+0
+EXP base
+45
+EXP classe
+32
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Caule Diversos 100.00%
+Compota de Laranja Diversos 70.00%
+Broto Diversos 60.00%
+Vida Verdejante Diversos 10.00%
+Ranseur [4] Arma 6.00%
+Chicote de Gaia Arma 2.00%
+Trevo de Quatro Folhas Diversos 0.60%
+Carta Mandrágora Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

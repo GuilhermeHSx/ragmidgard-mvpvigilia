@@ -1,0 +1,45 @@
+===== #1163
+← Monstros
+Raydric
+#1163 · RAYDRIC
+Sombrio 2 Demihuman Grande
+Nível
+52
+HP
+8.613
+Ataque
+830
+Defesa
+40
+EXP base
+3.410
+EXP classe
+1.795
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Elunium Diversos 21.20%
+Kataná [3] Arma 20.00%
+Insígnia da Cavalaria Diversos 2.00%
+Cota de Malha [1] Armadura 0.40%
+Espada de Duas Mãos [2] Arma 0.40%
+Bevor Armadura 0.20%
+Carta Raydric Carta 0.20%
+Onde encontrar
+3 mapas · 146 ao mesmo tempo
+gl_knt01 ×60
+gl_knt02 ×50
+gl_cas02 ×36

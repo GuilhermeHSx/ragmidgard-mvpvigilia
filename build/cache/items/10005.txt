@@ -1,0 +1,17 @@
+===== #10005
+Peruca
+#10005 · Wig
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Névoa Nv 38 2.00%
+Como aparece no jogo
+Peruca
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10005

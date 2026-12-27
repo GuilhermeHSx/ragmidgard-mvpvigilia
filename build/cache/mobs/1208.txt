@@ -1,0 +1,47 @@
+===== #1208
+← Monstros
+Andarilho
+#1208 · WANDER_MAN
+Vento 1 Demônio Médio
+Nível
+74
+HP
+8.170
+Ataque
+450
+Defesa
+5
+EXP base
+5.786
+EXP classe
+4.730
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Diversos 100.00%
+Folha de Yggdrasil Consumível 100.00%
+Oridecon Diversos 43.40%
+Crânio do Andarilho Consumível 4.00%
+Hakujin [1] Arma 1.00%
+Folha Romântica Armadura 1.00%
+Velho Álbum de Cartas Consumível 0.20%
+Muramasa Arma 0.20%
+Carta Andarilho Carta 0.20%
+Onde encontrar
+4 mapas · 50 ao mesmo tempo
+gl_cas02 ×41
+tur_dun04 ×7
+gl_in01 ×1
+treasure02 ×1

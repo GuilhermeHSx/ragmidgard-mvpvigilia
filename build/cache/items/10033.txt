@@ -1,0 +1,17 @@
+===== #10033
+Peruca do Atirador
+#10033 · Apro_Hair
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Atirador de Pedras Nv 42 0.60%
+Como aparece no jogo
+Peruca do Atirador
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10033

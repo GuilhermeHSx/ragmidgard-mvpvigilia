@@ -1,0 +1,44 @@
+===== #1257
+← Monstros
+Injustiçado
+#1257 · INJUSTICE
+Sombrio 2 Morto-Vivo Médio
+Nível
+51
+HP
+7.600
+Ataque
+480
+Defesa
+0
+EXP base
+2.118
+EXP classe
+1.488
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Cyfar Diversos 100.00%
+Aço Diversos 60.00%
+Armadura Acolchoada [1] Armadura 1.00%
+Armadura Metálica Armadura 0.40%
+Vela do Marquês de Sade Consumível 0.40%
+Jamadhar [1] Arma 0.40%
+Carta Injustiçado Carta 0.20%
+Onde encontrar
+2 mapas · 60 ao mesmo tempo
+gl_prison1 ×40
+gl_prison ×20

@@ -1,0 +1,43 @@
+===== #1019
+← Monstros
+PecoPeco
+#1019 · PECOPECO
+Fogo 1 Bruto Grande
+Nível
+19
+HP
+531
+Ataque
+50
+Defesa
+0
+EXP base
+159
+EXP classe
+72
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bico de Ave Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Laranja Curativo 100.00%
+Erva Amarela Curativo 40.00%
+Vareta [2] Arma 20.00%
+Sandálias [1] Armadura 4.00%
+Minhoca Gorducha Consumível 4.00%
+Carta PecoPeco Carta 0.20%
+Onde encontrar
+1 mapa · 70 ao mesmo tempo
+moc_fild02 ×70

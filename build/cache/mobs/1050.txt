@@ -1,0 +1,45 @@
+===== #1050
+← Monstros
+Picky
+#1050 · PICKY_
+Fogo 1 Bruto Pequeno
+Nível
+4
+HP
+83
+Ataque
+8
+Defesa
+20
+EXP base
+5
+EXP classe
+4
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Plumas de Ave Diversos 100.00%
+Pluma Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Leite Curativo 60.00%
+Gema Amarela Diversos 10.00%
+Casca de Ovo Armadura 2.00%
+Casca de Ovo Minúscula Equipamento de Pet 2.00%
+Carta Picky com casca Carta 0.20%
+Onde encontrar
+3 mapas · 130 ao mesmo tempo
+moc_fild12 ×50
+moc_fild20 ×50
+moc_fild07 ×30

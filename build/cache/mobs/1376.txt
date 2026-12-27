@@ -1,0 +1,45 @@
+===== #1376
+← Monstros
+Harpia
+#1376 · HARPY
+Vento 3 Demônio Médio
+Nível
+70
+HP
+16.599
+Ataque
+926
+Defesa
+42
+EXP base
+3.562
+EXP classe
+2.133
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pena de Harpia Diversos 100.00%
+Garra de Harpia Diversos 100.00%
+Erva Amarela Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Izidor Diversos 4.00%
+Punho Voltaico [3] Arma 4.00%
+Carta Harpia Carta 0.20%
+Onde encontrar
+5 mapas · 49 ao mesmo tempo
+yuno_fild07 ×40
+ein_fild06 ×5
+um_fild01 ×2
+cmd_fild06 ×1
+ra_fild09 ×1

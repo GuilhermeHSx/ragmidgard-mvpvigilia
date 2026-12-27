@@ -1,0 +1,44 @@
+===== #1134
+← Monstros
+Kobold
+#1134 · KOBOLD_2
+Veneno 2 Demihuman Médio
+Nível
+31
+HP
+2.179
+Ataque
+262
+Defesa
+15
+EXP base
+806
+EXP classe
+407
+Dano que recebe por elemento
+Veneno 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 25%
+Fantasma 75%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelo Azul Diversos 100.00%
+Zargônio Diversos 40.00%
+Aço Diversos 20.00%
+Erva Amarela Curativo 20.00%
+Vembrassa Armadura 20.00%
+Broquel [1] Armadura 0.60%
+Carta Kobold Carta 0.20%
+Onde encontrar
+3 mapas · 80 ao mesmo tempo
+gef_fild08 ×40
+gef_fild12 ×30
+gef_fild06 ×10

@@ -1,0 +1,43 @@
+===== #1151
+← Monstros
+Névoa
+#1151 · MYST
+Veneno 1 Amorfo Grande
+Nível
+38
+HP
+3.745
+Ataque
+365
+Defesa
+0
+EXP base
+1.391
+EXP classe
+688
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tronco Diversos 100.00%
+Minério de Elunium Diversos 19.40%
+Minério de Oridecon Diversos 13.00%
+Uvas Curativo 7.00%
+Analgésico Consumível 4.00%
+Peruca Equipamento de Pet 2.00%
+Máscara de Gás Armadura 0.40%
+Carta Névoa Carta 0.20%
+Onde encontrar
+1 mapa · 35 ao mesmo tempo
+mjo_dun03 ×35

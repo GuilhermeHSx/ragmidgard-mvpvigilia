@@ -1,0 +1,42 @@
+===== #1929
+← Monstros
+Bafomé
+#1929 · BAPHOMET_I
+Miniboss Sombrio 3 Demônio Grande
+Nível
+98
+HP
+4.520.000
+Ataque
+16000
+Defesa
+35
+EXP base
+4.520.000
+EXP classe
+2.520.000
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ombreira [1] Armadura 100.00%
+Tae Goo Lyeon [2] Arma 100.00%
+Robe da Donzela Celestial [1] Armadura 100.00%
+Batina Armadura 100.00%
+Foice Arma 100.00%
+Boneco de Bafomé Maldito Diversos 50.00%
+Bola de Ferro Ensanguentada Armadura 10.00%
+Carta Bafomé Carta 0.01%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

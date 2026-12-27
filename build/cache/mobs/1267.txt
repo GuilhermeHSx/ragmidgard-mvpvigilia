@@ -1,0 +1,41 @@
+===== #1267
+← Monstros
+Carat
+#1267 · CARAT
+Vento 2 Demônio Médio
+Nível
+51
+HP
+5.200
+Ataque
+330
+Defesa
+0
+EXP base
+1.926
+EXP classe
+1.353
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Sorvete Curativo 100.00%
+Erva Branca Curativo 100.00%
+Salto Alto Armadura 1.00%
+Chapéu de Bufão Armadura 0.20%
+Carta Carat Carta 0.20%
+Onde encontrar
+1 mapa · 50 ao mesmo tempo
+gl_cas01 ×50

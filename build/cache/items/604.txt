@@ -1,0 +1,51 @@
+===== #604
+Galho Seco
+#604 · Branch_Of_Dead_Tree
+Consumível
+Peso
+5.0
+Compra
+50z
+Venda
+—
+Efeito neste servidor
+monster "this",-1,-1,"--ja--",-1-MOBG_BRANCH_OF_DEAD_TREE,1,"";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (30)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Pessegueira Encantada Nv 53 80.00%
+Ghostring Miniboss Nv 18 50.00%
+Cristal de Fogo Miniboss Nv 1 30.00%
+Cristal Miniboss Nv 1 30.00%
+Salgueiro Ancião Nv 20 20.00%
+Nove Caudas Nv 51 20.00%
+Golem de Madeira Nv 51 20.00%
+Fornalha Velha Nv 68 10.00%
+Árvore Maldita Nv 58 2.00%
+Breeze Nv 56 2.00%
+Como aparece no jogo
+Galho Seco
+Consumível
+Efeito neste servidor
+monster "this",-1,-1,"--ja--",-1-MOBG_BRANCH_OF_DEAD_TREE,1,"";
+Peso: 5.0 Compra: 50z #604

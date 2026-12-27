@@ -1,0 +1,44 @@
+===== #1867
+← Monstros
+Banshee
+#1867 · BANSHEE
+Sombrio 2 Demônio Médio
+Nível
+81
+HP
+35.111
+Ataque
+1666
+Defesa
+30
+EXP base
+17.000
+EXP classe
+12.000
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Velha Vestimenta Branca Diversos 100.00%
+Espólio Diversos 100.00%
+Brigan Diversos 100.00%
+Bata de Orleans [1] Armadura 2.00%
+Bisturi [3] Arma 2.00%
+Cachecol de Lã [1] Armadura 2.00%
+Carta Banshee Carta 0.20%
+Onde encontrar
+3 mapas · 139 ao mesmo tempo
+abbey01 ×93
+abbey03 ×30
+nameless_n ×16

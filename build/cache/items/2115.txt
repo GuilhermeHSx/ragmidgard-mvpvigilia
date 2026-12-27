@@ -1,0 +1,39 @@
+===== #2115
+Escudo da Valquíria [1]
+#2115 · Valkyrja's_Shield · Left_Hand
+Armadura Refinável
+Peso
+50.0
+Compra
+30.000z
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+65
+Efeito neste servidor
+bonus2 bSubEle,Ele_Water,20;
+bonus2 bSubEle,Ele_Fire,20;
+bonus2 bSubEle,Ele_Dark,20;
+bonus2 bSubEle,Ele_Undead,20;
+bonus bMdef,5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Valquíria Miniboss Nv 99 50.00%
+Como aparece no jogo
+Escudo da Valquíria [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 65
+Efeito neste servidor
+bonus2 bSubEle,Ele_Water,20;
+bonus2 bSubEle,Ele_Fire,20;
+bonus2 bSubEle,Ele_Dark,20;
+bonus2 bSubEle,Ele_Undead,20;
+bonus bMdef,5;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 30.000z #2115

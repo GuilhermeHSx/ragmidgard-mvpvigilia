@@ -1,0 +1,43 @@
+===== #1500
+← Monstros
+Parasita
+#1500 · PARASITE
+Vento 2 Planta Médio
+Nível
+49
+HP
+5.188
+Ataque
+215
+Defesa
+10
+EXP base
+1.098
+EXP classe
+1.453
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Semente Diversos 100.00%
+Grama Diversos 100.00%
+Cipó Diversos 100.00%
+Folha Gigante Diversos 100.00%
+Broto Diversos 100.00%
+Azorrague [1] Arma 0.20%
+Chicote Lâmina Arma 0.20%
+Carta Parasita Carta 0.20%
+Onde encontrar
+1 mapa · 95 ao mesmo tempo
+um_fild03 ×95

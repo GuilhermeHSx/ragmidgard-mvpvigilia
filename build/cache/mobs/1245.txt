@@ -1,0 +1,43 @@
+===== #1245
+← Monstros
+Goblin Natalino
+#1245 · GOBLINE_XMAS
+Vento 1 Demihuman Médio
+Nível
+25
+HP
+1.176
+Ataque
+118
+Defesa
+10
+EXP base
+282
+EXP classe
+171
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Laço para presente Diversos 100.00%
+Papel de presente Diversos 100.00%
+Minério de Oridecon Diversos 8.60%
+Bengala Ultra-Doce Consumível 4.00%
+Caixa de Presente Consumível 2.00%
+Punhal [3] Arma 2.00%
+Broquel [1] Armadura 1.00%
+Carta Goblin Carta 0.20%
+Onde encontrar
+1 mapa · 10 ao mesmo tempo
+xmas_fild01 ×10

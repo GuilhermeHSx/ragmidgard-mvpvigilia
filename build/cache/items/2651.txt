@@ -1,0 +1,28 @@
+===== #2651
+Pingente de Morrigane
+#2651 · Morrigane's_Pendant · Both_Accessory
+Armadura
+Peso
+20.0
+Compra
+30.000z
+Venda
+—
+Nível mínimo
+61
+Efeito neste servidor
+bonus bStr,2;
+bonus bCritical,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Kiel D-01 [dica: MVP] Nv 90 7.00%
+Como aparece no jogo
+Pingente de Morrigane
+Armadura
+Nível Mínimo: 61
+Efeito neste servidor
+bonus bStr,2;
+bonus bCritical,3;
+Classes: All, Novice, SuperNovice
+Peso: 20.0 Compra: 30.000z #2651

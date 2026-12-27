@@ -1,0 +1,44 @@
+===== #1628
+← Monstros
+Holden
+#1628 · MOLE
+Terra 2 Bruto Pequeno
+Nível
+36
+HP
+2.209
+Ataque
+52
+Defesa
+0
+EXP base
+268
+EXP classe
+172
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bigodes de Toupeira Diversos 100.00%
+Garras de Toupeira Diversos 100.00%
+Chapéu do Superaprendiz [1] Armadura 10.00%
+Pistola de Seis Tiros [2] Arma 1.00%
+Carta Holden Carta 0.20%
+Onde encontrar
+5 mapas · 150 ao mesmo tempo
+hu_fild06 ×50
+ein_fild03 ×40
+lhz_fild01 ×30
+ein_fild04 ×20
+lhz_fild02 ×10

@@ -1,0 +1,20 @@
+===== #7069
+Armadura Destruída
+#7069 · Broken_Armor_Piece
+Diversos
+Peso
+1.0
+Compra
+1.042z
+Venda
+—
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Agressor Nv 71 100.00%
+Tamruan Nv 52 100.00%
+Espadachim Guardião Miniboss Nv 86 100.00%
+Arqueiro Guardião Miniboss Nv 80 100.00%
+Como aparece no jogo
+Armadura Destruída
+Diversos
+Peso: 1.0 Compra: 1.042z #7069

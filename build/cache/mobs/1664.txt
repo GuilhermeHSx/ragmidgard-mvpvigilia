@@ -1,0 +1,37 @@
+===== #1664
+← Monstros
+Canhão de Fóton
+#1664 · POTON_CANON
+Neutro 2 Amorfo Médio
+Nível
+66
+HP
+8.000
+Ataque
+800
+Defesa
+10
+EXP base
+3.900
+EXP classe
+1.800
+Dano que recebe por elemento
+Neutro 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jellopy Tamanho Família Diversos 100.00%
+Granada Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

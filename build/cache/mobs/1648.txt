@@ -1,0 +1,47 @@
+===== #1648
+← Monstros
+Mestre Ferreiro Howard
+#1648 · B_HARWORD
+[dica: MVP] Terra 4 Demihuman Médio
+Nível
+99
+HP
+1.460.000
+Ataque
+7822
+Defesa
+66
+EXP base
+4.002.340
+EXP classe
+1.421.000
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mysteltain Arma 100.00%
+Byeollungum Arma 100.00%
+Vestimental Nobre [1] Armadura 100.00%
+Sabbath Arma 100.00%
+Machado Impetuoso Arma 100.00%
+Guilhotina Arma 100.00%
+Tacape Arma 100.00%
+Carta Mestre Ferreiro Howard Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

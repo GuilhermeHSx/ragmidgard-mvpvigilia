@@ -1,0 +1,29 @@
+===== #2246
+Peça Dourada
+#2246 · Golden_Gear · Head_Top
+Armadura Refinável
+Peso
+90.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Nível mínimo
+40
+Efeito neste servidor
+bonus bUnbreakableHelm;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Besouro-Ladrão Dourado [dica: MVP] Nv 64 25.00%
+Como aparece no jogo
+Peça Dourada
+Armadura
+Defesa: 5
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bUnbreakableHelm;
+Classes: All, Novice, SuperNovice
+Peso: 90.0 Compra: 20z #2246

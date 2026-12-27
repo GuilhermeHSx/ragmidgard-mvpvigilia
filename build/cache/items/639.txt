@@ -1,0 +1,24 @@
+===== #639
+Bracelete da Obediência
+#639 · Armlet_Of_Obedience
+Consumível
+Peso
+5.0
+Compra
+18.000z
+Venda
+—
+Efeito neste servidor
+pet;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Maya [dica: MVP] Nv 81 50.00%
+Isis Nv 47 4.00%
+Verit Nv 38 4.00%
+Como aparece no jogo
+Bracelete da Obediência
+Consumível
+Efeito neste servidor
+pet;
+Peso: 5.0 Compra: 18.000z #639

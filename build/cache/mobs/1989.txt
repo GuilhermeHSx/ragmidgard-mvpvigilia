@@ -1,0 +1,44 @@
+===== #1989
+← Monstros
+Leão da Montanha
+#1989 · HILLSRION
+Terra 1 Bruto Pequeno
+Nível
+105
+HP
+34.600
+Ataque
+5000
+Defesa
+28
+EXP base
+20.760
+EXP classe
+12.110
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre de Leão da Montanha Diversos 100.00%
+Pelo Diversos 100.00%
+Brigan Diversos 100.00%
+Pena Macia Diversos 24.00%
+Espírito do Leão da Montanha [3] Arma 4.00%
+Sapatos de Corrida [1] Armadura 2.00%
+Garra da Fera Selvagem [1] Arma 2.00%
+Carta Leão da Montanha Carta 0.20%
+Onde encontrar
+2 mapas · 35 ao mesmo tempo
+man_fild03 ×25
+man_fild01 ×10

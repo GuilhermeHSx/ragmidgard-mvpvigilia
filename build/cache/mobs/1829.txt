@@ -1,0 +1,44 @@
+===== #1829
+← Monstros
+Espadachim Guardião
+#1829 · SWORD_GUARDIAN
+Miniboss Neutro 4 Demihuman Grande
+Nível
+86
+HP
+152.533
+Ataque
+7590
+Defesa
+60
+EXP base
+155.013
+EXP classe
+122.604
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Armadura Destruída Diversos 100.00%
+Claymore Arma 5.00%
+Dilaceradora [2] Arma 5.00%
+Machado do Apocalipse Arma 3.00%
+Escudo de Platina Armadura 1.00%
+Zweihander Arma 0.10%
+Carta Espadachim Guardião Carta 0.01%
+Onde encontrar
+3 mapas · 16 ao mesmo tempo
+thor_v03 ×10
+thor_v01 ×5
+thor_v02 ×1

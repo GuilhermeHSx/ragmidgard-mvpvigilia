@@ -1,0 +1,39 @@
+===== #2375
+Armadura de Diabolus [1]
+#2375 · Diabolus_Armor · Armor
+Armadura Refinável
+Peso
+60.0
+Compra
+20z
+Venda
+—
+Defesa
+7
+Slots
+1
+Nível mínimo
+55
+Efeito neste servidor
+bonus bStr,2;
+bonus bDex,1;
+bonus bMaxHP,150;
+bonus2 bResEff,Eff_Stun,500;
+bonus2 bResEff,Eff_Stone,500;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Morroc Ferido [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Armadura de Diabolus [1]
+Armadura
+Defesa: 7
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bStr,2;
+bonus bDex,1;
+bonus bMaxHP,150;
+bonus2 bResEff,Eff_Stun,500;
+bonus2 bResEff,Eff_Stone,500;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 60.0 Compra: 20z #2375

@@ -1,0 +1,32 @@
+===== #713
+Garrafa Vazia
+#713 · Empty_Bottle
+Diversos
+Peso
+0.5
+Compra
+6z
+Venda
+—
+Dropado por (16)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poring Nv 1 100.00%
+Sapo de Rodda Nv 5 100.00%
+Ovo de PecoPeco Nv 3 100.00%
+Muka Nv 17 100.00%
+Ovo de Andre Nv 4 100.00%
+Drops Nv 3 100.00%
+Plâncton Nv 10 100.00%
+Ovo de PecoPeco Nv 3 100.00%
+Ovo de Andre Nv 4 100.00%
+Bode Nv 69 100.00%
+Macaco Mimado Nv 40 100.00%
+Gângster Miniboss Nv 40 100.00%
+Remover Nv 55 100.00%
+Muka Nv 17 100.00%
+Plâncton Nv 10 100.00%
+Poring Nv 1 100.00%
+Como aparece no jogo
+Garrafa Vazia
+Diversos
+Peso: 0.5 Compra: 6z #713

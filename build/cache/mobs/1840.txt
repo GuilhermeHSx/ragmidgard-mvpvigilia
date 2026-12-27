@@ -1,0 +1,42 @@
+===== #1840
+← Monstros
+Selvagem Dourado
+#1840 · GOLDEN_SAVAGE
+Miniboss Terra 2 Bruto Grande
+Nível
+99
+HP
+500
+Ataque
+500
+Defesa
+100
+EXP base
+1
+EXP classe
+1
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha de Yggdrasil Consumível 100.00%
+Bolo de Ano Novo Consumível 100.00%
+Doce de Ano Novo Consumível 100.00%
+Ouro Diversos 50.00%
+Arca de Tesouro Diversos 10.00%
+Emperium Diversos 10.00%
+Velho Álbum de Cartas Consumível 0.50%
+Peça Dourada [1] Armadura 0.10%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

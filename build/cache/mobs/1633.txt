@@ -1,0 +1,43 @@
+===== #1633
+← Monstros
+Beholder Invasor
+#1633 · BEHOLDER
+Vento 2 Amorfo Pequeno
+Nível
+56
+HP
+7.950
+Ataque
+723
+Defesa
+17
+EXP base
+4.821
+EXP classe
+3.822
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fruta Espinhosa Curativo 100.00%
+Analgésico Consumível 20.00%
+Vento Bruto Diversos 20.00%
+Elunium Diversos 2.00%
+Velha Caixa Azul Consumível 0.40%
+Carta Beholder Carta 0.20%
+Onde encontrar
+3 mapas · 21 ao mesmo tempo
+ra_san02 ×10
+ra_san01 ×6
+ra_san03 ×5

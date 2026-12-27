@@ -1,0 +1,46 @@
+===== #2504
+Sobrepeliz [1]
+#2504 · Muffler_ · Garment
+Armadura Refinável
+Peso
+40.0
+Compra
+5.000z
+Venda
+—
+Defesa
+2
+Slots
+1
+Dropado por (24)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Margaretha Sorin Nv 90 2.00%
+Sohee Nv 33 1.00%
+Mascarado Nv 55 0.40%
+Armeyer Dinze Nv 66 0.20%
+Como aparece no jogo
+Sobrepeliz [1]
+Armadura
+Defesa: 2
+Classes: All, Novice, SuperNovice
+Peso: 40.0 Compra: 5.000z #2504

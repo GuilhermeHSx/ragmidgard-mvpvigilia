@@ -1,0 +1,22 @@
+===== #100796
+Bíblia Profanada
+#100796 · Darkness_Bible
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+pet;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sacerdote Maldito Miniboss Nv 79 2.00%
+Como aparece no jogo
+Bíblia Profanada
+Consumível
+Efeito neste servidor
+pet;
+Peso: 5.0 #100796

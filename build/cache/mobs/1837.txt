@@ -1,0 +1,44 @@
+===== #1837
+← Monstros
+Imp
+#1837 · IMP
+Fogo 3 Demônio Pequeno
+Nível
+76
+HP
+46.430
+Ataque
+1059
+Defesa
+27
+EXP base
+25.200
+EXP classe
+11.077
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pelugem Incandescente Diversos 100.00%
+Lenha em Brasa Diversos 100.00%
+Enguia Elétrica [2] Arma 5.00%
+Chama Azulada Consumível 4.00%
+Desolador [1] Arma 2.00%
+Shuriken de Fogo Huuma Arma 0.60%
+Protetor de Chifre Equipamento de Pet 0.60%
+Carta Imp Carta 0.20%
+Onde encontrar
+2 mapas · 35 ao mesmo tempo
+thor_v01 ×25
+thor_v02 ×10

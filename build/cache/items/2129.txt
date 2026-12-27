@@ -1,0 +1,33 @@
+===== #2129
+Bíblia de Exorcismo
+#2129 · Exorcism_Bible · Left_Hand
+Armadura Refinável
+Peso
+60.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Nível mínimo
+50
+Efeito neste servidor
+bonus bHPrecovRate,3;
+bonus bSPrecovRate,3;
+bonus bInt,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Ira Miniboss Nv 98 2.00%
+Como aparece no jogo
+Bíblia de Exorcismo
+Armadura
+Defesa: 5
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bHPrecovRate,3;
+bonus bSPrecovRate,3;
+bonus bInt,1;
+Classes: Monk, Priest
+Peso: 60.0 Compra: 20z #2129

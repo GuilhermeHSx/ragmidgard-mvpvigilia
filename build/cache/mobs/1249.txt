@@ -1,0 +1,44 @@
+===== #1249
+← Monstros
+Presente
+#1249 · MYSTCASE
+Neutro 3 Amorfo Médio
+Nível
+38
+HP
+3.450
+Ataque
+160
+Defesa
+5
+EXP base
+1.113
+EXP classe
+688
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Pedaço de Bolo Curativo 100.00%
+Bala Curativo 68.00%
+Pérola Diversos 30.00%
+Bengala Doce Curativo 18.00%
+Velha Caixa Azul Consumível 4.00%
+Diamante de 2 quilates Diversos 1.00%
+Carta Presente Carta 0.20%
+Onde encontrar
+2 mapas · 55 ao mesmo tempo
+xmas_dun02 ×50
+xmas_dun01 ×5

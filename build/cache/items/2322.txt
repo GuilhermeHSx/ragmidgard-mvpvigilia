@@ -1,0 +1,31 @@
+===== #2322
+Manto de Seda [1]
+#2322 · Silk_Robe_ · Armor
+Armadura Refinável
+Peso
+40.0
+Compra
+8.000z
+Venda
+—
+Defesa
+3
+Slots
+1
+Efeito neste servidor
+bonus bMdef,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Skeggiold Miniboss Nv 81 10.00%
+Skeggiold Miniboss Nv 83 10.00%
+Creamy Nv 16 2.00%
+Creamy Nv 16 2.00%
+Laurell Weinder Nv 61 2.00%
+Como aparece no jogo
+Manto de Seda [1]
+Armadura
+Defesa: 3
+Efeito neste servidor
+bonus bMdef,10;
+Peso: 40.0 Compra: 8.000z #2322

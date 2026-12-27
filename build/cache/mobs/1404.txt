@@ -1,0 +1,48 @@
+===== #1404
+← Monstros
+Miyabi Ningyo
+#1404 · MIYABI_NINGYO
+Sombrio 1 Demônio Médio
+Nível
+33
+HP
+6.300
+Ataque
+250
+Defesa
+1
+EXP base
+795
+EXP classe
+453
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelos Perfumados Diversos 100.00%
+Velho Obi Diversos 100.00%
+Erva Branca Curativo 100.00%
+Fragmento Estelar Diversos 100.00%
+Bonequinha Oriental Consumível 4.00%
+Kit de Culinária Profissional Consumível 2.00%
+Hakujin Arma 1.00%
+Leque de Verão Equipamento de Pet 0.60%
+Bandolin [3] Arma 0.40%
+Carta Miyabi Ningyo Carta 0.20%
+Onde encontrar
+4 mapas · 73 ao mesmo tempo
+ama_dun01 ×65
+ama_dun02 ×5
+ama_fild01 ×2
+ama_dun03 ×1

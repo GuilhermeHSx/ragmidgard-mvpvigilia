@@ -1,0 +1,54 @@
+===== #1035
+← Monstros
+Mosca Caçadora
+#1035 · HUNTER_FLY
+Vento 2 Inseto Pequeno
+Nível
+42
+HP
+5.242
+Ataque
+246
+Defesa
+25
+EXP base
+1.517
+EXP classe
+952
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Rija Diversos 100.00%
+Zargônio Diversos 100.00%
+Minério de Oridecon Diversos 25.80%
+Aço Diversos 20.00%
+Vento Bruto Diversos 6.00%
+Suco de Monstro Consumível 4.00%
+Damascus [2] Arma 0.40%
+Hélices Armadura 0.20%
+Carta Mosca Caçadora Carta 0.20%
+Onde encontrar
+11 mapas · 128 ao mesmo tempo
+gef_dun00 ×30
+prt_maze03 ×30
+gef_dun02 ×10
+gl_prison ×10
+gl_prison1 ×10
+yuno_fild02 ×10
+yuno_fild09 ×10
+yuno_fild10 ×10
+prt_maze01 ×4
+gl_chyard ×3
+moc_fild18 ×1

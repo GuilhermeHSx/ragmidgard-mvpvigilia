@@ -1,0 +1,28 @@
+===== #2412
+Grevas [1]
+#2412 · Grave_ · Shoes
+Armadura Refinável
+Peso
+75.0
+Compra
+54.000z
+Venda
+—
+Defesa
+5
+Slots
+1
+Nível mínimo
+65
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lorde Seyren [dica: MVP] Nv 99 100.00%
+Memória de Thanatos [dica: MVP] Nv 99 100.00%
+Cavaleiro Sangrento Miniboss Nv 82 10.00%
+Como aparece no jogo
+Grevas [1]
+Armadura
+Defesa: 5
+Nível Mínimo: 65
+Classes: Crusader, Knight
+Peso: 75.0 Compra: 54.000z #2412

@@ -1,0 +1,45 @@
+===== #1477
+Lança Espectral
+#1477 · Spectral_Spear · Both_Hand
+Arma 2hSpear Refinável
+Peso
+200.0
+Compra
+20z
+Venda
+—
+Ataque
+170
+Nível mínimo
+75
+Efeito neste servidor
+bonus2 bAddEle,Ele_Dark,20;
+bonus2 bAddRace,RC_Demon,20;
+bonus2 bAddRace,RC_Undead,20;
+bonus2 bSubEle,Ele_Dark,10;
+bonus2 bSubRace,RC_Demon,10;
+bonus2 bSubRace,RC_Undead,10;
+bonus2 bAddEff2,Eff_Confusion,1000;
+bonus bHPGainValue,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor do Luar [dica: MVP] Nv 67 50.00%
+Como aparece no jogo
+Lança Espectral
+Arma · 2hSpear
+Ataque: 170
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 75
+Efeito neste servidor
+bonus2 bAddEle,Ele_Dark,20;
+bonus2 bAddRace,RC_Demon,20;
+bonus2 bAddRace,RC_Undead,20;
+bonus2 bSubEle,Ele_Dark,10;
+bonus2 bSubRace,RC_Demon,10;
+bonus2 bSubRace,RC_Undead,10;
+bonus2 bAddEff2,Eff_Confusion,1000;
+bonus bHPGainValue,50;
+Classes: Crusader, Knight, Swordman
+Peso: 200.0 Compra: 20z #1477

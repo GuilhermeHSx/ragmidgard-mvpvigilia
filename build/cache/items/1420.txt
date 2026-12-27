@@ -1,0 +1,40 @@
+===== #1420
+Lança Longa [1]
+#1420 · Long_Horn · Right_Hand
+Arma 1hSpear Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+150
+Slots
+1
+Nível mínimo
+65
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus2 bAddEff,Eff_Bleeding,500;
+skill "TF_DETOXIFY",1;
+bonus bUnbreakableWeapon;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bispo Decadente [dica: MVP] Nv 80 100.00%
+Cornus Nv 108 0.20%
+Como aparece no jogo
+Lança Longa [1]
+Arma · 1hSpear
+Ataque: 150
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus2 bAddEff,Eff_Bleeding,500;
+skill "TF_DETOXIFY",1;
+bonus bUnbreakableWeapon;
+Classes: Crusader, Knight, Swordman
+Peso: 100.0 Compra: 20z #1420

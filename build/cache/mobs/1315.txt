@@ -1,0 +1,45 @@
+===== #1315
+← Monstros
+Agressor
+#1315 · ASSULTER
+Vento 2 Demihuman Médio
+Nível
+71
+HP
+11.170
+Ataque
+764
+Defesa
+35
+EXP base
+4.854
+EXP classe
+2.654
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Tartaruga Diversos 100.00%
+Armadura Destruída Diversos 100.00%
+Shuriken Gasto Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Zargônio Diversos 100.00%
+Shuriken Alado Huuma Arma 1.00%
+Velha Caixa Azul Consumível 0.20%
+Carta Agressor Carta 0.20%
+Onde encontrar
+3 mapas · 77 ao mesmo tempo
+tur_dun04 ×41
+tur_dun03 ×35
+tur_dun05 ×1

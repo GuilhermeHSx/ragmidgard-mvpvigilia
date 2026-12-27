@@ -1,0 +1,39 @@
+===== #1973
+← Monstros
+Poring
+#1973 · E_PORING
+Água 1 Planta Médio
+Nível
+1
+HP
+50
+Ataque
+7
+Defesa
+0
+EXP base
+2
+EXP classe
+1
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jellopy Diversos 100.00%
+Maçã Curativo 100.00%
+Garrafa Vazia Diversos 100.00%
+Blessing Of Water Consumível 100.00%
+Muco Pegajoso Diversos 80.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

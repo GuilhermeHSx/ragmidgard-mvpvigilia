@@ -1,0 +1,31 @@
+===== #1716
+Gakkung [2]
+#1716 · Kakkung_ · Both_Hand
+Arma Bow Refinável
+Peso
+110.0
+Compra
+42.000z
+Venda
+—
+Ataque
+100
+Slots
+2
+Nível mínimo
+33
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lady Tanee [dica: MVP] Nv 89 100.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Barão Coruja Miniboss Nv 75 0.20%
+Kavach Icarus Nv 60 0.20%
+Como aparece no jogo
+Gakkung [2]
+Arma · Bow
+Ataque: 100
+Alcance: 5
+Nível da Arma: 3
+Nível Mínimo: 33
+Classes: Archer, BardDancer, Hunter, Rogue, Thief
+Peso: 110.0 Compra: 42.000z #1716

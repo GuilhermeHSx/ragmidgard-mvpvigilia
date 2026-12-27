@@ -1,0 +1,35 @@
+===== #1140
+Byeollungum
+#1140 · Byeorrun_Gum · Right_Hand
+Arma 1hSword Refinável
+Peso
+90.0
+Compra
+20z
+Venda
+—
+Ataque
+150
+Nível mínimo
+40
+Efeito neste servidor
+bonus2 bSubClass,Class_Normal,-10;
+bonus2 bAddClass,Class_Boss,50;
+bonus bAllStats,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mestre Ferreiro Howard [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Byeollungum
+Arma · 1hSword
+Ataque: 150
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus2 bSubClass,Class_Normal,-10;
+bonus2 bAddClass,Class_Boss,50;
+bonus bAllStats,2;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 90.0 Compra: 20z #1140

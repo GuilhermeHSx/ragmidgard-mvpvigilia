@@ -1,0 +1,44 @@
+===== #1263
+← Monstros
+Xamã do Vento
+#1263 · WIND_GHOST
+Vento 3 Demônio Médio
+Nível
+51
+HP
+4.820
+Ataque
+489
+Defesa
+0
+EXP base
+2.424
+EXP classe
+1.488
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Osso Diversos 100.00%
+Crânio Diversos 100.00%
+Relâmpago Nível 5 Consumível 20.00%
+Vento Bruto Diversos 20.00%
+Cetro [2] Arma 1.60%
+Bastão Arcano Arma 0.20%
+Carta Xamã do Vento Carta 0.20%
+Onde encontrar
+2 mapas · 103 ao mesmo tempo
+gl_step ×100
+gef_dun03 ×3

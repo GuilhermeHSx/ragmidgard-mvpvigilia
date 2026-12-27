@@ -1,0 +1,35 @@
+===== #2031
+← Monstros
+Dandelion
+#2031 · DANDELION_H
+Miniboss Sombrio 2 Demihuman Médio
+Nível
+80
+HP
+120.000
+Ataque
+305
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Biscoito da Papisa Consumível 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

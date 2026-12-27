@@ -1,0 +1,21 @@
+===== #5008
+Grinalda
+#5008 · Puppy_Love · Head_Top
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Defesa
+1
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gato de Nove Caudas Miniboss Nv 76 0.10%
+Como aparece no jogo
+Grinalda
+Armadura
+Defesa: 1
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #5008

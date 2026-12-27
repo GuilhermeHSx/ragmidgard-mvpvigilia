@@ -1,0 +1,22 @@
+===== #12030
+Caixa do Ressentimento
+#12030 · Box_Of_Grudge
+Consumível
+Peso
+20.0
+Compra
+1.000z
+Venda
+10z
+Efeito neste servidor
+sc_start SC_ATKPOTION,60000,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Belzebu Nv 98 33.33%
+Como aparece no jogo
+Caixa do Ressentimento
+Consumível
+Efeito neste servidor
+sc_start SC_ATKPOTION,60000,20;
+Peso: 20.0 Compra: 1.000z #12030

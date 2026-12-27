@@ -1,0 +1,43 @@
+===== #1921
+← Monstros
+Sombra da Ira
+#1921 · MOROCC_4
+Miniboss Fantasma 3 Demônio Médio
+Nível
+98
+HP
+150.000
+Ataque
+3000
+Defesa
+18
+EXP base
+51.000
+EXP classe
+70.000
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal da Escuridão Diversos 100.00%
+Fragmento da Escuridão Diversos 100.00%
+Cyfar Diversos 100.00%
+Oridecon Diversos 16.00%
+Bíblia de Exorcismo Armadura 2.00%
+Anel de Diabolus [1] Armadura 0.90%
+Onde encontrar
+3 mapas · 60 ao mesmo tempo
+moc_fild21 ×34
+moc_fild22 ×25
+moc_fild20 ×1

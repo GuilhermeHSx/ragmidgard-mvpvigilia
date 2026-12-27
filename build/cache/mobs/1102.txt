@@ -1,0 +1,44 @@
+===== #1102
+← Monstros
+Bathory
+#1102 · BATHORY
+Sombrio 1 Demihuman Médio
+Nível
+44
+HP
+5.415
+Ataque
+198
+Defesa
+0
+EXP base
+2.503
+EXP classe
+1.034
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Areia Estelar de Bruxa Diversos 100.00%
+Poeira Estelar Diversos 40.00%
+Fragmento Estelar Diversos 6.00%
+Vassoura Velha Consumível 4.00%
+Grimório Antigo Diversos 3.00%
+Cetro [2] Arma 1.00%
+Chapéu de Bathory Armadura 0.60%
+Carta Bathory Carta 0.20%
+Onde encontrar
+2 mapas · 51 ao mesmo tempo
+alde_dun04 ×50
+c_tower1 ×1

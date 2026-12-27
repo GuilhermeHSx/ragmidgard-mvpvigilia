@@ -1,0 +1,45 @@
+===== #1495
+← Monstros
+Atirador de Pedras
+#1495 · STONE_SHOOTER
+Fogo 3 Planta Médio
+Nível
+42
+HP
+4.104
+Ataque
+309
+Defesa
+12
+EXP base
+1.238
+EXP classe
+752
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Galho Resistente Diversos 100.00%
+Tora Diversos 100.00%
+Raiz Marrom Diversos 100.00%
+Tronco Diversos 100.00%
+Pedra Diversos 100.00%
+Minério de Oridecon Diversos 20.00%
+Óleo de Coco Consumível 4.00%
+Peruca do Atirador Equipamento de Pet 0.60%
+Carta Atirador de Pedras Carta 0.20%
+Onde encontrar
+2 mapas · 95 ao mesmo tempo
+um_dun01 ×70
+um_fild02 ×25

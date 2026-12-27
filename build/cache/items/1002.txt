@@ -1,0 +1,42 @@
+===== #1002
+Minério de Ferro
+#1002 · Iron_Ore
+Diversos
+Peso
+15.0
+Compra
+50z
+Venda
+—
+Dropado por (26)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esqueleto Operário Nv 30 100.00%
+Mão de Ferro Nv 47 100.00%
+Tao Gunka [dica: MVP] Nv 70 100.00%
+Metaling Nv 26 100.00%
+Fornalha Velha Nv 68 100.00%
+Metaling Pesado Nv 73 100.00%
+Deniro Nv 19 90.00%
+Deniro Nv 19 90.00%
+Zerom Nv 23 84.00%
+Piere Nv 18 80.00%
+Piere Nv 18 80.00%
+Andre Nv 17 70.00%
+Andre Nv 17 70.00%
+Chonchon de Aço Nv 17 60.00%
+Besouro-Ladrão Fêmea Nv 10 60.00%
+Percevejo Nv 16 60.00%
+Pupa Nv 2 60.00%
+Ovo de Besouro-Ladrão Nv 4 50.00%
+Besouro-Ladrão Nv 6 50.00%
+Muka Nv 17 50.00%
+Muka Nv 17 50.00%
+Ovo de Andre Nv 4 44.00%
+Pupa Nv 2 40.00%
+Ovo de Andre Nv 4 40.00%
+ChonChon Nv 4 30.00%
+Ambernite Nv 13 30.00%
+Como aparece no jogo
+Minério de Ferro
+Diversos
+Peso: 15.0 Compra: 50z #1002

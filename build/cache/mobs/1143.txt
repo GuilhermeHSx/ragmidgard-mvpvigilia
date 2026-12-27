@@ -1,0 +1,47 @@
+===== #1143
+← Monstros
+Marionete
+#1143 · MARIONETTE
+Fantasma 3 Demônio Pequeno
+Nível
+41
+HP
+3.222
+Ataque
+355
+Defesa
+0
+EXP base
+1.078
+EXP classe
+1.276
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelos Dourados Diversos 100.00%
+Barreira de Fogo Nível 5 Consumível 20.00%
+Taça Nevada Consumível 4.00%
+Mangual Pesado [3] Arma 3.00%
+Presilha de Estrela Armadura 1.00%
+Boneca de Marionete [1] Armadura 0.60%
+Tiara de Cabelo Equipamento de Pet 0.60%
+Broche Armadura 0.20%
+Sapatilha de Cristal Armadura 0.20%
+Carta Marionete Carta 0.20%
+Onde encontrar
+3 mapas · 41 ao mesmo tempo
+gef_dun02 ×20
+gl_in01 ×20
+treasure02 ×1

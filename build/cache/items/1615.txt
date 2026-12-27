@@ -1,0 +1,38 @@
+===== #1615
+Bastão Arcano
+#1615 · Bone_Wand · Right_Hand
+Arma Staff Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+40
+Nível mínimo
+24
+Efeito neste servidor
+bonus bInt,4;
+bonus bAtkEle,Ele_Undead;
+bonus bMatkRate,15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor das Trevas [dica: MVP] Nv 80 80.00%
+Ilusão das Trevas Miniboss Nv 77 0.30%
+Druida Maligno Nv 58 0.20%
+Xamã do Vento Nv 51 0.20%
+Como aparece no jogo
+Bastão Arcano
+Arma · Staff
+Ataque: 40
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 24
+Efeito neste servidor
+bonus bInt,4;
+bonus bAtkEle,Ele_Undead;
+bonus bMatkRate,15;
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 70.0 Compra: 20z #1615

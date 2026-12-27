@@ -1,0 +1,26 @@
+===== #625
+Ferro Enferrujado
+#625 · Lusty_Iron
+Consumível
+Peso
+5.0
+Compra
+100z
+Venda
+—
+Efeito neste servidor
+pet;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fornalha Velha Nv 68 10.00%
+Marionete Demoníaca Nv 94 10.00%
+Libélula Miniboss Nv 8 5.00%
+Escorpião Nv 24 4.00%
+Chonchon de Aço Nv 17 4.00%
+Como aparece no jogo
+Ferro Enferrujado
+Consumível
+Efeito neste servidor
+pet;
+Peso: 5.0 Compra: 100z #625

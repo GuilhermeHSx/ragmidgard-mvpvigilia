@@ -1,0 +1,45 @@
+===== #1693
+← Monstros
+Plasma
+#1693 · PLASMA_Y
+Fantasma 4 Amorfo Pequeno
+Nível
+56
+HP
+8.400
+Ataque
+400
+Defesa
+0
+EXP base
+2.200
+EXP classe
+2.100
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 20.00%
+Gema Amarela Diversos 20.00%
+Caixa de Presente Consumível 2.00%
+Diamante de 2 quilates Diversos 0.40%
+Ouro Diversos 0.20%
+Carta Plasma Carta 0.20%
+Onde encontrar
+5 mapas · 55 ao mesmo tempo
+odin_tem03 ×20
+odin_tem02 ×15
+odin_tem01 ×10
+tha_t12 ×5
+hu_fild01 ×5

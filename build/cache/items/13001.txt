@@ -1,0 +1,33 @@
+===== #13001
+Matadora de Dragão
+#13001 · Dragon_Killer · Right_Hand
+Arma Dagger Refinável
+Peso
+90.0
+Compra
+20z
+Venda
+—
+Ataque
+110
+Nível mínimo
+60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bExpAddRace,RC_Dragon,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Hydrolancer Miniboss Nv 99 50.00%
+Seyren Windsor Nv 91 0.40%
+Como aparece no jogo
+Matadora de Dragão
+Arma · Dagger
+Ataque: 110
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bExpAddRace,RC_Dragon,10;
+Peso: 90.0 Compra: 20z #13001

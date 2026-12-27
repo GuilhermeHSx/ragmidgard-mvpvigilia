@@ -1,0 +1,43 @@
+===== #1313
+← Monstros
+Yakuza
+#1313 · MOBSTER
+Neutro 1 Demihuman Médio
+Nível
+61
+HP
+7.991
+Ataque
+910
+Defesa
+41
+EXP base
+4.424
+EXP classe
+1.688
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Safira Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Zargônio Diversos 100.00%
+Panaceia Curativo 90.00%
+Poção Azul Curativo 12.00%
+Adaga Venenosa Arma 0.60%
+Anel [1] Armadura 0.20%
+Carta Yakuza Carta 0.20%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+cmd_fild02 ×1

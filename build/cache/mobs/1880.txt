@@ -1,0 +1,43 @@
+===== #1880
+← Monstros
+Leshij
+#1880 · WOOD_GOBLIN
+Terra 3 Planta Médio
+Nível
+42
+HP
+6.982
+Ataque
+600
+Defesa
+32
+EXP base
+2.201
+EXP classe
+1.552
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Galho Resistente Diversos 100.00%
+Tora Diversos 100.00%
+Resina Diversos 100.00%
+Plumas de Ave Diversos 100.00%
+Pedaço de Casca de Ovo Diversos 100.00%
+Ovo Curativo 10.00%
+Pulso de Ferro Armadura 1.00%
+Onde encontrar
+2 mapas · 96 ao mesmo tempo
+mosk_dun01 ×66
+mosk_dun02 ×30

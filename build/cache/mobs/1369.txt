@@ -1,0 +1,42 @@
+===== #1369
+← Monstros
+Grand Peco
+#1369 · GRAND_PECO
+Fogo 2 Bruto Grande
+Nível
+58
+HP
+8.054
+Ataque
+444
+Defesa
+37
+EXP base
+2.387
+EXP classe
+1.361
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pena de Grand Peco Diversos 100.00%
+Frescor do Vento Diversos 100.00%
+Laranja Curativo 100.00%
+Mastela Curativo 60.00%
+Ouro Diversos 0.40%
+Carta Grand Peco Carta 0.20%
+Onde encontrar
+2 mapas · 83 ao mesmo tempo
+yuno_fild08 ×80
+yuno_fild01 ×3

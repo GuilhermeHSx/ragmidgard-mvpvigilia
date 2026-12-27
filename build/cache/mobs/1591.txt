@@ -1,0 +1,35 @@
+===== #1591
+← Monstros
+Lunático
+#1591 · A_LUNATIC
+Miniboss Neutro 3 Bruto Pequeno
+Nível
+29
+HP
+2.334
+Ataque
+221
+Defesa
+10
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poção Laranja Curativo 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

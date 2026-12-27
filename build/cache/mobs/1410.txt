@@ -1,0 +1,42 @@
+===== #1410
+← Monstros
+Pessegueira Encantada
+#1410 · LIVE_PEACH_TREE
+Terra 2 Planta Médio
+Nível
+53
+HP
+8.905
+Ataque
+301
+Defesa
+10
+EXP base
+2.591
+EXP classe
+1.799
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pêssego Petrificado Diversos 100.00%
+Geleia Real Curativo 100.00%
+Galho Seco Consumível 80.00%
+Suco de Banana Curativo 20.00%
+Velha Caixa Azul Consumível 1.00%
+Carta Pessegueira Encantada Carta 0.20%
+Onde encontrar
+2 mapas · 56 ao mesmo tempo
+gon_dun01 ×35
+gon_dun02 ×21

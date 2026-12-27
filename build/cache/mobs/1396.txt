@@ -1,0 +1,42 @@
+===== #1396
+← Monstros
+Cristal de Terra
+#1396 · CRYSTAL_2
+Miniboss Neutro 1 Amorfo Pequeno
+Nível
+1
+HP
+15
+Ataque
+0
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedaço de Bolo Curativo 100.00%
+Bengala Doce Curativo 100.00%
+Chocolate Branco Curativo 100.00%
+Caixa de Presente 4 Consumível 100.00%
+Chapéu de 1º Aniversário bRO Armadura 100.00%
+Suco de Maçã Curativo 100.00%
+Chocolate Curativo 100.00%
+Semente de Yggdrasil Curativo 25.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

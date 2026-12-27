@@ -1,0 +1,28 @@
+===== #4430
+Carta Ifrit
+#4430 · Ifrit_Card · Both_Accessory
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bBaseAtk,(JobLevel/10);
+bonus bCritical,(JobLevel/10);
+bonus bHit,(JobLevel/10);
+bonus3 bAutoSpellWhenHit,"NPC_EARTHQUAKE",2,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ifrit [dica: MVP] Nv 99 0.01%
+Como aparece no jogo
+Carta Ifrit
+Carta
+Efeito neste servidor
+bonus bBaseAtk,(JobLevel/10);
+bonus bCritical,(JobLevel/10);
+bonus bHit,(JobLevel/10);
+bonus3 bAutoSpellWhenHit,"NPC_EARTHQUAKE",2,10;
+Peso: 1.0 Compra: 20z #4430

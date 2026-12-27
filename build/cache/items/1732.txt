@@ -1,0 +1,29 @@
+===== #1732
+Arco da Terra [1]
+#1732 · Earth_Bow · Both_Hand
+Arma Bow Refinável
+Peso
+140.0
+Compra
+20z
+Venda
+—
+Ataque
+105
+Slots
+1
+Nível mínimo
+55
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.50%
+Golpeador Nv 50 1.00%
+Como aparece no jogo
+Arco da Terra [1]
+Arma · Bow
+Ataque: 105
+Alcance: 5
+Nível da Arma: 3
+Nível Mínimo: 55
+Classes: Archer, BardDancer, Hunter, Rogue
+Peso: 140.0 Compra: 20z #1732

@@ -1,0 +1,23 @@
+===== #7319
+Placa de Ferro Usada
+#7319 · Old_Steel_Plate
+Diversos
+Peso
+1.0
+Compra
+1.024z
+Venda
+—
+Dropado por (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mineiros Nv 43 100.00%
+Fornalha Velha Nv 68 100.00%
+Dimik Nv 79 100.00%
+Dimik Nv 89 100.00%
+Dimik Nv 80 100.00%
+Dimik Nv 82 100.00%
+Remover Nv 55 100.00%
+Como aparece no jogo
+Placa de Ferro Usada
+Diversos
+Peso: 1.0 Compra: 1.024z #7319

@@ -1,0 +1,30 @@
+===== #4441
+Carta Bispo Decadente
+#4441 · Fallen_Bishop_Card · Shoes
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bMatkRate,10;
+bonus bMaxSPrate,-50;
+bonus2 bMagicAddRace,RC_Angel,50;
+bonus2 bMagicAddRace,RC_DemiHuman,50;
+bonus2 bMagicAddRace,RC_Player_Human,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bispo Decadente [dica: MVP] Nv 80 0.01%
+Como aparece no jogo
+Carta Bispo Decadente
+Carta
+Efeito neste servidor
+bonus bMatkRate,10;
+bonus bMaxSPrate,-50;
+bonus2 bMagicAddRace,RC_Angel,50;
+bonus2 bMagicAddRace,RC_DemiHuman,50;
+bonus2 bMagicAddRace,RC_Player_Human,50;
+Peso: 1.0 Compra: 20z #4441

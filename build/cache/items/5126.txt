@@ -1,0 +1,29 @@
+===== #5126
+Capuz de Morpheus
+#5126 · Morpheus's_Hood · Head_Top
+Armadura Refinável
+Peso
+20.0
+Compra
+30.000z
+Venda
+—
+Defesa
+1
+Nível mínimo
+33
+Efeito neste servidor
+bonus bInt,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Hydrolancer Miniboss Nv 89 50.00%
+Como aparece no jogo
+Capuz de Morpheus
+Armadura
+Defesa: 1
+Nível Mínimo: 33
+Efeito neste servidor
+bonus bInt,2;
+Classes: All, Novice, SuperNovice
+Peso: 20.0 Compra: 30.000z #5126

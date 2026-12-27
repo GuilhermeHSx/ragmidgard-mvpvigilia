@@ -1,0 +1,48 @@
+===== #1658
+← Monstros
+Egnigem Cenia
+#1658 · B_YGNIZEM
+[dica: MVP] Fogo 2 Demihuman Médio
+Nível
+79
+HP
+214.200
+Ataque
+3890
+Defesa
+48
+EXP base
+258.760
+EXP classe
+86.000
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espada Larga [2] Arma 100.00%
+Caixa de Presente Consumível 100.00%
+Velha Caixa Azul Consumível 100.00%
+Schweizersabel Arma 100.00%
+Paletó [1] Armadura 100.00%
+Botas [1] Armadura 100.00%
+Nagan Arma 100.00%
+Carta Espadachim Egnigem Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+lhz_dun02 ×1

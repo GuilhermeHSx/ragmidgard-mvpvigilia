@@ -1,0 +1,22 @@
+===== #668
+Envelope Vermelho
+#668 · Handsei
+Consumível
+Peso
+2.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+set Zeny,Zeny+rand(1000,10000);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zhu Po Long Miniboss Nv 54 10.00%
+Como aparece no jogo
+Envelope Vermelho
+Consumível
+Efeito neste servidor
+set Zeny,Zeny+rand(1000,10000);
+Peso: 2.0 #668

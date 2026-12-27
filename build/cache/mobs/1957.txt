@@ -1,0 +1,42 @@
+===== #1957
+← Monstros
+Entweihen Crothen
+#1957 · ENTWEIHEN
+Miniboss Sombrio 4 Demônio Médio
+Nível
+90
+HP
+5.400.000
+Ataque
+32000
+Defesa
+44
+EXP base
+2.700.000
+EXP classe
+1.350.000
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cajado de Espinhos da Escuridão Arma 100.00%
+Vara Sagrada [1] Arma 100.00%
+Robe da Donzela Celestial [1] Armadura 100.00%
+Cajado do Feiticeiro [2] Arma 100.00%
+Velho Álbum de Cartas Consumível 100.00%
+Bastão do Sobrevivente I [1] Arma 100.00%
+Ágata Diversos 100.00%
+Carta Entweihen Crothen Carta 0.01%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

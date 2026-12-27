@@ -1,0 +1,54 @@
+===== #1051
+← Monstros
+Besouro-Ladrão
+#1051 · THIEF_BUG
+Neutro 3 Inseto Pequeno
+Nível
+6
+HP
+126
+Ataque
+18
+Defesa
+5
+EXP base
+17
+EXP classe
+5
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Verme Diversos 100.00%
+Jellopy Diversos 100.00%
+Erva Vermelha Curativo 70.00%
+Minério de Ferro Diversos 50.00%
+Gibão Armadura 24.00%
+Gibão [1] Armadura 16.00%
+Carta Besouro-Ladrão Carta 0.20%
+Onde encontrar
+13 mapas · 269 ao mesmo tempo
+prt_sewb2 ×70
+prt_sewb1 ×30
+ein_fild08 ×30
+prt_fild01 ×30
+prt_sewb3 ×20
+prt_sewb4 ×20
+ein_fild09 ×20
+hu_fild03 ×10
+prt_fild05 ×10
+prt_fild06 ×10
+prt_fild10 ×10
+payon_in02 ×7
+jawaii_in ×2

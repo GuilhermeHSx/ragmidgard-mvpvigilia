@@ -1,0 +1,41 @@
+===== #1972
+← Monstros
+Marina
+#1972 · E_MARINA
+Água 2 Planta Pequeno
+Nível
+21
+HP
+2.087
+Ataque
+84
+Defesa
+0
+EXP base
+436
+EXP classe
+280
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Célula Única Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Gema Azul Diversos 40.00%
+Cristal Azul Diversos 18.00%
+Erva Letal Consumível 8.00%
+Gelo Místico Diversos 0.80%
+Carta Marina Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

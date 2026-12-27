@@ -1,0 +1,24 @@
+===== #12087
+Crocodilo com Vegetais
+#12087 · Agi_Dish07
+Curativo
+Peso
+5.0
+Compra
+40.000z
+Venda
+—
+Efeito neste servidor
+sc_start SC_AGIFOOD,1200000,7;
+percentheal 8,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Byorgue Miniboss Nv 86 50.00%
+Como aparece no jogo
+Crocodilo com Vegetais
+Curativo
+Efeito neste servidor
+sc_start SC_AGIFOOD,1200000,7;
+percentheal 8,2;
+Peso: 5.0 Compra: 40.000z #12087

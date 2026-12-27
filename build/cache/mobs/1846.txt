@@ -1,0 +1,35 @@
+===== #1846
+← Monstros
+Emperium
+#1846 · DREAMMETAL
+Miniboss Sagrado 1 Amorfo Pequeno
+Nível
+90
+HP
+999
+Ataque
+1
+Defesa
+100
+EXP base
+1
+EXP classe
+1
+Dano que recebe por elemento
+Sagrado 1
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 75%
+Sagrado 0%
+Sombrio 125%
+Fantasma 75%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esfera Mágica Amarela Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

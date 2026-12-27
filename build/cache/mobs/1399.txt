@@ -1,0 +1,47 @@
+===== #1399
+← Monstros
+Bafomé
+#1399 · EVENT_BAPHO
+[dica: MVP] Sombrio 3 Demônio Grande
+Nível
+68
+HP
+1.264.000
+Ataque
+1847
+Defesa
+35
+EXP base
+261.750
+EXP classe
+83.685
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Batina Armadura 100.00%
+Anel [1] Armadura 100.00%
+Chifres Majestosos Armadura 100.00%
+Machado de Combate [1] Arma 68.00%
+Arauto Divino Armadura 64.00%
+Bardiche [1] Arma 55.00%
+Spiritus Sancti Armadura 50.00%
+Vingadora Sagrada Arma 48.00%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Geleia Real 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

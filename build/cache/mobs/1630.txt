@@ -1,0 +1,50 @@
+===== #1630
+← Monstros
+Lady Branca
+#1630 · BACSOJIN_
+[dica: MVP] Vento 3 Demihuman Grande
+Nível
+85
+HP
+253.221
+Ataque
+1868
+Defesa
+20
+EXP base
+45.250
+EXP classe
+16.445
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelos Morenos Diversos 100.00%
+Velha Caixa Azul Consumível 100.00%
+Manto Cerimonial Celestial Diversos 100.00%
+Seda Macia Diversos 100.00%
+Brasão de Seda Vermelha Armadura 10.00%
+Macarrão Tantan Consumível 5.00%
+Shiny Wing Gown Consumível 2.00%
+Diadema Armadura 1.00%
+Tiara Circular Equipamento de Pet 0.50%
+Carta Lady Branca Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Robe da Donzela Celestial 33.33%
+Velha Caixa Roxa 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+lou_dun03 ×1

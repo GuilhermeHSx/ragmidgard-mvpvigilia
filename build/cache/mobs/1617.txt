@@ -1,0 +1,44 @@
+===== #1617
+← Monstros
+Fornalha Velha
+#1617 · WASTE_STOVE
+Neutro 1 Amorfo Grande
+Nível
+68
+HP
+15.895
+Ataque
+692
+Defesa
+23
+EXP base
+4.412
+EXP classe
+1.135
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chaleira Surrada Diversos 100.00%
+Madeira Queimada Diversos 100.00%
+Ferro Diversos 100.00%
+Minério de Ferro Diversos 100.00%
+Placa de Ferro Usada Diversos 100.00%
+Ferro Enferrujado Consumível 10.00%
+Galho Seco Consumível 10.00%
+Carta Fornalha Velha Carta 0.20%
+Onde encontrar
+2 mapas · 31 ao mesmo tempo
+ein_dun02 ×30
+ein_dun01 ×1

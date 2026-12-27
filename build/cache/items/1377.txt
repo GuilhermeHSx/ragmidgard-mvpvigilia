@@ -1,0 +1,38 @@
+===== #1377
+Fúria do Furacão [1]
+#1377 · Hurricane_Fury · Both_Hand
+Arma 2hAxe Refinável
+Peso
+350.0
+Compra
+20z
+Venda
+—
+Ataque
+332
+Slots
+1
+Nível mínimo
+80
+Efeito neste servidor
+bonus2 bSubSize,Size_Medium,10+getrefine();
+bonus bAspdRate,getrefine();
+bonus3 bAutoSpell,"NPC_PULSESTRIKE",5,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pesar Noturno [dica: MVP] Nv 89 10.00%
+Boitatá [dica: MVP] Nv 93 7.00%
+Como aparece no jogo
+Fúria do Furacão [1]
+Arma · 2hAxe
+Ataque: 332
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 80
+Efeito neste servidor
+bonus2 bSubSize,Size_Medium,10+getrefine();
+bonus bAspdRate,getrefine();
+bonus3 bAutoSpell,"NPC_PULSESTRIKE",5,20;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 350.0 Compra: 20z #1377

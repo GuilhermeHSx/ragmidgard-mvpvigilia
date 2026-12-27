@@ -1,0 +1,26 @@
+===== #5035
+Chapéu de Poring
+#5035 · Poring_Hat · Head_Top
+Armadura Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Defesa
+2
+Nível mínimo
+38
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bring it on! [dica: MVP] Nv 99 100.00%
+Marin Nv 15 0.20%
+Marin Nv 15 0.20%
+Como aparece no jogo
+Chapéu de Poring
+Armadura
+Defesa: 2
+Nível Mínimo: 38
+Classes: All, Novice, SuperNovice
+Peso: 70.0 Compra: 20z #5035

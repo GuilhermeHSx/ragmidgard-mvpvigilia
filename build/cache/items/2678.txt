@@ -1,0 +1,38 @@
+===== #2678
+Anel do Senhor das Chamas
+#2678 · Ring_Of_Flame_Lord · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bStr,2;
+bonus bVit,1;
+bonus bBaseAtk,15;
+bonus2 bSubEle,Ele_Fire,10;
+bonus3 bAutoSpell,"CH_SOULCOLLECT",1,30;
+bonus3 bAutoSpell,"MO_EXPLOSIONSPIRITS",1,10;
+bonus3 bAutoSpell,"PA_PRESSURE",2,30;
+bonus3 bAutoSpell,"MG_FIREBALL",1,150;
+bonus3 bAutoSpell,"KN_BOWLINGBASH",5,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ifrit [dica: MVP] Nv 99 5.00%
+Como aparece no jogo
+Anel do Senhor das Chamas
+Armadura
+Efeito neste servidor
+bonus bStr,2;
+bonus bVit,1;
+bonus bBaseAtk,15;
+bonus2 bSubEle,Ele_Fire,10;
+bonus3 bAutoSpell,"CH_SOULCOLLECT",1,30;
+bonus3 bAutoSpell,"MO_EXPLOSIONSPIRITS",1,10;
+bonus3 bAutoSpell,"PA_PRESSURE",2,30;
+bonus3 bAutoSpell,"MG_FIREBALL",1,150;
+bonus3 bAutoSpell,"KN_BOWLINGBASH",5,20;
+Peso: 10.0 Compra: 20z #2678

@@ -1,0 +1,45 @@
+===== #1110
+← Monstros
+Dokebi
+#1110 · DOKEBI
+Sombrio 1 Demônio Pequeno
+Nível
+33
+HP
+2.697
+Ataque
+197
+Defesa
+0
+EXP base
+889
+EXP classe
+455
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre de Dokebi Diversos 100.00%
+Clava [3] Arma 60.00%
+Minério de Elunium Diversos 30.00%
+Vassoura Velha Consumível 4.00%
+Martelo de Ferreiro Diversos 1.00%
+Maça Espada [1] Arma 0.40%
+Cajado do Poder Arma 0.20%
+Ouro Diversos 0.20%
+Carta Dokebi Carta 0.20%
+Onde encontrar
+2 mapas · 110 ao mesmo tempo
+pay_fild10 ×70
+pay_dun04 ×40

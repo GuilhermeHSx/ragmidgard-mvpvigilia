@@ -1,0 +1,104 @@
+===== #1080
+← Monstros
+Planta Verde
+#1080 · GREEN_PLANT
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+10
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Verde Curativo 100.00%
+Flor Diversos 100.00%
+Caule Diversos 100.00%
+Escama Afiada Diversos 100.00%
+Aloés Diversos 10.00%
+Folha de Aloe Curativo 10.00%
+Erva Amarga Consumível 4.00%
+Folha Romântica Armadura 0.40%
+Onde encontrar
+62 mapas · 592 ao mesmo tempo
+yggdrasil01 ×26
+mjolnir_02 ×23
+gef_fild03 ×21
+prt_fild03 ×20
+yuno_fild01 ×20
+mjolnir_04 ×17
+ein_fild03 ×15
+lhz_fild02 ×15
+pay_fild10 ×15
+prt_fild06 ×15
+yuno_fild03 ×15
+moc_fild03 ×14
+mjolnir_03 ×13
+mjolnir_11 ×11
+ayo_fild01 ×10
+ein_fild04 ×10
+hu_fild04 ×10
+hu_fild06 ×10
+lhz_fild01 ×10
+lhz_fild03 ×10
+mjolnir_01 ×10
+mjolnir_10 ×10
+pay_fild06 ×10
+pay_fild08 ×10
+pay_fild09 ×10
+um_fild01 ×10
+um_fild03 ×10
+yuno_fild02 ×10
+yuno_fild04 ×10
+yuno_fild05 ×10
+yuno_fild06 ×10
+yuno_fild07 ×10
+yuno_fild08 ×10
+yuno_fild09 ×10
+yuno_fild11 ×10
+glast_01 ×8
+gef_fild02 ×8
+pay_fild05 ×8
+pay_fild07 ×8
+mjolnir_07 ×7
+moc_fild02 ×7
+gef_fild00 ×6
+gef_fild04 ×6
+gef_fild07 ×6
+mjolnir_08 ×6
+prt_fild05 ×6
+odin_tem01 ×5
+um_dun01 ×5
+cmd_fild01 ×5
+cmd_fild05 ×5
+gef_fild01 ×5
+gon_fild01 ×5
+pay_fild01 ×5
+pay_fild04 ×5
+prt_fild00 ×5
+prt_fild04 ×5
+pay_fild02 ×4
+pay_fild03 ×4
+gef_fild10 ×3
+prt_fild01 ×3
+gef_dun00 ×1
+pay_dun03 ×1

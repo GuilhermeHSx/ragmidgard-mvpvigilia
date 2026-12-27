@@ -1,0 +1,49 @@
+===== #1698
+← Monstros
+Palavra Morta
+#1698 · DEATHWORD
+Neutro 3 Amorfo Médio
+Nível
+65
+HP
+18.990
+Ataque
+622
+Defesa
+10
+EXP base
+2.986
+EXP classe
+4.912
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Página Deteriorada Diversos 100.00%
+Página Sangrenta Diversos 100.00%
+Marca-Página Diversos 60.00%
+Lendas das Kafras Vol.1 Diversos 10.00%
+Botas de Vidar Armadura 2.00%
+Receitas de Nível 8 Diversos 0.40%
+Receitas de Nível 9 Diversos 0.20%
+Carta Palavra Morta Carta 0.20%
+Onde encontrar
+7 mapas · 210 ao mesmo tempo
+tha_t03 ×80
+tha_t05 ×40
+tha_t06 ×40
+tha_t04 ×20
+tha_t02 ×10
+tha_t07 ×10
+tha_t08 ×10

@@ -1,0 +1,30 @@
+===== #1255
+Jamadhar [1]
+#1255 · Jamadhar_ · Both_Hand
+Arma Katar Refinável
+Peso
+150.0
+Compra
+37.200z
+Venda
+—
+Ataque
+165
+Slots
+1
+Nível mínimo
+33
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osíris [dica: MVP] Nv 78 60.00%
+Injustiçado Nv 51 0.40%
+Mula Sem Cabeça Nv 80 0.40%
+Como aparece no jogo
+Jamadhar [1]
+Arma · Katar
+Ataque: 165
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 33
+Classes: Assassin
+Peso: 150.0 Compra: 37.200z #1255

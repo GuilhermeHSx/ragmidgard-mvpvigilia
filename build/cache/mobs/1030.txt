@@ -1,0 +1,45 @@
+===== #1030
+← Monstros
+Anaconda
+#1030 · ANACONDAQ
+Veneno 1 Bruto Médio
+Nível
+23
+HP
+1.109
+Ataque
+124
+Defesa
+0
+EXP base
+300
+EXP classe
+149
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Canino Venenoso Diversos 100.00%
+Escamas de Cobra Diversos 100.00%
+Casca Escamada Diversos 40.00%
+Erva Amarela Curativo 30.00%
+Emveretarcon Diversos 10.00%
+Minério de Oridecon Diversos 10.00%
+Glaive [3] Arma 2.00%
+Carta Anaconda Carta 0.20%
+Onde encontrar
+3 mapas · 140 ao mesmo tempo
+moc_fild13 ×75
+cmd_fild09 ×60
+lou_fild01 ×5

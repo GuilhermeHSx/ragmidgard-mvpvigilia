@@ -1,0 +1,45 @@
+===== #1987
+← Monstros
+Centopeia
+#1987 · CENTIPEDE
+Veneno 2 Inseto Médio
+Nível
+110
+HP
+45.662
+Ataque
+15000
+Defesa
+40
+EXP base
+27.397
+EXP classe
+15.982
+Dano que recebe por elemento
+Veneno 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 25%
+Fantasma 75%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata de Inseto Diversos 100.00%
+Zargônio Diversos 100.00%
+Pele de Verme Diversos 100.00%
+Casca Rija Diversos 100.00%
+Mentiroso Maldito [1] Arma 2.00%
+Coração Frio Armadura 0.40%
+Gato Preto Armadura 0.40%
+Carta Centopeia Carta 0.20%
+Onde encontrar
+3 mapas · 62 ao mesmo tempo
+man_fild02 ×35
+man_fild03 ×25
+man_fild01 ×2

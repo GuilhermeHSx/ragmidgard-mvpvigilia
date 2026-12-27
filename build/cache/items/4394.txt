@@ -1,0 +1,24 @@
+===== #4394
+Carta Conforto
+#4394 · Solace_Card · Right_Hand
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+if (BaseJob == Job_Priest)
+bonus3 bAutoSpell,"CR_GRANDCROSS",5,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhora do Conforto Miniboss Nv 77 0.01%
+Como aparece no jogo
+Carta Conforto
+Carta
+Efeito neste servidor
+if (BaseJob == Job_Priest)
+bonus3 bAutoSpell,"CR_GRANDCROSS",5,20;
+Peso: 1.0 Compra: 20z #4394

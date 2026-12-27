@@ -1,0 +1,40 @@
+===== #1422
+Lança de Caça [1]
+#1422 · Hunting_Spear · Right_Hand
+Arma 1hSpear Refinável
+Peso
+420.0
+Compra
+20z
+Venda
+—
+Ataque
+180
+Slots
+1
+Nível mínimo
+60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Brute;
+bonus bIgnoreDefRace,RC_Player_Doram;
+bonus3 bAddMonsterDropItem,517,RC_Brute,10000;
+bonus3 bAutoSpell,"LK_JOINTBEAT",3,100;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bispo Decadente [dica: MVP] Nv 80 100.00%
+Boitatá [dica: MVP] Nv 93 10.00%
+Como aparece no jogo
+Lança de Caça [1]
+Arma · 1hSpear
+Ataque: 180
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Brute;
+bonus bIgnoreDefRace,RC_Player_Doram;
+bonus3 bAddMonsterDropItem,517,RC_Brute,10000;
+bonus3 bAutoSpell,"LK_JOINTBEAT",3,100;
+Classes: Crusader, Knight, Swordman
+Peso: 420.0 Compra: 20z #1422

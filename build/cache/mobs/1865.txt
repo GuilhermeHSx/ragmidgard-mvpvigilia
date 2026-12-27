@@ -1,0 +1,44 @@
+===== #1865
+← Monstros
+Zumbi Dilacerado
+#1865 · RAGGED_ZOMBIE
+Morto-Vivo 3 Morto-Vivo Médio
+Nível
+75
+HP
+25.000
+Ataque
+1200
+Defesa
+25
+EXP base
+8.500
+EXP classe
+5.500
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Atordoante Diversos 100.00%
+Espólio Diversos 100.00%
+Osso Diversos 100.00%
+Sapatos da Maré [1] Armadura 3.00%
+Desbravadora [2] Arma 2.00%
+Anel do Especialista [1] Armadura 0.40%
+Carta Zumbi Dilacerado Carta 0.20%
+Onde encontrar
+3 mapas · 115 ao mesmo tempo
+abbey02 ×70
+abbey01 ×33
+nameless_n ×12

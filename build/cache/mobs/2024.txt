@@ -1,0 +1,39 @@
+===== #2024
+← Monstros
+Golem de Bradium
+#2024 · BRADIUM_GOLEM
+Terra 2 Amorfo Grande
+Nível
+101
+HP
+45.200
+Ataque
+12000
+Defesa
+78
+EXP base
+14.000
+EXP classe
+18.920
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedaço de Pedra Diversos 100.00%
+Coração de Pedra Diversos 100.00%
+Bradium Purificado Diversos 100.00%
+Escudo de Bradium [1] Armadura 2.00%
+Onde encontrar
+1 mapa · 50 ao mesmo tempo
+man_fild02 ×50

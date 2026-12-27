@@ -1,0 +1,44 @@
+===== #1201
+← Monstros
+Rybio
+#1201 · RYBIO
+Neutro 2 Demônio Grande
+Nível
+71
+HP
+9.572
+Ataque
+686
+Defesa
+45
+EXP base
+6.317
+EXP classe
+3.520
+Dano que recebe por elemento
+Neutro 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Língua Diversos 100.00%
+Erva Branca Curativo 100.00%
+Oridecon Diversos 20.00%
+Diamante de 2 quilates Diversos 6.00%
+Izidor Diversos 6.00%
+Colar do Oblívio Diversos 2.00%
+Luva do Carrasco Diversos 0.60%
+Carta Rybio Carta 0.20%
+Onde encontrar
+2 mapas · 25 ao mesmo tempo
+gl_prison ×15
+gl_prison1 ×10

@@ -1,0 +1,42 @@
+===== #1862
+← Monstros
+Martin
+#1862 · E_MARTIN
+Terra 2 Bruto Pequeno
+Nível
+18
+HP
+1.109
+Ataque
+52
+Defesa
+0
+EXP base
+134
+EXP classe
+86
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bigodes de Toupeira Diversos 100.00%
+Cocada Cremosa Diversos 100.00%
+Óculos de Proteção Armadura 3.00%
+Jur [3] Arma 2.00%
+Panela Velha Equipamento de Pet 2.00%
+Óculos de Proteção [1] Armadura 1.00%
+Capacete de Segurança Armadura 0.20%
+Carta Martin Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

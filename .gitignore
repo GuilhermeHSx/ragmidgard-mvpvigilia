@@ -1,0 +1,12 @@
+# dados pessoais de quem usa (nunca sobem)
+state.json
+state.json.tmp
+alerts.json
+desktop.json
+.env
+# gerados
+dist/
+runtime/
+versao.txt
+build/cache.new/
+*.log

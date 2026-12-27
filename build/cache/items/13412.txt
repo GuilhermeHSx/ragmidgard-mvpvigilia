@@ -1,0 +1,37 @@
+===== #13412
+Lâmina Gêmea Azul [3]
+#13412 · Twin_Edge_B · Right_Hand
+Arma 1hSword Refinável
+Peso
+150.0
+Compra
+20z
+Venda
+—
+Ataque
+150
+Slots
+3
+Nível mínimo
+75
+Efeito neste servidor
+bonus bAtkEle,Ele_Water;
+skill "MG_FROSTDIVER",5;
+autobonus "{ bonus bIgnoreDefClass,Class_Normal; }",50,5000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Naght Sieger Miniboss Nv 99 100.00%
+Como aparece no jogo
+Lâmina Gêmea Azul [3]
+Arma · 1hSword
+Ataque: 150
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bAtkEle,Ele_Water;
+skill "MG_FROSTDIVER",5;
+autobonus "{ bonus bIgnoreDefClass,Class_Normal; }",50,5000;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 150.0 Compra: 20z #13412

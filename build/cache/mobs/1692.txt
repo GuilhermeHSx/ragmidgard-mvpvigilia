@@ -1,0 +1,47 @@
+===== #1692
+← Monstros
+Breeze
+#1692 · BREEZE
+Vento 3 Amorfo Médio
+Nível
+56
+HP
+5.099
+Ataque
+94
+Defesa
+7
+EXP base
+2.390
+EXP classe
+1.340
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha de Fumacento Diversos 100.00%
+Trevo de Quatro Folhas Diversos 2.00%
+Folha Romântica Armadura 2.00%
+Arco do Vendaval [1] Arma 2.00%
+Galho Seco Consumível 2.00%
+Flor Romântica Armadura 2.00%
+Vento Bruto Diversos 2.00%
+Carta Breeze Carta 0.20%
+Onde encontrar
+5 mapas · 55 ao mesmo tempo
+hu_fild04 ×20
+odin_tem01 ×10
+hu_fild02 ×10
+hu_fild07 ×10
+hu_fild01 ×5

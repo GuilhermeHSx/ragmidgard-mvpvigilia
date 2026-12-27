@@ -1,0 +1,45 @@
+===== #1831
+← Monstros
+Salamandra
+#1831 · SALAMANDER
+Miniboss Fogo 3 Amorfo Grande
+Nível
+91
+HP
+97.934
+Ataque
+7590
+Defesa
+65
+EXP base
+72.000
+EXP classe
+55.000
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Incandescente Diversos 100.00%
+Gema Vermelha Diversos 10.00%
+Guitarra Frenética Arma 5.00%
+Coração Flamejante Diversos 3.00%
+Armadura de Meteo [1] Armadura 2.00%
+Anel Elemental Menor Armadura 0.10%
+Anel [1] Armadura 0.10%
+Carta Salamandra Carta 0.01%
+Onde encontrar
+3 mapas · 66 ao mesmo tempo
+thor_v03 ×60
+thor_v01 ×5
+thor_v02 ×1

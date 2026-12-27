@@ -1,0 +1,39 @@
+===== #2073
+← Monstros
+Espírito do Ar
+#2073 · TOUCAN
+Vento 2 Bruto Médio
+Nível
+70
+HP
+10.555
+Ataque
+478
+Defesa
+12
+EXP base
+1.002
+EXP classe
+1.552
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Ave Diversos 100.00%
+Cyfar Diversos 100.00%
+Anel de Flor Armadura 40.00%
+Erva Amarela Curativo 20.00%
+Erva Azul Curativo 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

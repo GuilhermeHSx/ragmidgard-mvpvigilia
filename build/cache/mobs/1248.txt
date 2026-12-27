@@ -1,0 +1,43 @@
+===== #1248
+← Monstros
+Soldadinho de Chumbo
+#1248 · CRUISER
+Neutro 3 Amorfo Médio
+Nível
+35
+HP
+2.820
+Ataque
+175
+Defesa
+5
+EXP base
+1.100
+EXP classe
+450
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algemas Diversos 100.00%
+Scell Diversos 100.00%
+Ferro Diversos 64.00%
+Minério de Oridecon Diversos 17.40%
+Vento Bruto Diversos 1.00%
+Rifle [3] Arma 1.00%
+Chapéu de Monge Armadura 0.40%
+Carta Soldadinho de Chumbo Carta 0.20%
+Onde encontrar
+1 mapa · 35 ao mesmo tempo
+xmas_dun02 ×35

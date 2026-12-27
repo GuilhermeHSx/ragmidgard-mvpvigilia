@@ -1,0 +1,47 @@
+===== #1751
+← Monstros
+Valquíria Randgris
+#1751 · RANDGRIS
+[dica: MVP] Sagrado 4 Anjo Grande
+Nível
+99
+HP
+3.567.200
+Ataque
+5560
+Defesa
+25
+EXP base
+2.854.900
+EXP classe
+3.114.520
+Dano que recebe por elemento
+Sagrado 4
+Neutro 100%
+Água 0%
+Terra 0%
+Fogo 0%
+Vento 0%
+Veneno 0%
+Sagrado -100%
+Sombrio 200%
+Fantasma 0%
+Morto-Vivo 175%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor de Valhalla Diversos 100.00%
+Elmo [1] Armadura 100.00%
+Lâmina Ensanguentada Diversos 100.00%
+Armadura das Valquírias [1] Armadura 7.00%
+Manto das Valquírias [1] Armadura 7.00%
+Sapatos das Valquírias [1] Armadura 7.00%
+Carta Valquíria Randgris Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Velho Álbum de Cartas 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+odin_tem03 ×1

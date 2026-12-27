@@ -1,0 +1,37 @@
+===== #1845
+← Monstros
+Tesouro
+#1845 · G_TREASURE_BOX_
+Miniboss Neutro 1 Amorfo Pequeno
+Nível
+98
+HP
+0
+Ataque
+0
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Moeda de Ouro Diversos 100.00% [dica: Este item ocupa 4 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 4 slots
+Baú de Tesouro Diversos 100.00%
+Líquido Verde Curativo 100.00% [dica: Este item ocupa 3 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 3 slots
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

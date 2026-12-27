@@ -1,0 +1,45 @@
+===== #1255
+← Monstros
+Nereida
+#1255 · NERAID
+Terra 1 Bruto Pequeno
+Nível
+40
+HP
+4.120
+Ataque
+325
+Defesa
+0
+EXP base
+1.126
+EXP classe
+684
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Minhoca Diversos 100.00%
+Cyfar Diversos 100.00%
+Uvas Curativo 50.00%
+Erva Azul Curativo 46.00%
+Minério de Elunium Diversos 36.00%
+Elunium Diversos 7.40%
+Chicote de Gelo Arma 2.00%
+Carta Nereida Carta 0.20%
+Onde encontrar
+3 mapas · 31 ao mesmo tempo
+beach_dun ×20
+beach_dun2 ×10
+beach_dun3 ×1

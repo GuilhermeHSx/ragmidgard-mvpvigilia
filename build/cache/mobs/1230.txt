@@ -1,0 +1,41 @@
+===== #1230
+← Monstros
+Pupa
+#1230 · META_PUPA
+Terra 1 Inseto Pequeno
+Nível
+2
+HP
+427
+Ataque
+1
+Defesa
+20
+EXP base
+2
+EXP classe
+4
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crisálida Diversos 100.00%
+Muco Pegajoso Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Casca Diversos 100.00%
+Fracon Diversos 60.00%
+Minério de Ferro Diversos 60.00%
+Vembrassa [1] Armadura 0.40%
+Carta Pupa Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,45 @@
+===== #1129
+← Monstros
+Horong
+#1129 · HORONG
+Fogo 4 Amorfo Pequeno
+Nível
+34
+HP
+1.939
+Ataque
+275
+Defesa
+99
+EXP base
+786
+EXP classe
+479
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração de Pedra Diversos 100.00%
+Zargônio Diversos 100.00%
+Flecha de Fogo Munição 100.00%
+Minério de Elunium Diversos 23.60%
+Álcool Diversos 10.00%
+Batata Assada Consumível 4.00%
+Pavio Armadura 1.00%
+Carta Horong Carta 0.20%
+Onde encontrar
+3 mapas · 55 ao mesmo tempo
+pay_dun04 ×30
+lou_dun01 ×15
+ama_dun02 ×10

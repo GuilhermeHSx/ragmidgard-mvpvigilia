@@ -1,0 +1,49 @@
+===== #1147
+← Monstros
+Maya
+#1147 · MAYA
+[dica: MVP] Terra 4 Inseto Grande
+Nível
+81
+HP
+169.000
+Ataque
+1800
+Defesa
+60
+EXP base
+42.900
+EXP classe
+17.875
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Elunium Diversos 100.00%
+Ornamento da Rainha Equipamento de Pet 50.00%
+Bracelete da Obediência Consumível 50.00%
+Anel de Defesa Armadura 20.00%
+Diadema Armadura 20.00%
+Cajado Dea [1] Arma 10.00%
+Pesadelo Maternal Diversos 1.00%
+Carta Maya Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Diamante de 1 quilate 33.33%
+Velha Caixa Azul 33.33%
+Velha Caixa Roxa 33.33%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+anthell02 ×1
+gld_dun03 ×1

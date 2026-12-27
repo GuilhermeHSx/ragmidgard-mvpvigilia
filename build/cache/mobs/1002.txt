@@ -1,0 +1,68 @@
+===== #1002
+← Monstros
+Poring
+#1002 · PORING
+Água 1 Planta Médio
+Nível
+1
+HP
+50
+Ataque
+7
+Defesa
+0
+EXP base
+2
+EXP classe
+1
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jellopy Diversos 100.00%
+Maçã Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Garrafa Vazia Diversos 100.00%
+Muco Pegajoso Diversos 80.00%
+Faca [4] Arma 20.00%
+Maçã Verde Consumível 4.00%
+Carta Poring Carta 0.20%
+Onde encontrar
+27 mapas · 805 ao mesmo tempo
+prt_fild05 ×70
+prt_fild08 ×70
+prt_fild06 ×60
+yuno_fild04 ×60
+gef_fild00 ×50
+ein_fild07 ×40
+pay_fild04 ×40
+prt_fild00 ×40
+gef_fild04 ×30
+gef_fild05 ×30
+pay_fild03 ×30
+pay_fild08 ×30
+prt_fild01 ×30
+prt_fild02 ×30
+prt_fild04 ×30
+yuno_fild03 ×30
+ein_fild08 ×25
+gef_fild07 ×20
+yuno_fild01 ×20
+xmas_dun01 ×10
+hu_fild06 ×10
+mjolnir_08 ×10
+moc_fild01 ×10
+mosk_fild02 ×10
+pay_fild01 ×10
+sec_in02 ×5
+prt_maze01 ×5

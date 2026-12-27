@@ -1,0 +1,29 @@
+===== #601
+Asa de Mosca
+#601 · Wing_Of_Fly
+Consumível
+Peso
+5.0
+Compra
+60z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Punk Nv 43 100.00%
+Quve Nv 40 100.00%
+Gângster Miniboss Nv 40 100.00%
+Anopheles Nv 23 100.00%
+Lavadeira Nv 61 60.00%
+ChonChon Nv 4 20.00%
+ChonChon Nv 4 20.00%
+Familiar Nv 8 10.00%
+Como aparece no jogo
+Asa de Mosca
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 5.0 Compra: 60z #601

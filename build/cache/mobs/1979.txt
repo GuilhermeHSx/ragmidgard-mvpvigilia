@@ -1,0 +1,41 @@
+===== #1979
+← Monstros
+Zakudam
+#1979 · ZAKUDAM
+Neutro 3 Demihuman Grande
+Nível
+82
+HP
+43.699
+Ataque
+2000
+Defesa
+30
+EXP base
+27.213
+EXP classe
+16.300
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 100.00%
+Aço Diversos 100.00%
+Oridecon Diversos 40.00%
+Elunium Diversos 40.00%
+Malha Aprimorada [1] Armadura 2.00%
+Guardião da Passagem Arma 1.00%
+Leão-de-Chácara Arma 1.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

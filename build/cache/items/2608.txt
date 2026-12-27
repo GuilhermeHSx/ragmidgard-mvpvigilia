@@ -1,0 +1,30 @@
+===== #2608
+Rosário
+#2608 · Rosary · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+15.000z
+Venda
+—
+Nível mínimo
+20
+Efeito neste servidor
+bonus bMdef,5;
+bonus bLuk,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pesadelo Sombrio Nv 78 6.00%
+Sacerdote Maldito Miniboss Nv 79 3.00%
+Pesadelo Nv 49 0.40%
+Como aparece no jogo
+Rosário
+Armadura
+Nível Mínimo: 20
+Efeito neste servidor
+bonus bMdef,5;
+bonus bLuk,2;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 15.000z #2608

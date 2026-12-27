@@ -1,0 +1,43 @@
+===== #1366
+← Monstros
+Golem de Lava
+#1366 · LAVA_GOLEM
+Fogo 4 Amorfo Grande
+Nível
+77
+HP
+24.324
+Ataque
+1541
+Defesa
+65
+EXP base
+6.470
+EXP classe
+3.879
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedra Pome Diversos 100.00%
+Coração Incandescente Diversos 100.00%
+Erva Branca Curativo 100.00%
+Punho de Magma [3] Arma 4.00%
+Armadura Metálica Armadura 0.40%
+Armadura Metálica [1] Armadura 0.20%
+Carta Golem de Lava Carta 0.20%
+Onde encontrar
+2 mapas · 66 ao mesmo tempo
+moc_fild21 ×46
+mag_dun01 ×20

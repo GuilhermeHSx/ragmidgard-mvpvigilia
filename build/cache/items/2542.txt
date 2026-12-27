@@ -1,0 +1,37 @@
+===== #2542
+Manteau de Chamas de Naght Sieger [1]
+#2542 · Flame_Manteau · Garment
+Armadura Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Defesa
+4
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus bMaxHPRate,5;
+bonus bMdef,2;
+bonus bMatkRate,1;
+bonus2 bAddEle,Ele_Fire,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Naght Sieger Miniboss Nv 99 100.00%
+Como aparece no jogo
+Manteau de Chamas de Naght Sieger [1]
+Armadura
+Defesa: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bMaxHPRate,5;
+bonus bMdef,2;
+bonus bMatkRate,1;
+bonus2 bAddEle,Ele_Fire,2;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 20z #2542

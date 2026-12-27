@@ -1,0 +1,37 @@
+===== #1611
+← Monstros
+Bongun
+#1611 · A_BON_GUN
+Miniboss Morto-Vivo 4 Morto-Vivo Médio
+Nível
+32
+HP
+3.520
+Ataque
+220
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poção Laranja Curativo 100.00%
+Poção da Lentidão Consumível 10.00%
+Poção do Vento Consumível 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

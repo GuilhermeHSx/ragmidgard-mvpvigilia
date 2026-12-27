@@ -1,0 +1,41 @@
+===== #1483
+Lança de Marfim [1]
+#1483 · Ivory_Lance · Both_Hand
+Arma 2hSpear Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+160
+Slots
+1
+Nível mínimo
+50
+Efeito neste servidor
+bonus bAgi,2;
+bonus bAspdRate,3;
+bonus2 bAddEff,Eff_Bleeding,300;
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+skill "KN_SPEARSTAB",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mamute Rochoso Miniboss Nv 115 50.00%
+Como aparece no jogo
+Lança de Marfim [1]
+Arma · 2hSpear
+Ataque: 160
+Alcance: 3
+Nível da Arma: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bAgi,2;
+bonus bAspdRate,3;
+bonus2 bAddEff,Eff_Bleeding,300;
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+skill "KN_SPEARSTAB",5;
+Classes: Crusader, Knight, Swordman
+Peso: 100.0 Compra: 20z #1483

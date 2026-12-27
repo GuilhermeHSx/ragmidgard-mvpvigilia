@@ -1,0 +1,35 @@
+===== #1614
+Bastão Xamista
+#1614 · Blessed_Wand · Right_Hand
+Arma Staff Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+75
+Nível mínimo
+24
+Efeito neste servidor
+bonus bInt,3;
+bonus bMatkRate,15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bispo Decadente [dica: MVP] Nv 80 100.00%
+Anubis Nv 75 0.60%
+Marduk Nv 40 0.60%
+Como aparece no jogo
+Bastão Xamista
+Arma · Staff
+Ataque: 75
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 24
+Efeito neste servidor
+bonus bInt,3;
+bonus bMatkRate,15;
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 70.0 Compra: 20z #1614

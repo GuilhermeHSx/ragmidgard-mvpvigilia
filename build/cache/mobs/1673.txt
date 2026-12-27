@@ -1,0 +1,44 @@
+===== #1673
+← Monstros
+Dimik
+#1673 · DIMIK_4
+Fogo 2 Amorfo Médio
+Nível
+82
+HP
+13.900
+Ataque
+1840
+Defesa
+45
+EXP base
+5.800
+EXP classe
+4.500
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Placa de Ferro Usada Diversos 100.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Prato Transparente Diversos 10.00%
+Kit de Culinária Real Consumível 10.00%
+Talismã da Armadura Armadura 2.00%
+Oridecon Diversos 2.00%
+Carta Dimik Carta 0.20%
+Onde encontrar
+2 mapas · 45 ao mesmo tempo
+jupe_core ×40
+juperos_01 ×5

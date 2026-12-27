@@ -1,0 +1,46 @@
+===== #1258
+← Monstros
+Goblin Arqueiro
+#1258 · GOBLIN_ARCHER
+Veneno 1 Demihuman Pequeno
+Nível
+28
+HP
+1.750
+Ataque
+89
+Defesa
+0
+EXP base
+461
+EXP classe
+284
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 100.00%
+Flecha de Oridecon Munição 100.00%
+Erva Vermelha Curativo 100.00%
+Uvas Curativo 60.00%
+Ferro Diversos 50.00%
+Arco Composto [4] Arma 5.00%
+Máscara de Goblin Armadura 0.60%
+Carta Goblin Arqueiro Carta 0.20%
+Onde encontrar
+4 mapas · 105 ao mesmo tempo
+cmd_fild06 ×47
+cmd_fild08 ×28
+gef_fild11 ×20
+prt_fild11 ×10

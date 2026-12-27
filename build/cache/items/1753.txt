@@ -1,0 +1,24 @@
+===== #1753
+Flecha de Aço
+#1753 · Steel_Arrow · Ammo
+Munição Arrow
+Peso
+0.2
+Compra
+4z
+Venda
+—
+Ataque
+40
+Nível mínimo
+1
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Orc Arqueiro Nv 49 100.00%
+Como aparece no jogo
+Flecha de Aço
+Munição · Arrow
+Ataque: 40
+Nível Mínimo: 1
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.2 Compra: 4z #1753

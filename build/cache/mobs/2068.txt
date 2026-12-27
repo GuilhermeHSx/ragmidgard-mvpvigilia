@@ -1,0 +1,46 @@
+===== #2068
+← Monstros
+Boitatá
+#2068 · BOITATA
+[dica: MVP] Fogo 3 Bruto Grande
+Nível
+93
+HP
+1.283.990
+Ataque
+3304
+Defesa
+32
+EXP base
+74.288
+EXP classe
+77.950
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arca de Tesouro Diversos 100.00%
+Elunium Diversos 100.00%
+Oridecon Diversos 100.00%
+Fruto de Yggdrasil Curativo 50.00%
+Lança de Caça [1] Arma 10.00%
+Fogo Infernal Arma 10.00%
+Fúria do Furacão [1] Arma 7.00%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Roxa 33.33%
+Velho Álbum de Cartas 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

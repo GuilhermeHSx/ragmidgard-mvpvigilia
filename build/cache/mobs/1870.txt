@@ -1,0 +1,44 @@
+===== #1870
+← Monstros
+Necromante
+#1870 · NECROMANCER
+Miniboss Morto-Vivo 4 Morto-Vivo Médio
+Nível
+88
+HP
+98.000
+Ataque
+3500
+Defesa
+0
+EXP base
+45.000
+EXP classe
+35.000
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Atordoante Diversos 100.00%
+Osso Diversos 100.00%
+Velho Grimório Diversos 100.00%
+Gema Azul Diversos 10.00%
+Amuleto Consumível 10.00%
+Cajado do Feiticeiro [2] Arma 2.00%
+Manto de Mithril [1] Armadura 1.00%
+Carta Necromante Carta 0.01%
+Onde encontrar
+2 mapas · 67 ao mesmo tempo
+abbey03 ×60
+abbey02 ×7

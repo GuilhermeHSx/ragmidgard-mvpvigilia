@@ -1,0 +1,47 @@
+===== #1374
+← Monstros
+Incubus
+#1374 · INCUBUS
+Sombrio 3 Demônio Médio
+Nível
+75
+HP
+17.281
+Ataque
+1408
+Defesa
+58
+EXP base
+5.254
+EXP classe
+4.212
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mastela Curativo 100.00%
+Erva Branca Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Anel de Ouro Armadura 5.00%
+Carta de Amor Consumível 4.00%
+Anel de Diamante Armadura 2.00%
+Máscara de Baile Equipamento de Pet 0.60%
+Chifre de Incubus Armadura 0.20%
+Anel [1] Armadura 0.20%
+Carta Inccubus Carta 0.20%
+Onde encontrar
+4 mapas · 50 ao mesmo tempo
+gefenia03 ×20
+gefenia01 ×10
+gefenia02 ×10
+gefenia04 ×10

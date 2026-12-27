@@ -1,0 +1,44 @@
+===== #1273
+← Monstros
+Senhora Orc
+#1273 · ORC_LADY
+Terra 2 Demihuman Médio
+Nível
+31
+HP
+2.000
+Ataque
+135
+Defesa
+10
+EXP base
+644
+EXP classe
+407
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cyfar Diversos 100.00%
+Ferro Diversos 60.00%
+Kit de Culinária Profissional Consumível 2.00%
+Receitas de Nível 6 Diversos 0.60%
+Brinco Armadura 0.20%
+Véu de Noiva Armadura 0.20%
+Vestido de Casamento Armadura 0.20%
+Carta Senhora Orc Carta 0.20%
+Onde encontrar
+2 mapas · 90 ao mesmo tempo
+gef_fild10 ×70
+gef_fild14 ×20

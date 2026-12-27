@@ -1,0 +1,44 @@
+===== #1654
+← Monstros
+Armeyer Dinze
+#1654 · ARMAIA
+Terra 3 Demihuman Médio
+Nível
+66
+HP
+7.110
+Ataque
+750
+Defesa
+42
+EXP base
+4.008
+EXP classe
+35
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algema de Identificação Diversos 100.00%
+Machado [4] Arma 16.00%
+Demolidor [2] Arma 10.00%
+Machado de Batalha [4] Arma 8.00%
+Casaco de Pele [1] Armadura 2.00%
+Falcão do Vento Arma 2.00%
+Sobrepeliz [1] Armadura 0.20%
+Carta Armeyer Dinze Carta 0.20%
+Onde encontrar
+2 mapas · 58 ao mesmo tempo
+lhz_dun02 ×50
+lhz_dun01 ×8

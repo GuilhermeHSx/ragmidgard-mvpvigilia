@@ -1,0 +1,43 @@
+===== #1557
+Livro do Apocalipse
+#1557 · Book_Of_The_Apocalypse · Right_Hand
+Arma Book Refinável
+Peso
+80.0
+Compra
+60.000z
+Venda
+—
+Ataque
+120
+Nível mínimo
+40
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEle,Ele_Holy,5;
+bonus2 bAddEle,Ele_Water,7;
+bonus2 bAddEle,Ele_Earth,7;
+bonus2 bAddEle,Ele_Fire,7;
+bonus2 bAddEle,Ele_Wind,7;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Margaretha Sorin [dica: MVP] Nv 99 100.00%
+Sacerdote Maldito Miniboss Nv 79 0.50%
+Drácula [dica: MVP] Nv 85 0.40%
+Como aparece no jogo
+Livro do Apocalipse
+Arma · Book
+Ataque: 120
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEle,Ele_Holy,5;
+bonus2 bAddEle,Ele_Water,7;
+bonus2 bAddEle,Ele_Earth,7;
+bonus2 bAddEle,Ele_Fire,7;
+bonus2 bAddEle,Ele_Wind,7;
+Classes: Priest, Sage, StarGladiator
+Peso: 80.0 Compra: 60.000z #1557

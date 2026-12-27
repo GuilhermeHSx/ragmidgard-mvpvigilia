@@ -1,0 +1,31 @@
+===== #1235
+Azoth
+#1235 · Azoth · Right_Hand
+Arma Dagger Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+110
+Nível mínimo
+36
+Efeito neste servidor
+bonus bClassChange,300;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Samurai Encarnado [dica: MVP] Nv 71 8.00%
+Como aparece no jogo
+Azoth
+Arma · Dagger
+Ataque: 110
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 36
+Efeito neste servidor
+bonus bClassChange,300;
+Classes: Alchemist
+Peso: 70.0 Compra: 20z #1235

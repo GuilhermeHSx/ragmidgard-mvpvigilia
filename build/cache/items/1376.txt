@@ -1,0 +1,40 @@
+===== #1376
+Desolador [1]
+#1376 · Heart_Breaker · Both_Hand
+Arma 2hAxe Refinável
+Peso
+200.0
+Compra
+20z
+Venda
+—
+Ataque
+175
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus bCritical,20+getrefine();
+bonus bAspdRate,5;
+if (Class == Job_Whitesmith || Class == Job_Creator)
+bonus3 bAutoSpell,"BS_HAMMERFALL",3,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Imp Nv 76 2.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Como aparece no jogo
+Desolador [1]
+Arma · 2hAxe
+Ataque: 175
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bCritical,20+getrefine();
+bonus bAspdRate,5;
+if (Class == Job_Whitesmith || Class == Job_Creator)
+bonus3 bAutoSpell,"BS_HAMMERFALL",3,30;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 200.0 Compra: 20z #1376

@@ -1,0 +1,48 @@
+===== #1157
+← Monstros
+Faraó
+#1157 · PHARAOH
+[dica: MVP] Sombrio 3 Demihuman Grande
+Nível
+93
+HP
+445.997
+Ataque
+2267
+Defesa
+67
+EXP base
+114.990
+EXP classe
+41.899
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cetro do Faraó Diversos 100.00%
+Máscara do Faraó Diversos 100.00%
+Coroa Adornada Armadura 50.00%
+Tábula [1] Arma 30.00%
+Batina Armadura 15.00%
+Espada Solar Arma 10.00%
+Bazerald Arma 2.00%
+Carta Faraó Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Geleia Real 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+in_sphinx5 ×1

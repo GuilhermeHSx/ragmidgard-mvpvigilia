@@ -1,0 +1,52 @@
+===== #1699
+← Monstros
+Mímico Antigo
+#1699 · ANCIENT_MIMIC
+Neutro 3 Amorfo Grande
+Nível
+60
+HP
+8.080
+Ataque
+530
+Defesa
+20
+EXP base
+2.950
+EXP classe
+2.650
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Anel de Ouro Armadura 20.00%
+Caixa de Presente Consumível 10.00%
+Velha Caixa Azul Consumível 6.00%
+Sapatos de Fricco Armadura 2.00%
+Sapatos [1] Armadura 1.00%
+Velha Caixa Roxa Consumível 0.20%
+Manteau [1] Armadura 0.20%
+Carta Mimico Antigo Carta 0.20%
+Onde encontrar
+10 mapas · 240 ao mesmo tempo
+tha_t02 ×80
+tha_t05 ×40
+tha_t06 ×40
+tha_t04 ×20
+abyss_01 ×10
+abyss_02 ×10
+abyss_03 ×10
+tha_t03 ×10
+tha_t07 ×10
+tha_t08 ×10

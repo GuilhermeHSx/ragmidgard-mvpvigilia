@@ -1,0 +1,48 @@
+===== #1180
+← Monstros
+Nove Caudas
+#1180 · NINE_TAIL
+Fogo 3 Bruto Médio
+Nível
+51
+HP
+7.766
+Ataque
+610
+Defesa
+10
+EXP base
+2.812
+EXP classe
+825
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Nove-Caudas Diversos 100.00%
+Panaceia Curativo 70.00%
+Geleia Real Curativo 50.00%
+Bolinha de Gude Diversos 40.00%
+Velha Caixa Azul Consumível 20.00%
+Galho Seco Consumível 20.00%
+Minério de Oridecon Diversos 20.00%
+Geleia de Seiva Consumível 4.00%
+Carta Nove Caudas Carta 0.20%
+Onde encontrar
+5 mapas · 97 ao mesmo tempo
+pay_fild11 ×60
+pay_dun04 ×30
+pay_fild10 ×4
+pay_dun03 ×2
+pay_dun02 ×1

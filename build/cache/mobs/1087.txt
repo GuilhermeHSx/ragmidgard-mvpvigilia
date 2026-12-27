@@ -1,0 +1,49 @@
+===== #1087
+← Monstros
+Orc Herói
+#1087 · ORK_HERO
+[dica: MVP] Terra 2 Demihuman Grande
+Nível
+77
+HP
+585.700
+Ataque
+2257
+Defesa
+40
+EXP base
+58.630
+EXP classe
+32.890
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Insígnia do Herói Diversos 100.00%
+Espada Orc Arma 100.00%
+Elunium Diversos 100.00%
+Coroa de Macaco Equipamento de Pet 50.00%
+Escudo [1] Armadura 25.00%
+Cruz Impiedosa Arma 15.00%
+Machado Gigante [1] Arma 2.00%
+Carta Orc Herói Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Peridoto 33.33%
+Fruto de Yggdrasil 33.33%
+Aço 33.33%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+gef_fild02 ×1
+gef_fild14 ×1

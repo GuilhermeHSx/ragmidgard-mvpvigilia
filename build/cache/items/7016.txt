@@ -1,0 +1,19 @@
+===== #7016
+Colher Entortada
+#7016 · Spoon_Stub
+Diversos
+Peso
+2.0
+Compra
+2.500z
+Venda
+—
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dandelion Fugitivo Nv 90 100.00%
+Zumbi Prisioneiro Nv 53 21.00%
+Esqueleto Prisioneiro Nv 52 20.00%
+Como aparece no jogo
+Colher Entortada
+Diversos
+Peso: 2.0 Compra: 2.500z #7016

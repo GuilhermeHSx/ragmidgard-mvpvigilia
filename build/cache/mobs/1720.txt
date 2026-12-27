@@ -1,0 +1,43 @@
+===== #1720
+← Monstros
+Hydrolancer
+#1720 · HYDRO
+Miniboss Sombrio 2 Dragão Grande
+Nível
+89
+HP
+308.230
+Ataque
+2554
+Defesa
+52
+EXP base
+83.450
+EXP classe
+2.480
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Dragão Diversos 100.00%
+Canino de Dragão Diversos 100.00%
+Cabeça de Dragão de Três Cabeças Diversos 100.00%
+Capuz de Morpheus Armadura 50.00%
+Elmo de Morrigane Armadura 50.00%
+Diadema de Fricca Armadura 50.00%
+Cozido Imortal Curativo 30.00%
+Carta Hydrolancer Carta 0.01%
+Onde encontrar
+1 mapa · 3 ao mesmo tempo
+abyss_03 ×3

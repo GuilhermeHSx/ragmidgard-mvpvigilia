@@ -1,0 +1,17 @@
+===== #7753
+Utensílio Rural Quebrado
+#7753 · Broken_Farming_Utensil
+Diversos
+Peso
+1.0
+Compra
+330z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Massacre Nv 77 100.00%
+Como aparece no jogo
+Utensílio Rural Quebrado
+Diversos
+Peso: 1.0 Compra: 330z #7753

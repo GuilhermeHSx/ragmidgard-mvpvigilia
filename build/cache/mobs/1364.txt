@@ -1,0 +1,35 @@
+===== #1364
+← Monstros
+Agressor
+#1364 · G_ASSULTER
+Vento 2 Demônio Médio
+Nível
+59
+HP
+12.853
+Ataque
+152
+Defesa
+35
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tronco Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

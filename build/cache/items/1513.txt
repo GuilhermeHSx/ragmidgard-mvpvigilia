@@ -1,0 +1,28 @@
+===== #1513
+Maça de Guerra [1]
+#1513 · Morning_Star · Right_Hand
+Arma Mace Refinável
+Peso
+150.0
+Compra
+41.000z
+Venda
+—
+Ataque
+110
+Slots
+1
+Nível mínimo
+27
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Duque Coruja Miniboss Nv 75 0.20%
+Como aparece no jogo
+Maça de Guerra [1]
+Arma · Mace
+Ataque: 110
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 27
+Classes: Acolyte, Alchemist, Blacksmith, Crusader, Knight, Merchant, Monk, Priest, Swordman
+Peso: 150.0 Compra: 41.000z #1513

@@ -1,0 +1,43 @@
+===== #1513
+← Monstros
+Mao Guai
+#1513 · CIVIL_SERVANT
+Vento 2 Bruto Médio
+Nível
+62
+HP
+14.390
+Ataque
+650
+Defesa
+42
+EXP base
+4.023
+EXP classe
+2.750
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Leque Fantasma Diversos 100.00%
+Olho de Gato Diversos 100.00%
+Cauda de Peixe Diversos 20.00%
+Relâmpago Nível 5 Consumível 20.00%
+Leque dos Ventos Consumível 4.00%
+Aloe Vera Consumível 2.00%
+Brinco de Ouro Equipamento de Pet 0.60%
+Carta Mao Guai Carta 0.20%
+Onde encontrar
+1 mapa · 15 ao mesmo tempo
+lou_dun03 ×15

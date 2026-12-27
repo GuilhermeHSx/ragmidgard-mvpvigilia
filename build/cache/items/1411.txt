@@ -1,0 +1,26 @@
+===== #1411
+Lança
+#1411 · Lance_ · Both_Hand
+Arma 2hSpear Refinável
+Peso
+250.0
+Compra
+60.000z
+Venda
+—
+Ataque
+185
+Nível mínimo
+33
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Doppelganger [dica: MVP] Nv 72 55.00%
+Como aparece no jogo
+Lança
+Arma · 2hSpear
+Ataque: 185
+Alcance: 3
+Nível da Arma: 3
+Nível Mínimo: 33
+Classes: Crusader, Knight, Swordman
+Peso: 250.0 Compra: 60.000z #1411

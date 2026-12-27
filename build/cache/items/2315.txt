@@ -1,0 +1,46 @@
+===== #2315
+Cota de Malha [1]
+#2315 · Chain_Mail_ · Armor
+Armadura Refinável
+Peso
+330.0
+Compra
+65.000z
+Venda
+—
+Defesa
+8
+Slots
+1
+Dropado por (24)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Tamruan Nv 52 0.60%
+Raydric Nv 52 0.40%
+Raydric Arqueiro Nv 52 0.40%
+Wickebine Tres Nv 62 0.40%
+Como aparece no jogo
+Cota de Malha [1]
+Armadura
+Defesa: 8
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 330.0 Compra: 65.000z #2315

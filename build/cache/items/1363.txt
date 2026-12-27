@@ -1,0 +1,33 @@
+===== #1363
+Machado Sangrento
+#1363 · Brood_Axe · Both_Hand
+Arma 2hAxe Refinável
+Peso
+400.0
+Compra
+20z
+Venda
+—
+Ataque
+170
+Nível mínimo
+44
+Efeito neste servidor
+bonus bStr,10;
+bonus bSpeedRate,25;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor dos Orcs [dica: MVP] Nv 74 40.00%
+Como aparece no jogo
+Machado Sangrento
+Arma · 2hAxe
+Ataque: 170
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 44
+Efeito neste servidor
+bonus bStr,10;
+bonus bSpeedRate,25;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 400.0 Compra: 20z #1363

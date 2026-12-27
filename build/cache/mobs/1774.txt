@@ -1,0 +1,45 @@
+===== #1774
+← Monstros
+Rastreador
+#1774 · SEEKER
+Vento 3 Amorfo Pequeno
+Nível
+65
+HP
+10.090
+Ataque
+723
+Defesa
+17
+EXP base
+5.671
+EXP classe
+4.278
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fruta Espinhosa Escarlate Curativo 100.00%
+Desejo das Trevas Diversos 100.00%
+Areia Estelar de Bruxa Diversos 100.00%
+Runa Sangrenta Diversos 100.00%
+Elunium Diversos 4.00%
+Bardiche Dentilhado [2] Arma 4.00%
+Carta Rastreador Carta 0.20%
+Onde encontrar
+4 mapas · 72 ao mesmo tempo
+ra_san03 ×40
+ra_san05 ×20
+ra_san04 ×10
+ra_san02 ×2

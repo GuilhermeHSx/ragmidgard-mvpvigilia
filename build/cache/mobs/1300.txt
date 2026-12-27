@@ -1,0 +1,43 @@
+===== #1300
+← Monstros
+Lagarta
+#1300 · CATERPILLAR
+Terra 1 Inseto Pequeno
+Nível
+64
+HP
+14.439
+Ataque
+894
+Defesa
+47
+EXP base
+6.272
+EXP classe
+3.107
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pluma Diversos 100.00%
+Brigan Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Fragmento Estelar Diversos 20.00%
+Natureza Grandiosa Diversos 10.00%
+Crepúsculo do Deserto [2] Arma 4.00%
+Poção Azul Curativo 2.40%
+Carta Lagarta Carta 0.20%
+Onde encontrar
+1 mapa · 20 ao mesmo tempo
+gld_dun03 ×20

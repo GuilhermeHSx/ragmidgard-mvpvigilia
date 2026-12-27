@@ -1,0 +1,47 @@
+===== #1646
+← Monstros
+Lorde Seyren
+#1646 · B_SEYREN
+[dica: MVP] Fogo 4 Demihuman Médio
+Nível
+99
+HP
+1.647.590
+Ataque
+7238
+Defesa
+72
+EXP base
+4.835.600
+EXP classe
+1.569.970
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lâmina Turca Arma 100.00%
+Armadura Legionária [1] Armadura 100.00%
+Grevas [1] Armadura 100.00%
+Brionac Arma 100.00%
+Lança de Longuinho Arma 100.00%
+Caçadora de Dragões Arma 100.00%
+Broca Arma 100.00%
+Carta Lorde Seyren Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,48 @@
+===== #1010
+← Monstros
+Salgueiro
+#1010 · WILOW
+Terra 1 Planta Médio
+Nível
+4
+HP
+95
+Ataque
+9
+Defesa
+5
+EXP base
+5
+EXP classe
+4
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Raiz de Árvore Diversos 100.00%
+Resina Diversos 100.00%
+Batata Doce Curativo 100.00%
+Tronco Estéril Diversos 100.00%
+Tronco Sólido Diversos 100.00%
+Tronco de Alta Qualidade Diversos 100.00%
+Tronco Diversos 20.00%
+Tronco Úmido Consumível 4.00%
+Carta Salgueiro Carta 0.20%
+Onde encontrar
+5 mapas · 130 ao mesmo tempo
+pay_fild08 ×50
+pay_fild03 ×30
+moc_fild03 ×20
+pay_fild07 ×20
+pay_fild01 ×10

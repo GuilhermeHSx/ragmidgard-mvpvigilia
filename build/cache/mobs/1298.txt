@@ -1,0 +1,43 @@
+===== #1298
+← Monstros
+Zumbi Mestre
+#1298 · ZOMBIE_MASTER
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+62
+HP
+14.211
+Ataque
+824
+Defesa
+37
+EXP base
+7.610
+EXP classe
+2.826
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Farrapos Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Mandíbula Horrenda Diversos 100.00%
+Rubi Diversos 40.00%
+Opala Diversos 20.00%
+Escapulário [1] Armadura 0.40%
+Osso Afiado de Carniçal Arma 0.20%
+Carta Zumbi Mestre Carta 0.20%
+Onde encontrar
+1 mapa · 20 ao mesmo tempo
+gld_dun04 ×20

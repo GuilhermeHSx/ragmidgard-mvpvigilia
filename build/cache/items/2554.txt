@@ -1,0 +1,55 @@
+===== #2554
+Pedaço de Pele do Guardião [1]
+#2554 · Piece_Of_Angent_Skin · Garment
+Armadura Refinável
+Peso
+40.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Slots
+1
+Nível mínimo
+90
+Efeito neste servidor
+bonus2 bSubEle,Ele_Neutral,7;
+bonus2 bSubEle,Ele_Water,7;
+bonus2 bSubEle,Ele_Earth,7;
+bonus2 bSubEle,Ele_Fire,7;
+bonus2 bSubEle,Ele_Wind,7;
+bonus2 bSubEle,Ele_Poison,7;
+bonus2 bSubEle,Ele_Holy,7;
+bonus2 bSubEle,Ele_Dark,7;
+bonus2 bSubEle,Ele_Ghost,7;
+bonus2 bSubEle,Ele_Undead,7;
+bonus bMaxSP,(BaseLevel/3)+(getrefine()*10);
+bonus2 bSPDrainRate,10,1;
+bonus bMdef,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra de Nidhogg [dica: MVP] Nv 117 7.00%
+Como aparece no jogo
+Pedaço de Pele do Guardião [1]
+Armadura
+Defesa: 5
+Nível Mínimo: 90
+Efeito neste servidor
+bonus2 bSubEle,Ele_Neutral,7;
+bonus2 bSubEle,Ele_Water,7;
+bonus2 bSubEle,Ele_Earth,7;
+bonus2 bSubEle,Ele_Fire,7;
+bonus2 bSubEle,Ele_Wind,7;
+bonus2 bSubEle,Ele_Poison,7;
+bonus2 bSubEle,Ele_Holy,7;
+bonus2 bSubEle,Ele_Dark,7;
+bonus2 bSubEle,Ele_Ghost,7;
+bonus2 bSubEle,Ele_Undead,7;
+bonus bMaxSP,(BaseLevel/3)+(getrefine()*10);
+bonus2 bSPDrainRate,10,1;
+bonus bMdef,3;
+Classes: All, Novice, SuperNovice
+Peso: 40.0 Compra: 20z #2554

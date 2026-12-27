@@ -1,0 +1,32 @@
+===== #2728
+Mão Maldita [1]
+#2728 · Cursed_Hand · Both_Accessory
+Armadura
+Peso
+5.0
+Compra
+20z
+Venda
+—
+Slots
+1
+Nível mínimo
+80
+Efeito neste servidor
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+bonus bHit,10;
+bonus bHPrecovRate,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Vaidade Miniboss Nv 96 0.30%
+Como aparece no jogo
+Mão Maldita [1]
+Armadura
+Nível Mínimo: 80
+Efeito neste servidor
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+bonus bHit,10;
+bonus bHPrecovRate,20;
+Classes: All, Novice, SuperNovice
+Peso: 5.0 Compra: 20z #2728

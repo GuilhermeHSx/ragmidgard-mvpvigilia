@@ -1,0 +1,39 @@
+===== #2524
+Manto das Valquírias [1]
+#2524 · Valkyrie_Manteau · Garment
+Armadura Refinável
+Peso
+50.0
+Compra
+—
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+1
+Efeito neste servidor
+bonus bUnbreakableGarment;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus bFlee2,5+(getequiprefinerycnt(EQI_GARMENT)*2);
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus bShortWeaponDamageReturn,5+(getequiprefinerycnt(EQI_GARMENT)*2);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Valquíria Randgris [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Manto das Valquírias [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bUnbreakableGarment;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus bFlee2,5+(getequiprefinerycnt(EQI_GARMENT)*2);
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus bShortWeaponDamageReturn,5+(getequiprefinerycnt(EQI_GARMENT)*2);
+Classes: All, Novice, SuperNovice
+Peso: 50.0 #2524

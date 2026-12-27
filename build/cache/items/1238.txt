@@ -1,0 +1,30 @@
+===== #1238
+Adaga da Cobiça
+#1238 · Zeny_Knife · Right_Hand
+Arma Dagger Refinável
+Peso
+120.0
+Compra
+20z
+Venda
+—
+Ataque
+64
+Nível mínimo
+70
+Efeito neste servidor
+bonus2 bGetZenyNum,100,40;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 3.75%
+Como aparece no jogo
+Adaga da Cobiça
+Arma · Dagger
+Ataque: 64
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 70
+Efeito neste servidor
+bonus2 bGetZenyNum,100,40;
+Peso: 120.0 Compra: 20z #1238

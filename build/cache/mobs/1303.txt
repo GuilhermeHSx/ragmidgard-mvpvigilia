@@ -1,0 +1,43 @@
+===== #1303
+← Monstros
+Zangão Gigante
+#1303 · GIANT_HONET
+Vento 1 Inseto Pequeno
+Nível
+56
+HP
+13.105
+Ataque
+650
+Defesa
+38
+EXP base
+5.785
+EXP classe
+2.006
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Geleia Real Curativo 100.00%
+Mel Curativo 100.00%
+Pérola Diversos 4.00%
+Folha de Yggdrasil Consumível 3.00%
+Amarra Dupla [3] Arma 3.00%
+Mastela Curativo 2.40%
+Cajado [3] Arma 0.60%
+Carta Zangão Gigante Carta 0.20%
+Onde encontrar
+1 mapa · 10 ao mesmo tempo
+gld_dun02 ×10

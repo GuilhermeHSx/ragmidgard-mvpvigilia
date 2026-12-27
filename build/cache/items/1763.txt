@@ -1,0 +1,31 @@
+===== #1763
+Flecha Envenenada
+#1763 · Poison_Arrow · Ammo
+Munição Arrow
+Peso
+0.3
+Compra
+10z
+Venda
+—
+Ataque
+1
+Nível mínimo
+1
+Efeito neste servidor
+bonus bAtkEle,Ele_Poison;
+bonus2 bAddEff,Eff_Poison,2000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Kobold Arqueiro Nv 33 100.00%
+Como aparece no jogo
+Flecha Envenenada
+Munição · Arrow
+Ataque: 1
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bAtkEle,Ele_Poison;
+bonus2 bAddEff,Eff_Poison,2000;
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.3 Compra: 10z #1763

@@ -1,0 +1,44 @@
+===== #1839
+← Monstros
+Byorgue
+#1839 · BYORGUE
+Miniboss Neutro 1 Demihuman Médio
+Nível
+86
+HP
+38.133
+Ataque
+1340
+Defesa
+20
+EXP base
+19.000
+EXP classe
+9.500
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espada Chanfrada Diversos 100.00%
+Crocodilo com Vegetais Curativo 50.00%
+Bisturi [3] Arma 15.00%
+Katar Perfurante [1] Arma 5.00%
+Velha Caixa Azul Consumível 4.00%
+Máscara do Sicário Armadura 0.30%
+Insígnia do Cavaleiro [1] Armadura 0.10%
+Carta Byorgue Carta 0.01%
+Onde encontrar
+2 mapas · 6 ao mesmo tempo
+thor_v03 ×5
+thor_v01 ×1

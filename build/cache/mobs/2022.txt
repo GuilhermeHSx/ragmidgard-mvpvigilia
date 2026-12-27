@@ -1,0 +1,47 @@
+===== #2022
+← Monstros
+Sombra de Nidhogg
+#2022 · S_NYDHOG
+[dica: MVP] Sombrio 4 Dragão Grande
+Nível
+117
+HP
+3.450.000
+Ataque
+17000
+Defesa
+60
+EXP base
+4.800.000
+EXP classe
+3.900.000
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escama Vermelha-Escura Diversos 100.00%
+Arca de Tesouro Diversos 100.00%
+Anel de Ouro Armadura 100.00%
+Pilares [1] Arma 50.00%
+Katzbalger Arma 50.00%
+Bardiche [1] Arma 50.00%
+Pedaço de Pele do Guardião [1] Armadura 7.00%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Roxa 33.33%
+Velho Álbum de Cartas 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+nyd_dun02 ×1

@@ -1,0 +1,47 @@
+===== #1292
+← Monstros
+Diabinho
+#1292 · MINI_DEMON
+Sombrio 1 Demônio Pequeno
+Nível
+68
+HP
+32.538
+Ataque
+1073
+Defesa
+30
+EXP base
+8.396
+EXP classe
+3.722
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pequeno Chifre Maligno Diversos 100.00%
+Zargônio Diversos 100.00%
+Pequena Asa Maligna Diversos 90.00%
+Minério de Elunium Diversos 32.00%
+Mão Divina Diversos 2.00%
+Ahlspiess Arma 1.00%
+Asas de Demônio Armadura 0.60%
+Carta Diabinho Carta 0.20%
+Onde encontrar
+5 mapas · 120 ao mesmo tempo
+gefenia02 ×30
+gefenia03 ×30
+gefenia01 ×20
+gefenia04 ×20
+gld_dun04 ×20

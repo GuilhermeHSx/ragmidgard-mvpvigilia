@@ -1,0 +1,46 @@
+===== #1499
+← Monstros
+Guerreiro Wootan
+#1499 · WOOTAN_FIGHTER
+Fogo 2 Demihuman Médio
+Nível
+41
+HP
+4.457
+Ataque
+395
+Defesa
+30
+EXP base
+1.790
+EXP classe
+833
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Carne Curativo 100.00%
+Ombreira Diversos 100.00%
+Banana Curativo 100.00%
+Folha Gigante Diversos 100.00%
+Chapéu de Banana Armadura 1.00%
+Waghnak [3] Arma 0.60%
+Dedos Afiados [2] Arma 0.20%
+Carta Guerreiro Wootan Carta 0.20%
+Onde encontrar
+4 mapas · 90 ao mesmo tempo
+um_fild02 ×50
+ayo_fild02 ×20
+um_dun01 ×10
+um_fild01 ×10

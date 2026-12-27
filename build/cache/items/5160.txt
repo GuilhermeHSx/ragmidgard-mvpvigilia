@@ -1,0 +1,28 @@
+===== #5160
+Chifres Majestosos [1]
+#5160 · Magestic_Goat_ · Head_Top
+Armadura Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Slots
+1
+Efeito neste servidor
+bonus bStr,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 81 1.00%
+Como aparece no jogo
+Chifres Majestosos [1]
+Armadura
+Defesa: 5
+Efeito neste servidor
+bonus bStr,1;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, StarGladiator, Swordman, Taekwon
+Peso: 80.0 Compra: 20z #5160

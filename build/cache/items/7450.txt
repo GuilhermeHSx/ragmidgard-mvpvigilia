@@ -1,0 +1,17 @@
+===== #7450
+Peça de Armadura de Esqueleto
+#7450 · Piece_Of_Bone_Armor
+Diversos
+Peso
+1.0
+Compra
+2.050z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Memória de Thanatos [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Peça de Armadura de Esqueleto
+Diversos
+Peso: 1.0 Compra: 2.050z #7450

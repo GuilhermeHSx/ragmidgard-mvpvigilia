@@ -1,0 +1,39 @@
+===== #2679
+Anel da Ressonância
+#2679 · Ring_Of_Resonance · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Defesa
+2
+Efeito neste servidor
+bonus bAgi,2;
+bonus bVit,1;
+bonus bMdef,2;
+bonus4 bAutoSpellWhenHit,"WZ_QUAGMIRE",1,50,0;
+bonus3 bAutoSpellWhenHit,"AS_SPLASHER",10,20;
+bonus3 bAutoSpellWhenHit,"AL_HEAL",10,30;
+bonus3 bAutoSpellWhenHit,"HP_ASSUMPTIO",3,20;
+bonus3 bAutoSpellWhenHit,"CG_TAROTCARD",5,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ifrit [dica: MVP] Nv 99 5.00%
+Como aparece no jogo
+Anel da Ressonância
+Armadura
+Defesa: 2
+Efeito neste servidor
+bonus bAgi,2;
+bonus bVit,1;
+bonus bMdef,2;
+bonus4 bAutoSpellWhenHit,"WZ_QUAGMIRE",1,50,0;
+bonus3 bAutoSpellWhenHit,"AS_SPLASHER",10,20;
+bonus3 bAutoSpellWhenHit,"AL_HEAL",10,30;
+bonus3 bAutoSpellWhenHit,"HP_ASSUMPTIO",3,20;
+bonus3 bAutoSpellWhenHit,"CG_TAROTCARD",5,20;
+Peso: 10.0 Compra: 20z #2679

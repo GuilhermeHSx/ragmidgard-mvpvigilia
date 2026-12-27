@@ -1,0 +1,48 @@
+===== #1251
+← Monstros
+Cavaleiro Tempestuoso
+#1251 · KNIGHT_OF_WINDSTORM
+[dica: MVP] Vento 4 Amorfo Grande
+Nível
+77
+HP
+240.000
+Ataque
+1425
+Defesa
+35
+EXP base
+64.350
+EXP classe
+21.450
+Dano que recebe por elemento
+Vento 4
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -50%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Velha Caixa Azul Consumível 100.00%
+Velha Caixa Roxa Consumível 100.00%
+Elunium Diversos 100.00%
+Manteau [1] Armadura 50.00%
+Anel [1] Armadura 20.00%
+Zéfiro Arma 15.00%
+Coroa do Líder Armadura 0.10%
+Carta Cavaleiro da Tempestade Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Aquamarina 41.67%
+Gelo Místico 41.67%
+Botas 16.67%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+xmas_dun02 ×1

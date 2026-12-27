@@ -1,0 +1,31 @@
+===== #2507
+Capa do Marquês
+#2507 · Cape_Of_Ancient_Lord · Garment
+Armadura Refinável
+Peso
+60.0
+Compra
+82.000z
+Venda
+—
+Defesa
+2
+Nível mínimo
+40
+Efeito neste servidor
+bonus bAgi,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor das Trevas [dica: MVP] Nv 80 10.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Drácula [dica: MVP] Nv 85 1.50%
+Como aparece no jogo
+Capa do Marquês
+Armadura
+Defesa: 2
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bAgi,1;
+Classes: All, Novice, SuperNovice
+Peso: 60.0 Compra: 82.000z #2507

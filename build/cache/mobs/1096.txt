@@ -1,0 +1,45 @@
+===== #1096
+← Monstros
+Angeling
+#1096 · ANGELING
+Miniboss Sagrado 4 Anjo Médio
+Nível
+20
+HP
+55.000
+Ataque
+120
+Defesa
+0
+EXP base
+163
+EXP classe
+144
+Dano que recebe por elemento
+Sagrado 4
+Neutro 100%
+Água 0%
+Terra 0%
+Fogo 0%
+Vento 0%
+Veneno 0%
+Sagrado -100%
+Sombrio 200%
+Fantasma 0%
+Morto-Vivo 175%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Branca Curativo 100.00%
+Folha de Yggdrasil Consumível 50.00%
+Asas de Anjo Armadura 10.00%
+Escapulário [1] Armadura 6.00%
+Emperium Diversos 4.00%
+Maçã Curativo 2.80%
+Auréola Armadura 0.10%
+Carta Angeling Carta 0.01%
+Onde encontrar
+3 mapas · 3 ao mesmo tempo
+xmas_dun01 ×1
+pay_fild04 ×1
+yuno_fild03 ×1

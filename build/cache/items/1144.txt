@@ -1,0 +1,33 @@
+===== #1144
+Sashimi
+#1144 · Sasimi · Right_Hand
+Arma 1hSword Refinável
+Peso
+140.0
+Compra
+20z
+Venda
+—
+Ataque
+75
+Nível mínimo
+48
+Efeito neste servidor
+bonus bAtkEle,Ele_Wind;
+bonus3 bAddMonsterDropItem,544,RC_Fish,10000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.88%
+Como aparece no jogo
+Sashimi
+Arma · 1hSword
+Ataque: 75
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 48
+Efeito neste servidor
+bonus bAtkEle,Ele_Wind;
+bonus3 bAddMonsterDropItem,544,RC_Fish,10000;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 140.0 Compra: 20z #1144

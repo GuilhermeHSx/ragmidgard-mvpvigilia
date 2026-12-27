@@ -1,0 +1,44 @@
+===== #1188
+← Monstros
+Bongun
+#1188 · BON_GUN
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+32
+HP
+3.520
+Ataque
+220
+Defesa
+0
+EXP base
+424
+EXP classe
+242
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Trança Curta Diversos 100.00%
+Erva Amarela Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Pergaminho Desgastado Consumível 12.00%
+Retrato Velho Diversos 8.00%
+Coração Apaixonado Consumível 4.00%
+Amuleto Consumível 3.00%
+Chapéu de Bongun Armadura 0.20%
+Carta Bongun Carta 0.20%
+Onde encontrar
+2 mapas · 33 ao mesmo tempo
+pay_dun02 ×30
+pay_dun03 ×3

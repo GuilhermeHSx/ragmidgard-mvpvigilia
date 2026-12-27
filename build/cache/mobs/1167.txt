@@ -1,0 +1,44 @@
+===== #1167
+← Monstros
+Bebê Selvagem
+#1167 · SAVAGE_BABE
+Terra 1 Bruto Pequeno
+Nível
+7
+HP
+182
+Ataque
+20
+Defesa
+0
+EXP base
+14
+EXP classe
+12
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Couro de Animal Diversos 100.00%
+Carne Curativo 100.00%
+Flecha Munição 100.00%
+Pluma Diversos 100.00%
+Machado [4] Arma 20.00%
+Fracon Diversos 16.00%
+Leite Doce Consumível 8.00%
+Carta Bebê Selvagem Carta 0.20%
+Onde encontrar
+2 mapas · 110 ao mesmo tempo
+prt_fild09 ×70
+prt_fild10 ×40

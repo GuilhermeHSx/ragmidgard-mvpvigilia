@@ -1,0 +1,29 @@
+===== #558
+Chocolate
+#558 · Chocolate
+Curativo
+Peso
+2.0
+Compra
+1z
+Venda
+—
+Efeito neste servidor
+itemheal 1,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal de Vento Miniboss Nv 1 100.00%
+Cristal de Terra Miniboss Nv 1 100.00%
+Cristal de Fogo Miniboss Nv 1 100.00%
+Cristal de Água Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Como aparece no jogo
+Chocolate
+Curativo
+Efeito neste servidor
+itemheal 1,1;
+Peso: 2.0 Compra: 1z #558

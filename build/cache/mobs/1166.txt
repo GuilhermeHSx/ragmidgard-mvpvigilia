@@ -1,0 +1,48 @@
+===== #1166
+← Monstros
+Selvagem
+#1166 · SAVAGE
+Terra 2 Bruto Grande
+Nível
+26
+HP
+2.092
+Ataque
+120
+Defesa
+10
+EXP base
+521
+EXP classe
+248
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crina Diversos 100.00%
+Uvas Curativo 60.00%
+Minério de Elunium Diversos 14.00%
+Porco Defumado Curativo 10.00%
+Analgésico Consumível 2.00%
+Sangue de Animal Diversos 0.40%
+Geleia Real Curativo 0.40%
+Óculos de Gatinho Armadura 0.20%
+Carta Selvagem Carta 0.20%
+Onde encontrar
+5 mapas · 208 ao mesmo tempo
+prt_fild10 ×70
+ve_fild02 ×60
+gef_fild03 ×40
+cmd_fild01 ×30
+prt_maze01 ×8

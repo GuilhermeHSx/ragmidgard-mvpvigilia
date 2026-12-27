@@ -1,0 +1,31 @@
+===== #1525
+Maça Longa
+#1525 · Long_Mace · Right_Hand
+Arma Mace Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Ataque
+135
+Nível mínimo
+40
+Efeito neste servidor
+bonus bLongAtkDef,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor do Luar [dica: MVP] Nv 67 15.00%
+Como aparece no jogo
+Maça Longa
+Arma · Mace
+Ataque: 135
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bLongAtkDef,10;
+Classes: Acolyte, Monk, Priest
+Peso: 80.0 Compra: 20z #1525

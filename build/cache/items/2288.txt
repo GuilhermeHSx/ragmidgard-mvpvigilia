@@ -1,0 +1,22 @@
+===== #2288
+Máscara Assustadora
+#2288 · Mr_Scream · Head_Low, Head_Mid
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Defesa
+1
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Freeoni [dica: MVP] Nv 69 30.00%
+Serial Killer Nv 72 10.00%
+Como aparece no jogo
+Máscara Assustadora
+Armadura
+Defesa: 1
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2288

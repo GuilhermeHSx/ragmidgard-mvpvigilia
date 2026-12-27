@@ -1,0 +1,37 @@
+===== #13413
+Lâmina Gêmea Vermelha [3]
+#13413 · Twin_Edge_R · Right_Hand
+Arma 1hSword Refinável
+Peso
+150.0
+Compra
+20z
+Venda
+—
+Ataque
+160
+Slots
+3
+Nível mínimo
+75
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+skill "WZ_METEOR",3;
+autobonus "{ bonus bIgnoreDefClass,Class_Normal; }",50,5000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Naght Sieger Miniboss Nv 99 100.00%
+Como aparece no jogo
+Lâmina Gêmea Vermelha [3]
+Arma · 1hSword
+Ataque: 160
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+skill "WZ_METEOR",3;
+autobonus "{ bonus bIgnoreDefClass,Class_Normal; }",50,5000;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 150.0 Compra: 20z #13413

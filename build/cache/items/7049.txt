@@ -1,0 +1,23 @@
+===== #7049
+Pedra
+#7049 · Stone
+Diversos
+Peso
+3.0
+Compra
+—
+Venda
+—
+Dropado por (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Caranguejo Nv 20 100.00%
+Molusco Nv 15 100.00%
+Megalith Nv 45 100.00%
+Atirador de Pedras Nv 42 100.00%
+Artilheiro Wootan Nv 39 100.00%
+Gângster Miniboss Nv 40 100.00%
+Monemus Miniboss Nv 88 100.00%
+Como aparece no jogo
+Pedra
+Diversos
+Peso: 3.0 #7049

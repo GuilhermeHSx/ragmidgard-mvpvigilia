@@ -1,0 +1,32 @@
+===== #2729
+Anel de Diabolus [1]
+#2729 · Diabolus_Ring · Both_Accessory
+Armadura
+Peso
+5.0
+Compra
+20z
+Venda
+—
+Slots
+1
+Efeito neste servidor
+bonus bMaxHP,100;
+bonus bMaxSP,100;
+bonus bHealPower,5;
+bonus2 bAddDamageClass,1916,10;
+bonus2 bAddDamageClass,1917,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Ira Miniboss Nv 98 0.90%
+Como aparece no jogo
+Anel de Diabolus [1]
+Armadura
+Efeito neste servidor
+bonus bMaxHP,100;
+bonus bMaxSP,100;
+bonus bHealPower,5;
+bonus2 bAddDamageClass,1916,10;
+bonus2 bAddDamageClass,1917,10;
+Peso: 5.0 Compra: 20z #2729

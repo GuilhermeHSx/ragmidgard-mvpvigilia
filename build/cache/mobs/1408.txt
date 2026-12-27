@@ -1,0 +1,43 @@
+===== #1408
+← Monstros
+Borboleta Sanguinária
+#1408 · BLOOD_BUTTERFLY
+Vento 2 Inseto Médio
+Nível
+55
+HP
+8.082
+Ataque
+121
+Defesa
+5
+EXP base
+2.119
+EXP classe
+1.562
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Antenas Afiadas Diversos 100.00%
+Grandes Asas de Borboleta Diversos 100.00%
+Asa de Borboleta Consumível 100.00%
+Pó de Borboleta Diversos 100.00%
+Waghnak [4] Arma 0.60%
+Serpente Arma 0.20%
+Carta Borboleta Sanguinária Carta 0.20%
+Onde encontrar
+2 mapas · 75 ao mesmo tempo
+gon_dun01 ×55
+gon_dun02 ×20

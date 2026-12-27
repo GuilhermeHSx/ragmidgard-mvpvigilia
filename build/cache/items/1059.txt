@@ -1,0 +1,25 @@
+===== #1059
+Tecido
+#1059 · Transparent_Cloth
+Diversos
+Peso
+0.3
+Compra
+306z
+Venda
+—
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ghostring Miniboss Nv 18 100.00%
+Sussurro Nv 34 100.00%
+Cochicho Nv 34 100.00%
+Alma Penada Nv 53 100.00%
+Aparição Nv 74 100.00%
+Lude Nv 36 100.00%
+Sussurro Nv 34 100.00%
+Sussurro Nv 34 20.00%
+Lude Grotesco Nv 90 10.00%
+Como aparece no jogo
+Tecido
+Diversos
+Peso: 0.3 Compra: 306z #1059

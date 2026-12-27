@@ -1,0 +1,35 @@
+===== #1824
+← Monstros
+Filhote Hatii
+#1824 · EVENT_GARM_BABY
+Água 2 Bruto Médio
+Nível
+61
+HP
+20.199
+Ataque
+680
+Defesa
+34
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tronco Especial Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

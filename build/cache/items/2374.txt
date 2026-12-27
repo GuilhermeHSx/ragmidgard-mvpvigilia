@@ -1,0 +1,37 @@
+===== #2374
+Manto de Diabolus [1]
+#2374 · Diabolus_Robe · Armor
+Armadura Refinável
+Peso
+30.0
+Compra
+20z
+Venda
+—
+Defesa
+6
+Slots
+1
+Nível mínimo
+55
+Efeito neste servidor
+bonus bMaxSP,150;
+bonus bMdef,5;
+bonus bHealPower,6;
+bonus bDelayRate,-10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Morroc Ferido [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Manto de Diabolus [1]
+Armadura
+Defesa: 6
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bMaxSP,150;
+bonus bMdef,5;
+bonus bHealPower,6;
+bonus bDelayRate,-10;
+Classes: Acolyte, Archer, BardDancer, Hunter, Mage, Monk, Priest, Sage, Wizard
+Peso: 30.0 Compra: 20z #2374

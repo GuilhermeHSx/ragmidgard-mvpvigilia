@@ -1,0 +1,40 @@
+===== #1367
+← Monstros
+Labareda
+#1367 · BLAZZER
+Fogo 2 Demônio Médio
+Nível
+43
+HP
+8.252
+Ataque
+533
+Defesa
+50
+EXP base
+3.173
+EXP classe
+1.871
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Incandescente Diversos 100.00%
+Lenha em Brasa Diversos 100.00%
+Erva Branca Curativo 100.00%
+Carta Labareda Carta 0.20%
+Onde encontrar
+2 mapas · 40 ao mesmo tempo
+mag_dun01 ×20
+mag_dun02 ×20

@@ -1,0 +1,43 @@
+===== #1754
+← Monstros
+Skeggiold
+#1754 · SKEGGIOLD
+Miniboss Sagrado 2 Anjo Pequeno
+Nível
+81
+HP
+295.200
+Ataque
+1400
+Defesa
+12
+EXP base
+91.100
+EXP classe
+10
+Dano que recebe por elemento
+Sagrado 2
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 50%
+Sagrado -25%
+Sombrio 150%
+Fantasma 50%
+Morto-Vivo 125%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Runa da Escuridão Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Pena Macia Diversos 100.00%
+Manto de Seda [1] Armadura 10.00%
+Bênção de Odin [1] Armadura 10.00%
+Cruz Divina Arma 2.50%
+Asas de Anjo Armadura 0.10%
+Carta Skeggiold Carta 0.01%
+Onde encontrar
+2 mapas · 17 ao mesmo tempo
+odin_tem03 ×16
+odin_tem02 ×1

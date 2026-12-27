@@ -1,0 +1,43 @@
+===== #1196
+← Monstros
+Esqueleto Prisioneiro
+#1196 · SKEL_PRISONER
+Morto-Vivo 3 Morto-Vivo Médio
+Nível
+52
+HP
+8.691
+Ataque
+660
+Defesa
+10
+EXP base
+2.466
+EXP classe
+1.562
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algemas Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Bandagem Estragada Diversos 100.00%
+Espólio Diversos 100.00%
+Colher Entortada Diversos 20.00%
+Grilhões Armadura 7.00%
+Paletó [1] Armadura 0.20%
+Carta Esqueleto Prisioneiro Carta 0.20%
+Onde encontrar
+1 mapa · 30 ao mesmo tempo
+gl_prison1 ×30

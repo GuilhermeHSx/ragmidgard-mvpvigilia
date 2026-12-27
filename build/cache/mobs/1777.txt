@@ -1,0 +1,43 @@
+===== #1777
+← Monstros
+Titã de Gelo
+#1777 · ICE_TITAN
+Água 3 Amorfo Grande
+Nível
+60
+HP
+38.200
+Ataque
+1090
+Defesa
+71
+EXP base
+13.872
+EXP classe
+7.928
+Dano que recebe por elemento
+Água 3
+Neutro 100%
+Água -25%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Glacial Diversos 100.00%
+Cubo de Gelo Diversos 100.00%
+Rosa de Gelo Diversos 20.00%
+Gelo Místico Diversos 20.00%
+Elunium Diversos 6.00%
+Oridecon Diversos 2.00%
+Carta Titã de Gelo Carta 0.20%
+Onde encontrar
+2 mapas · 77 ao mesmo tempo
+ice_dun03 ×70
+ice_dun02 ×7

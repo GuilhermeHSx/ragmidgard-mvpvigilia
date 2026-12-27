@@ -1,0 +1,37 @@
+===== #1469
+Lança de Longuinho
+#1469 · Longinus's_Spear · Both_Hand
+Arma 2hSpear Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Ataque
+180
+Nível mínimo
+48
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddRace,RC_DemiHuman,10;
+bonus2 bAddRace,RC_Player_Human,10;
+bonus2 bAddRace,RC_Angel,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lorde Seyren [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Lança de Longuinho
+Arma · 2hSpear
+Ataque: 180
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 48
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddRace,RC_DemiHuman,10;
+bonus2 bAddRace,RC_Player_Human,10;
+bonus2 bAddRace,RC_Angel,10;
+Classes: Crusader, Knight, Swordman
+Peso: 250.0 Compra: 20z #1469

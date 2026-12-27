@@ -1,0 +1,41 @@
+===== #2621
+Anel [1]
+#2621 · Ring_ · Both_Accessory
+Armadura
+Peso
+20.0
+Compra
+30.000z
+Venda
+—
+Slots
+1
+Nível mínimo
+90
+Efeito neste servidor
+bonus bStr,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (14)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 68 100.00%
+Atroce [dica: MVP] Nv 82 100.00%
+Senhor dos Orcs [dica: MVP] Nv 74 40.00%
+Cavaleiro Tempestuoso [dica: MVP] Nv 77 20.00%
+Gorynych [dica: MVP] Nv 85 20.00%
+Drácula [dica: MVP] Nv 85 0.40%
+Yakuza Nv 61 0.20%
+Baú do Tesouro Miniboss Nv 99 0.20%
+Senhor dos Mortos [dica: MVP] Nv 94 0.20%
+Incubus Nv 75 0.20%
+Anjo da Observação Miniboss Nv 81 0.10%
+Retribuição Miniboss Nv 79 0.10%
+Senhora do Conforto Miniboss Nv 77 0.10%
+Salamandra Miniboss Nv 91 0.10%
+Como aparece no jogo
+Anel [1]
+Armadura
+Nível Mínimo: 90
+Efeito neste servidor
+bonus bStr,1;
+Classes: All, Novice, SuperNovice
+Peso: 20.0 Compra: 30.000z #2621

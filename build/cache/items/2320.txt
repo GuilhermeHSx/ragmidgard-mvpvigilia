@@ -1,0 +1,24 @@
+===== #2320
+Paletó [1]
+#2320 · Formal_Suit · Armor
+Armadura Refinável
+Peso
+30.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Slots
+1
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Egnigem Cenia [dica: MVP] Nv 79 100.00%
+Esqueleto Prisioneiro Nv 52 0.20%
+Como aparece no jogo
+Paletó [1]
+Armadura
+Defesa: 5
+Classes: All, Novice, SuperNovice
+Peso: 30.0 Compra: 20z #2320

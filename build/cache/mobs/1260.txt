@@ -1,0 +1,42 @@
+===== #1260
+← Monstros
+Moldura Maldita
+#1260 · DARK_FRAME
+Sombrio 3 Demônio Médio
+Nível
+59
+HP
+7.500
+Ataque
+960
+Defesa
+10
+EXP base
+3.652
+EXP classe
+3.271
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Moldura Vermelha Diversos 100.00%
+Fragmento Estelar Diversos 16.00%
+Manteau Armadura 6.00%
+Espelho de Cristal Diversos 0.60%
+Carta Moldura Maldita Carta 0.20%
+Onde encontrar
+2 mapas · 30 ao mesmo tempo
+gl_cas01 ×20
+gl_in01 ×10

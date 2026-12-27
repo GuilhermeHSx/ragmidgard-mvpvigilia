@@ -1,0 +1,17 @@
+===== #10029
+Ornamento de Jade
+#10029 · Jade_Trinket
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ninfa Perversa Nv 63 0.60%
+Como aparece no jogo
+Ornamento de Jade
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10029

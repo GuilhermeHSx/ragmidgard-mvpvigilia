@@ -1,0 +1,35 @@
+===== #1826
+← Monstros
+Névoa
+#1826 · EVENT_MYST
+Veneno 1 Amorfo Grande
+Nível
+38
+HP
+3.745
+Ataque
+365
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tronco Especial Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

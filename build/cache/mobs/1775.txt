@@ -1,0 +1,44 @@
+===== #1775
+← Monstros
+Yeti
+#1775 · SNOWIER
+Água 2 Amorfo Grande
+Nível
+60
+HP
+19.230
+Ataque
+770
+Defesa
+22
+EXP base
+5.882
+EXP classe
+2.699
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Glacial Diversos 100.00%
+Cubo de Gelo Diversos 100.00%
+Erva Branca Curativo 100.00%
+Minério de Elunium Diversos 20.00%
+Cristal Azul Diversos 20.00%
+Erva Azul Curativo 10.00%
+Punho Gélido [3] Arma 0.60%
+Carta Yeti Carta 0.20%
+Onde encontrar
+2 mapas · 85 ao mesmo tempo
+ice_dun02 ×70
+ice_dun03 ×15

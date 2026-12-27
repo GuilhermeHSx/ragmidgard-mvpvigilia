@@ -1,0 +1,47 @@
+===== #1190
+← Monstros
+Senhor dos Orcs
+#1190 · ORC_LORD
+[dica: MVP] Terra 4 Demihuman Grande
+Nível
+74
+HP
+783.000
+Ataque
+3700
+Defesa
+40
+EXP base
+62.205
+EXP classe
+8.580
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Velha Caixa Roxa Consumível 100.00%
+Elunium Diversos 100.00%
+Erde [2] Arma 100.00%
+Machado Sangrento Arma 40.00%
+Anel [1] Armadura 40.00%
+Coroa do Líder Armadura 40.00%
+Machado do Apocalipse [1] Arma 40.00%
+Carta Senhor dos Orcs Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Insígnia do Herói 50.00%
+Velha Caixa Roxa 50.00%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+gef_fild10 ×1

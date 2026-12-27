@@ -1,0 +1,22 @@
+===== #4135
+Carta Senhor dos Orcs
+#4135 · Orc_Load_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bShortWeaponDamageReturn,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor dos Orcs [dica: MVP] Nv 74 0.01%
+Como aparece no jogo
+Carta Senhor dos Orcs
+Carta
+Efeito neste servidor
+bonus bShortWeaponDamageReturn,30;
+Peso: 1.0 Compra: 20z #4135

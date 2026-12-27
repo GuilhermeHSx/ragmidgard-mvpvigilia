@@ -1,0 +1,44 @@
+===== #1503
+← Monstros
+Árvore Maldita
+#1503 · GIBBET
+Sombrio 1 Demônio Grande
+Nível
+58
+HP
+6.841
+Ataque
+418
+Defesa
+28
+EXP base
+4.011
+EXP classe
+1.824
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Boneca Enforcada Diversos 100.00%
+Corda Decomposta Diversos 100.00%
+Coluna de Madeira Diversos 100.00%
+Rubi Amaldiçoado Diversos 60.00%
+Gema Vermelha Diversos 20.00%
+Galho Seco Consumível 2.00%
+Carta Árvore Maldita Carta 0.20%
+Onde encontrar
+3 mapas · 40 ao mesmo tempo
+nif_fild02 ×20
+nif_fild01 ×10
+niflheim ×10

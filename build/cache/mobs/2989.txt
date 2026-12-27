@@ -1,0 +1,38 @@
+===== #2989
+← Monstros
+Cookie Aterrorizante
+#2989 · XM_COOKIE
+Sombrio 3 Demônio Pequeno
+Nível
+95
+HP
+46.100
+Ataque
+2038
+Defesa
+35
+EXP base
+34.210
+EXP classe
+36.060
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Bolor Diversos 30.00%
+Granada Diversos 10.00%
+Biscoito de Gengibre Curativo 10.00%
+Bengala Doce Curativo 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

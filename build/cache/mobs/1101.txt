@@ -1,0 +1,44 @@
+===== #1101
+← Monstros
+Bafomé Jr.
+#1101 · BAPHOMET_
+Sombrio 1 Demônio Pequeno
+Nível
+50
+HP
+8.578
+Ataque
+487
+Defesa
+15
+EXP base
+2.706
+EXP classe
+1.480
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre Diabólico Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Folha de Yggdrasil Consumível 20.00%
+Oridecon Diversos 12.60%
+Fruto de Yggdrasil Curativo 10.00%
+Botas Armadura 10.00%
+Livro do Diabo Consumível 4.00%
+Alabarda [2] Arma 0.40%
+Carta Bafomé Jr. Carta 0.20%
+Onde encontrar
+1 mapa · 25 ao mesmo tempo
+prt_maze03 ×25

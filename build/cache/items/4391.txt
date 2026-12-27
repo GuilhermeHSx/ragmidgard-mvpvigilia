@@ -1,0 +1,22 @@
+===== #4391
+Carta Retribuição
+#4391 · Retribution_Card · Both_Accessory
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus3 bAddMonsterDropItem,12068,RC_Angel,500;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Retribuição Miniboss Nv 79 0.01%
+Como aparece no jogo
+Carta Retribuição
+Carta
+Efeito neste servidor
+bonus3 bAddMonsterDropItem,12068,RC_Angel,500;
+Peso: 1.0 Compra: 20z #4391

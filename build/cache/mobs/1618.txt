@@ -1,0 +1,45 @@
+===== #1618
+← Monstros
+Ungoliant
+#1618 · UNGOLIANT
+Veneno 2 Inseto Grande
+Nível
+69
+HP
+29.140
+Ataque
+1290
+Defesa
+25
+EXP base
+8.211
+EXP classe
+142
+Dano que recebe por elemento
+Veneno 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 25%
+Fantasma 75%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Perna de Inseto Diversos 100.00%
+Mandíbula de Formiga Diversos 100.00%
+Casco Arco-Íris Diversos 100.00%
+Cristal de Peridoto Diversos 100.00%
+Líquido Fluorescente Diversos 100.00%
+Granada Diversos 100.00%
+Botas [1] Armadura 100.00%
+Carta Ungoliant Carta 0.20%
+Onde encontrar
+3 mapas · 3 ao mesmo tempo
+ein_dun01 ×1
+ein_fild02 ×1
+ein_fild07 ×1

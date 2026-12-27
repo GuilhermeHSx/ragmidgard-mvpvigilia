@@ -1,0 +1,24 @@
+===== #12095
+Tônico de Hwergelmir
+#12095 · Dex_Dish10
+Curativo
+Peso
+5.0
+Compra
+100.000z
+Venda
+—
+Efeito neste servidor
+sc_start SC_DEXFOOD,1200000,10;
+percentheal 10,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Lady Tanee Nv 89 33.33%
+Como aparece no jogo
+Tônico de Hwergelmir
+Curativo
+Efeito neste servidor
+sc_start SC_DEXFOOD,1200000,10;
+percentheal 10,10;
+Peso: 5.0 Compra: 100.000z #12095

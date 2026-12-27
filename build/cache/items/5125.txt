@@ -1,0 +1,31 @@
+===== #5125
+Beijo do Anjo [1]
+#5125 · Kiss_Of_Angel · Head_Top
+Armadura Refinável
+Peso
+30.0
+Compra
+10.000z
+Venda
+—
+Defesa
+3
+Slots
+1
+Nível mínimo
+50
+Efeito neste servidor
+bonus bSPrecovRate,5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sapo-Cururu Miniboss Nv 10 100.00%
+Como aparece no jogo
+Beijo do Anjo [1]
+Armadura
+Defesa: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bSPrecovRate,5;
+Classes: Novice, SuperNovice
+Peso: 30.0 Compra: 10.000z #5125

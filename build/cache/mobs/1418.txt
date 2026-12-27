@@ -1,0 +1,48 @@
+===== #1418
+← Monstros
+Serpente Suprema
+#1418 · DARK_SNAKE_LORD
+[dica: MVP] Fantasma 3 Bruto Grande
+Nível
+73
+HP
+254.993
+Ataque
+2433
+Defesa
+25
+EXP base
+34.288
+EXP classe
+17.950
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ba Gua Diversos 100.00%
+Espada chinesa Equipamento de Pet 100.00%
+Avental Elegante Consumível 100.00%
+Pílula Diversos 90.00%
+Gae Bolg Arma 50.00%
+Fogo Infernal Arma 8.00%
+Capelo Armadura 8.00%
+Carta Serpente Suprema Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Velha Caixa Roxa 33.33%
+Elunium 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+gon_dun03 ×1

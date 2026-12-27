@@ -1,0 +1,25 @@
+===== #1750
+Flecha
+#1750 · Arrow · Ammo
+Munição Arrow
+Peso
+0.1
+Compra
+1z
+Venda
+—
+Ataque
+25
+Nível mínimo
+1
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Condor Nv 5 100.00%
+Bebê Selvagem Nv 7 100.00%
+Como aparece no jogo
+Flecha
+Munição · Arrow
+Ataque: 25
+Nível Mínimo: 1
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.1 Compra: 1z #1750

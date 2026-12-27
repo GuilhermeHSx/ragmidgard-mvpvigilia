@@ -1,0 +1,37 @@
+===== #1182
+Comedor Sangrento [2]
+#1182 · Bloody_Eater · Both_Hand
+Arma 2hSword Refinável
+Peso
+120.0
+Compra
+20z
+Venda
+—
+Ataque
+200
+Slots
+2
+Nível mínimo
+50
+Efeito neste servidor
+bonus bAtkEle,Ele_Ghost;
+autobonus "{ bonus bCritical,100; bonus bBaseAtk,50; }",1,5000,0,"{ specialeffect2 EF_FIRESPLASHHIT; }";
+bonus bHPGainValue,100;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Vaidade Miniboss Nv 96 1.50%
+Como aparece no jogo
+Comedor Sangrento [2]
+Arma · 2hSword
+Ataque: 200
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bAtkEle,Ele_Ghost;
+autobonus "{ bonus bCritical,100; bonus bBaseAtk,50; }",1,5000,0,"{ specialeffect2 EF_FIRESPLASHHIT; }";
+bonus bHPGainValue,100;
+Classes: Crusader, Knight, Swordman
+Peso: 120.0 Compra: 20z #1182

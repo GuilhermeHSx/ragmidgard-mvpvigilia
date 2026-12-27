@@ -1,0 +1,24 @@
+===== #2610
+Anel de Ouro
+#2610 · Gold_Ring · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+30.000z
+Venda
+—
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra de Nidhogg [dica: MVP] Nv 117 100.00%
+Mímico Antigo Nv 60 20.00%
+Incubus Nv 75 5.00%
+Isilla Nv 62 2.00%
+Sapo Venenoso Nv 46 0.80%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Besouro-Ladrão Dourado Nv 64 50.00%
+Como aparece no jogo
+Anel de Ouro
+Armadura
+Peso: 10.0 Compra: 30.000z #2610

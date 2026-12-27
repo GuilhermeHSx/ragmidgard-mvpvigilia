@@ -1,0 +1,21 @@
+===== #7720
+Moeda de Ouro
+#7720 · Gold_Coin_US
+Diversos
+Peso
+1.0
+Compra
+100z
+Venda
+—
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Serpente Miniboss Nv 15 100.00%
+Anaconda Miniboss Nv 23 100.00%
+Sorrateiro Miniboss Nv 43 100.00%
+Isis Miniboss Nv 47 100.00%
+Tesouro Miniboss Nv 98 100.00%
+Como aparece no jogo
+Moeda de Ouro
+Diversos
+Peso: 1.0 Compra: 100z #7720

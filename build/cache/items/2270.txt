@@ -1,0 +1,31 @@
+===== #2270
+Folha Romântica
+#2270 · Centimental_Leaf · Head_Low
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bSubRace,RC_Plant,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 5.00%
+Dríade Nv 50 2.00%
+Golem de Madeira Nv 51 2.00%
+Breeze Nv 56 2.00%
+Pinguicula Nv 80 2.00%
+Andarilho Nv 74 1.00%
+Planta Azul Nv 1 0.40%
+Planta Verde Nv 1 0.40%
+Les Nv 39 0.20%
+Como aparece no jogo
+Folha Romântica
+Armadura
+Efeito neste servidor
+bonus2 bSubRace,RC_Plant,3;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2270

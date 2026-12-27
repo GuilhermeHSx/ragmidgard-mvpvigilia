@@ -1,0 +1,35 @@
+===== #13002
+Ginnungagap
+#13002 · Ginnungagap · Right_Hand
+Arma Dagger Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+148
+Nível mínimo
+70
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEff,Eff_Blind,500;
+bonus2 bAddEff2,Eff_Blind,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algoz Eremes [dica: MVP] Nv 99 100.00%
+Serial Killer Nv 72 0.20%
+Como aparece no jogo
+Ginnungagap
+Arma · Dagger
+Ataque: 148
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEff,Eff_Blind,500;
+bonus2 bAddEff2,Eff_Blind,50;
+Peso: 70.0 Compra: 20z #13002

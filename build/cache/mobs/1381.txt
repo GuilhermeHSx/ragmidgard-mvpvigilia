@@ -1,0 +1,40 @@
+===== #1381
+← Monstros
+Grizzly
+#1381 · GRIZZLY
+Fogo 3 Bruto Grande
+Nível
+68
+HP
+11.733
+Ataque
+809
+Defesa
+44
+EXP base
+3.341
+EXP classe
+2.012
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata de Urso Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Batata Doce Assada Curativo 100.00%
+Carta Grizzly Carta 0.20%
+Onde encontrar
+2 mapas · 25 ao mesmo tempo
+lou_dun01 ×15
+mag_dun01 ×10

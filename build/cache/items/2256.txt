@@ -1,0 +1,28 @@
+===== #2256
+Chifres Majestosos
+#2256 · Magestic_Goat · Head_Top
+Armadura Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Efeito neste servidor
+bonus bStr,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 68 100.00%
+Bafomé [dica: MVP] Nv 81 30.00%
+Baú do Tesouro Miniboss Nv 99 0.10%
+Como aparece no jogo
+Chifres Majestosos
+Armadura
+Defesa: 5
+Efeito neste servidor
+bonus bStr,1;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, StarGladiator, Swordman, Taekwon
+Peso: 80.0 Compra: 20z #2256

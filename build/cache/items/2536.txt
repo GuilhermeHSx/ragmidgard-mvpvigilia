@@ -1,0 +1,35 @@
+===== #2536
+Pele de Ventus [1]
+#2536 · Skin_Of_Ventus · Garment
+Armadura Refinável
+Peso
+25.0
+Compra
+20z
+Venda
+—
+Defesa
+2
+Slots
+1
+Nível mínimo
+60
+Efeito neste servidor
+bonus bMdef,2;
+bonus bMaxHP,200;
+bonus bFlee,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sombra da Gula Miniboss Nv 97 0.30%
+Como aparece no jogo
+Pele de Ventus [1]
+Armadura
+Defesa: 2
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bMdef,2;
+bonus bMaxHP,200;
+bonus bFlee,10;
+Classes: All, Novice, SuperNovice
+Peso: 25.0 Compra: 20z #2536

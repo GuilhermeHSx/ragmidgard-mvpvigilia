@@ -1,0 +1,44 @@
+===== #1126
+← Monstros
+Goblin
+#1126 · GOBLIN_5
+Água 1 Demihuman Médio
+Nível
+22
+HP
+1.952
+Ataque
+105
+Defesa
+10
+EXP base
+241
+EXP classe
+152
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Erva Amarela Curativo 44.00%
+Ferro Diversos 30.00%
+Vareta [3] Arma 3.00%
+Máscara Aflita Armadura 3.00%
+Broquel [1] Armadura 0.20%
+Carta Goblin Carta 0.20%
+Onde encontrar
+2 mapas · 50 ao mesmo tempo
+prt_fild11 ×30
+gef_fild11 ×20

@@ -1,0 +1,23 @@
+===== #2257
+Chifre de Unicórnio
+#2257 · Snowy_Horn · Head_Top
+Armadura Refinável
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Defesa
+2
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mastering Miniboss Nv 2 20.00%
+Mamute Rochoso Miniboss Nv 115 2.00%
+Peixe-Espada Nv 30 0.40%
+Cornus Nv 108 0.40%
+Como aparece no jogo
+Chifre de Unicórnio
+Armadura
+Defesa: 2
+Peso: 10.0 Compra: 20z #2257

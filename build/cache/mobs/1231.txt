@@ -1,0 +1,41 @@
+===== #1231
+← Monstros
+Creamy
+#1231 · META_CREAMY
+Vento 1 Inseto Pequeno
+Nível
+16
+HP
+595
+Ataque
+53
+Defesa
+0
+EXP base
+96
+EXP classe
+64
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Borboleta Diversos 100.00%
+Flor Diversos 100.00%
+Asa de Borboleta Consumível 40.00%
+Mel Curativo 36.00%
+Manto de Seda [1] Armadura 2.00%
+Florzinha Armadura 0.80%
+Carta Creamy Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

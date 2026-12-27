@@ -1,0 +1,47 @@
+===== #1701
+← Monstros
+Abrigo
+#1701 · SHELTER
+Miniboss Sagrado 3 Anjo Médio
+Nível
+80
+HP
+38.000
+Ataque
+1871
+Defesa
+22
+EXP base
+29.010
+EXP classe
+25.110
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pérola Diversos 100.00%
+Crânio Diversos 100.00%
+Pena Vermelha Diversos 20.00%
+Selo Maldito Diversos 5.10% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Pedra do Sábio Consumível 5.00%
+Carta Abrigo Carta 0.01%
+Onde encontrar
+7 mapas · 51 ao mesmo tempo
+tha_t11 ×20
+tha_t07 ×7
+tha_t08 ×5
+tha_t09 ×5
+tha_t10 ×5
+tha_t12 ×5
+tha_t03 ×4

@@ -1,0 +1,39 @@
+===== #1528
+Grande Cruz
+#1528 · Grand_Cross · Right_Hand
+Arma Mace Refinável
+Peso
+150.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+40
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+skill "PR_TURNUNDEAD",3;
+bonus3 bAutoSpell,"PR_TURNUNDEAD",3,100;
+bonus2 bSPDrainValueRace,RC_Undead,1;
+bonus2 bSPGainRace,RC_Undead,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Margaretha Sorin [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Grande Cruz
+Arma · Mace
+Ataque: 140
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+skill "PR_TURNUNDEAD",3;
+bonus3 bAutoSpell,"PR_TURNUNDEAD",3,100;
+bonus2 bSPDrainValueRace,RC_Undead,1;
+bonus2 bSPGainRace,RC_Undead,3;
+Classes: Acolyte, Monk, Priest
+Peso: 150.0 Compra: 20z #1528

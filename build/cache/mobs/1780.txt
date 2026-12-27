@@ -1,0 +1,45 @@
+===== #1780
+← Monstros
+Muscipular
+#1780 · MUSCIPULAR
+Terra 1 Planta Médio
+Nível
+57
+HP
+4.332
+Ataque
+521
+Defesa
+12
+EXP base
+1.706
+EXP classe
+1.706
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Veneno Pegajoso Diversos 100.00%
+Flor de Planta Carnívora Diversos 100.00%
+Raiz de Planta Carnívora Diversos 100.00%
+Caule Diversos 100.00%
+Erva Letal Consumível 0.60%
+Flor Cantante Consumível 0.40%
+Carta Muscipular Carta 0.20%
+Onde encontrar
+4 mapas · 135 ao mesmo tempo
+ra_fild01 ×60
+ra_fild02 ×60
+ve_fild04 ×10
+ice_dun01 ×5

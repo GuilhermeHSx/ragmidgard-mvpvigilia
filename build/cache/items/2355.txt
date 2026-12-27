@@ -1,0 +1,31 @@
+===== #2355
+Proteção Angelical [1]
+#2355 · Angel's_Protection · Armor
+Armadura Refinável
+Peso
+60.0
+Compra
+10.000z
+Venda
+—
+Defesa
+4
+Slots
+1
+Nível mínimo
+40
+Efeito neste servidor
+bonus bMdef,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Eclipse Miniboss Nv 6 100.00%
+Como aparece no jogo
+Proteção Angelical [1]
+Armadura
+Defesa: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bMdef,20;
+Classes: Novice, SuperNovice
+Peso: 60.0 Compra: 10.000z #2355

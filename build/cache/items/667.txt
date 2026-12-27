@@ -1,0 +1,23 @@
+===== #667
+Caixa de Presente 4
+#667 · Gift_Box_4
+Consumível
+Peso
+20.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+getgroupitem(IG_GIFTBOX_4);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal de Terra Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Como aparece no jogo
+Caixa de Presente 4
+Consumível
+Efeito neste servidor
+getgroupitem(IG_GIFTBOX_4);
+Peso: 20.0 Compra: 1.000z #667

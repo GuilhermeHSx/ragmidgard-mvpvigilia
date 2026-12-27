@@ -1,0 +1,47 @@
+===== #1023
+← Monstros
+Guerreiro Orc
+#1023 · ORK_WARRIOR
+Terra 1 Demihuman Médio
+Nível
+24
+HP
+1.400
+Ataque
+104
+Defesa
+10
+EXP base
+408
+EXP classe
+160
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Amuleto dos Orcs Diversos 100.00%
+Ferro Diversos 42.00%
+Machado [3] Arma 20.00%
+Minério de Oridecon Diversos 8.00%
+Horror da Tribo Consumível 4.00%
+Machado de Batalha [4] Arma 2.00%
+Machado dos Orcs Arma 1.00%
+Cigarro Armadura 0.60%
+Carta Guerreiro Orc Carta 0.20%
+Onde encontrar
+4 mapas · 150 ao mesmo tempo
+gef_fild02 ×60
+gef_fild03 ×60
+gef_fild10 ×20
+gef_fild14 ×10

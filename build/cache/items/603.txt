@@ -1,0 +1,70 @@
+===== #603
+Velha Caixa Azul
+#603 · Old_Blue_Box
+Consumível
+Peso
+20.0
+Compra
+10.000z
+Venda
+10z
+Efeito neste servidor
+getgroupitem(IG_BLUEBOX);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (32)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cavaleiro Tempestuoso [dica: MVP] Nv 77 100.00%
+Lady Branca [dica: MVP] Nv 85 100.00%
+Egnigem Cenia [dica: MVP] Nv 79 100.00%
+Gemini-S58 Miniboss Nv 72 100.00%
+Rei Anubis [dica: MVP] Nv 99 100.00%
+Nove Caudas Nv 51 20.00%
+Aparição Nv 74 20.00%
+Cristal de Água Miniboss Nv 1 10.00%
+Howard Alt-Eisen Nv 83 10.00%
+Margaretha Sorin Nv 90 10.00%
+Cecil Damon Nv 82 10.00%
+Kathryne Keyron Nv 92 10.00%
+Cristal Miniboss Nv 1 10.00%
+Mímico Nv 51 9.00%
+Réquiem Nv 35 7.00%
+Pesadelo Nv 49 6.00%
+Seyren Windsor Nv 91 6.00%
+Mímico Antigo Nv 60 6.00%
+Presente Nv 38 4.00%
+Byorgue Miniboss Nv 86 4.00%
+Kraben Nv 50 2.00%
+Ghostring Miniboss Nv 18 1.00%
+Pessegueira Encantada Nv 53 1.00%
+Kikimora Nv 61 0.60%
+Megalodon Nv 24 0.40%
+Lady Branca Nv 72 0.40%
+Gremlin Nv 53 0.40%
+Beholder Invasor Nv 56 0.40%
+Mestre Beholder Nv 70 0.40%
+Agressor Nv 71 0.20%
+Mostrando 30 de 32.
+Prêmio de MVP de (16)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Osíris Nv 78 41.67%
+Maya Nv 81 33.33%
+Hatii Nv 73 33.33%
+Lorde Seyren Nv 99 33.33%
+Algoz Eremes Nv 99 33.33%
+Mestre Ferreiro Howard Nv 99 33.33%
+Margaretha Sorin Nv 99 33.33%
+Atirador de Elite Cecil Nv 99 33.33%
+Arquimaga Kathryne Nv 99 33.33%
+Egnigem Cenia Nv 79 33.33%
+Vesper Nv 97 33.33%
+Memória de Thanatos Nv 99 33.33%
+Detardeurus Nv 90 33.33%
+Kiel D-01 Nv 90 33.33%
+Valquíria Randgris Nv 99 33.33%
+Ifrit Nv 99 33.33%
+Como aparece no jogo
+Velha Caixa Azul
+Consumível
+Efeito neste servidor
+getgroupitem(IG_BLUEBOX);
+Peso: 20.0 Compra: 10.000z #603

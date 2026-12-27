@@ -1,0 +1,44 @@
+===== #1635
+← Monstros
+Eremes Guile
+#1635 · EREMES
+Veneno 4 Demônio Médio
+Nível
+87
+HP
+60.199
+Ataque
+2020
+Defesa
+23
+EXP base
+100.000
+EXP classe
+99.800
+Dano que recebe por elemento
+Veneno 4
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 0%
+Sagrado 125%
+Sombrio -25%
+Fantasma 25%
+Morto-Vivo -25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tabela de Pesquisa Diversos 100.00%
+Garrafa de Veneno Consumível 22.00%
+Jur Especial [4] Arma 6.00%
+Unha de Loki Arma 0.60%
+Traje de Gatuno [1] Armadura 0.40%
+Krishna [2] Arma 0.20%
+Ombreira [1] Armadura 0.20%
+Carta Eremes Carta 0.20%
+Onde encontrar
+2 mapas · 43 ao mesmo tempo
+lhz_dun03 ×42
+lhz_dun02 ×1

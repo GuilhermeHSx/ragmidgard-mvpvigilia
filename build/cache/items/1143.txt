@@ -1,0 +1,31 @@
+===== #1143
+Espada de Gaia
+#1143 · Gaia_Sword · Right_Hand
+Arma 1hSword Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+74
+Efeito neste servidor
+bonus2 bAddMonsterDropItemGroup,IG_Ore,10000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 2.50%
+Como aparece no jogo
+Espada de Gaia
+Arma · 1hSword
+Ataque: 140
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 74
+Efeito neste servidor
+bonus2 bAddMonsterDropItemGroup,IG_Ore,10000;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 250.0 Compra: 20z #1143

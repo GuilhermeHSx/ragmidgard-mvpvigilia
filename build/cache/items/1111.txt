@@ -1,0 +1,28 @@
+===== #1111
+Florete [3]
+#1111 · Lapier_ · Right_Hand
+Arma 1hSword Refinável
+Peso
+50.0
+Compra
+10.000z
+Venda
+—
+Ataque
+70
+Slots
+3
+Nível mínimo
+14
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Executor Miniboss Nv 65 8.00%
+Como aparece no jogo
+Florete [3]
+Arma · 1hSword
+Ataque: 70
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 14
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Novice, Rogue, SuperNovice, Swordman, Thief
+Peso: 50.0 Compra: 10.000z #1111

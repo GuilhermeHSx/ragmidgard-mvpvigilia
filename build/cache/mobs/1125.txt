@@ -1,0 +1,45 @@
+===== #1125
+← Monstros
+Goblin
+#1125 · GOBLIN_4
+Terra 1 Demihuman Médio
+Nível
+23
+HP
+1.359
+Ataque
+109
+Defesa
+10
+EXP base
+264
+EXP classe
+164
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Vermelha Curativo 100.00%
+Ferro Diversos 34.00%
+Vida Verdejante Diversos 20.00%
+Anel de Goblin (Martelo) Consumível 4.00%
+Máscara sem Expressão Armadura 3.00%
+Esmagador [3] Arma 2.00%
+Máscara de Bandido Armadura 0.60%
+Broquel [1] Armadura 0.20%
+Carta Goblin Carta 0.20%
+Onde encontrar
+2 mapas · 50 ao mesmo tempo
+prt_fild11 ×30
+gef_fild11 ×20

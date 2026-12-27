@@ -1,0 +1,41 @@
+===== #2005
+Cajado Dea [1]
+#2005 · Dea_Staff · Both_Hand
+Arma 2hStaff Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+30
+Slots
+1
+Nível mínimo
+50
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bMatkRate,15+getrefine()/2;
+bonus bInt,6;
+bonus bVit,2;
+autobonus3 "{ }",20,1000,"AL_HEAL","{ specialeffect2 EF_MAGICALATTHIT; heal 0,200; }";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Maya [dica: MVP] Nv 81 10.00%
+Como aparece no jogo
+Cajado Dea [1]
+Arma · 2hStaff
+Ataque: 30
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bMatkRate,15+getrefine()/2;
+bonus bInt,6;
+bonus bVit,2;
+autobonus3 "{ }",20,1000,"AL_HEAL","{ specialeffect2 EF_MAGICALATTHIT; heal 0,200; }";
+Classes: Acolyte, Monk, Priest
+Peso: 100.0 Compra: 20z #2005

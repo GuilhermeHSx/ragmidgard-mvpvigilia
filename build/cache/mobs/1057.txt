@@ -1,0 +1,48 @@
+===== #1057
+← Monstros
+Yoyo
+#1057 · YOYO
+Terra 1 Bruto Pequeno
+Nível
+21
+HP
+879
+Ataque
+71
+Defesa
+0
+EXP base
+280
+EXP classe
+111
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cauda de Yoyo Diversos 100.00%
+Banana Curativo 100.00%
+Cacau Diversos 100.00%
+Morango Curativo 100.00%
+Erva Amarela Curativo 40.00%
+Minério de Oridecon Diversos 4.80%
+Banana Tropical Consumível 4.00%
+Boneco de Yoyo Diversos 2.00%
+Carta Yoyo Carta 0.20%
+Onde encontrar
+5 mapas · 134 ao mesmo tempo
+prt_fild03 ×80
+ayo_fild01 ×30
+ein_fild10 ×10
+gef_fild02 ×10
+prt_maze01 ×4

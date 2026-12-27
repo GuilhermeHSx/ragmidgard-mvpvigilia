@@ -1,0 +1,21 @@
+===== #702
+Sangue de Animal
+#702 · Animal_Blood
+Diversos
+Peso
+10.0
+Compra
+450z
+Venda
+—
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Medusa Nv 79 40.00%
+Peste Nv 40 2.00%
+Gullinbursti Nv 62 1.20%
+Selvagem Nv 26 0.60%
+Selvagem Nv 26 0.40%
+Como aparece no jogo
+Sangue de Animal
+Diversos
+Peso: 10.0 Compra: 450z #702

@@ -1,0 +1,44 @@
+===== #1493
+← Monstros
+Dríade
+#1493 · DRYAD
+Terra 4 Planta Médio
+Nível
+50
+HP
+8.791
+Ataque
+499
+Defesa
+15
+EXP base
+2.763
+EXP classe
+1.493
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Palha Diversos 100.00%
+Folha Gigante Diversos 100.00%
+Raiz Marrom Diversos 100.00%
+Folha Afiada Diversos 100.00%
+Cordel [4] Arma 16.00%
+Folha Romântica Armadura 2.00%
+Chemeti Arma 0.20%
+Carta Dríade Carta 0.20%
+Onde encontrar
+2 mapas · 90 ao mesmo tempo
+um_fild01 ×65
+um_dun02 ×25

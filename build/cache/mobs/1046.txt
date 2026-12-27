@@ -1,0 +1,48 @@
+===== #1046
+← Monstros
+Doppelganger
+#1046 · DOPPELGANGER
+[dica: MVP] Sombrio 3 Demônio Médio
+Nível
+72
+HP
+249.000
+Ataque
+1340
+Defesa
+60
+EXP base
+51.480
+EXP classe
+10.725
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Elunium Diversos 100.00%
+Oridecon Diversos 100.00%
+Lança Arma 55.00%
+Chifres Pontudos Armadura 35.00%
+Armadura Metálica [1] Armadura 25.00%
+Espada Larga [2] Arma 22.00%
+Zweihander Arma 15.00%
+Carta Doppelganger Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Rubi Amaldiçoado 50.00%
+Poção Azul 50.00%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+gef_dun02 ×1
+gld_dun02 ×1

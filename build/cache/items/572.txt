@@ -1,0 +1,22 @@
+===== #572
+Biscoito da Sorte
+#572 · Lucky_Cookie
+Curativo
+Peso
+3.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemheal rand(160,200),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zhu Po Long Miniboss Nv 54 2.00%
+Como aparece no jogo
+Biscoito da Sorte
+Curativo
+Efeito neste servidor
+itemheal rand(160,200),0;
+Peso: 3.0 Compra: 1.000z #572

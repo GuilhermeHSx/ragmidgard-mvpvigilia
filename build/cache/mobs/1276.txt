@@ -1,0 +1,45 @@
+===== #1276
+← Monstros
+Raydric Arqueiro
+#1276 · RAYDRIC_ARCHER
+Sombrio 2 Demônio Médio
+Nível
+52
+HP
+5.250
+Ataque
+415
+Defesa
+35
+EXP base
+3.025
+EXP classe
+2.125
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Flecha Afiada Munição 100.00%
+Arco [3] Arma 30.00%
+Elunium Diversos 21.20%
+Arbaleste [2] Arma 0.60%
+Cota de Malha [1] Armadura 0.40%
+Carta Raydric Arqueiro Carta 0.20%
+Onde encontrar
+4 mapas · 70 ao mesmo tempo
+gl_cas02 ×20
+gl_knt01 ×20
+gl_knt02 ×20
+gl_step ×10

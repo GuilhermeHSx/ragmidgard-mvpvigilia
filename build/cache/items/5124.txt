@@ -1,0 +1,33 @@
+===== #5124
+Diadema de Fricca
+#5124 · Fricca_Circlet · Head_Top
+Armadura Refinável
+Peso
+30.0
+Compra
+30.000z
+Venda
+—
+Defesa
+3
+Nível mínimo
+65
+Efeito neste servidor
+bonus bMdef,10;
+bonus bInt,2;
+bonus bMaxSP,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Hydrolancer Miniboss Nv 89 50.00%
+Como aparece no jogo
+Diadema de Fricca
+Armadura
+Defesa: 3
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bMdef,10;
+bonus bInt,2;
+bonus bMaxSP,50;
+Classes: All, Novice, SuperNovice
+Peso: 30.0 Compra: 30.000z #5124

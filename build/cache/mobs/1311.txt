@@ -1,0 +1,43 @@
+===== #1311
+← Monstros
+Gullinbursti
+#1311 · GULLINBURSTI
+Terra 2 Bruto Grande
+Nível
+62
+HP
+21.331
+Ataque
+699
+Defesa
+10
+EXP base
+5.814
+EXP classe
+2.376
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crina Diversos 100.00%
+Uvas Curativo 58.00%
+Zargônio Diversos 32.00%
+Analgésico Consumível 3.00%
+Sangue de Animal Diversos 1.20%
+Óculos de Gatinho Armadura 0.20%
+Cinto [1] Armadura 0.20%
+Carta Gullinbursti Carta 0.20%
+Onde encontrar
+1 mapa · 10 ao mesmo tempo
+gld_dun03 ×10

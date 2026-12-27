@@ -1,0 +1,33 @@
+===== #2520
+Ombreiras de Goibne
+#2520 · Goibne's_Shoulder_Arms · Garment
+Armadura Refinável
+Peso
+70.0
+Compra
+30.000z
+Venda
+—
+Defesa
+3
+Nível mínimo
+54
+Efeito neste servidor
+bonus bLongAtkDef,10;
+bonus bMdef,2;
+bonus bVit,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Odium de Thanatos Miniboss Nv 92 100.00%
+Como aparece no jogo
+Ombreiras de Goibne
+Armadura
+Defesa: 3
+Nível Mínimo: 54
+Efeito neste servidor
+bonus bLongAtkDef,10;
+bonus bMdef,2;
+bonus bVit,1;
+Classes: All, Novice, SuperNovice
+Peso: 70.0 Compra: 30.000z #2520

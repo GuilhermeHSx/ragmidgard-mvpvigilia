@@ -1,0 +1,37 @@
+===== #21997
+← Monstros
+Ursinho Abominável
+#21997 · XM_TEDDY_BEAR_NATAL
+Morto-Vivo 3 Demônio Pequeno
+Nível
+94
+HP
+45.218
+Ataque
+2038
+Defesa
+63
+EXP base
+33.560
+EXP classe
+35.370
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 20.00%
+Martelo de Oridecon Consumível 10.00%
+Assado Inteiro Curativo 2.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

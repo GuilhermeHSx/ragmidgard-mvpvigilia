@@ -1,0 +1,47 @@
+===== #1041
+← Monstros
+Múmia
+#1041 · MUMMY
+Morto-Vivo 2 Morto-Vivo Médio
+Nível
+37
+HP
+5.176
+Ataque
+305
+Defesa
+0
+EXP base
+800
+EXP classe
+602
+Dano que recebe por elemento
+Morto-Vivo 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 100%
+Veneno -50%
+Sagrado 175%
+Sombrio -50%
+Fantasma 125%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bandagem Estragada Diversos 100.00%
+Espólio Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Panaceia Curativo 50.00%
+Minério de Oridecon Diversos 20.00%
+Gaze Mágica Consumível 4.00%
+Anel de Prata Armadura 2.00%
+Luvas Armadura 0.20%
+Carta Múmia Carta 0.20%
+Onde encontrar
+4 mapas · 135 ao mesmo tempo
+moc_pryd03 ×70
+moc_pryd02 ×30
+moc_pryd04 ×25
+moc_pryd05 ×10

@@ -1,0 +1,35 @@
+===== #2367
+Traje de Atirador [1]
+#2367 · Sniping_Suit · Armor
+Armadura Refinável
+Peso
+75.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Slots
+1
+Nível mínimo
+50
+Efeito neste servidor
+bonus bMdef,5;
+bonus bCritical,6+(readparam(bLuk)/10);
+bonus bDelayRate,-23;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arqueiro Guardião Miniboss Nv 80 2.00%
+Como aparece no jogo
+Traje de Atirador [1]
+Armadura
+Defesa: 5
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bMdef,5;
+bonus bCritical,6+(readparam(bLuk)/10);
+bonus bDelayRate,-23;
+Classes: Hunter
+Peso: 75.0 Compra: 20z #2367

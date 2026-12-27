@@ -1,0 +1,33 @@
+===== #1910
+Harpa [2]
+#1910 · Harp_ · Right_Hand
+Arma Musical Refinável
+Peso
+90.0
+Compra
+62.000z
+Venda
+—
+Ataque
+114
+Slots
+2
+Nível mínimo
+27
+Efeito neste servidor
+bonus bInt,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhora do Conforto Miniboss Nv 77 5.00%
+Como aparece no jogo
+Harpa [2]
+Arma · Musical
+Ataque: 114
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 27
+Efeito neste servidor
+bonus bInt,2;
+Classes: BardDancer
+Peso: 90.0 Compra: 62.000z #1910

@@ -1,0 +1,44 @@
+===== #1098
+← Monstros
+Anubis
+#1098 · ANUBIS
+Morto-Vivo 2 Demihuman Grande
+Nível
+75
+HP
+38.000
+Ataque
+530
+Defesa
+25
+EXP base
+28.000
+EXP classe
+22.000
+Dano que recebe por elemento
+Morto-Vivo 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 100%
+Veneno -50%
+Sagrado 175%
+Sombrio -50%
+Fantasma 125%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bandagem Estragada Diversos 100.00%
+Espólio Diversos 100.00%
+Máscara Ritualística Diversos 100.00%
+Oridecon Diversos 21.00%
+Cajado Restaurador Arma 2.00%
+Bastão Xamista Arma 0.60%
+Luva Sacra Armadura 0.20%
+Carta Anubis Carta 0.20%
+Onde encontrar
+2 mapas · 25 ao mesmo tempo
+in_sphinx4 ×15
+in_sphinx5 ×10

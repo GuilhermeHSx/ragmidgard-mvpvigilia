@@ -1,0 +1,31 @@
+===== #5127
+Elmo de Morrigane
+#5127 · Morrigane's_Helm · Head_Top
+Armadura Refinável
+Peso
+50.0
+Compra
+30.000z
+Venda
+—
+Defesa
+4
+Nível mínimo
+61
+Efeito neste servidor
+bonus bLuk,2;
+bonus bBaseAtk,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Hydrolancer Miniboss Nv 89 50.00%
+Como aparece no jogo
+Elmo de Morrigane
+Armadura
+Defesa: 4
+Nível Mínimo: 61
+Efeito neste servidor
+bonus bLuk,2;
+bonus bBaseAtk,3;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 30.000z #5127

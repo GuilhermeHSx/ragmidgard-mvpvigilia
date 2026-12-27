@@ -1,0 +1,53 @@
+===== #1128
+← Monstros
+Besouro-Chifre
+#1128 · HORN
+Terra 1 Inseto Médio
+Nível
+18
+HP
+659
+Ataque
+58
+Defesa
+10
+EXP base
+134
+EXP classe
+86
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chifre Diversos 100.00%
+Casca Diversos 100.00%
+Vida Verdejante Diversos 16.00%
+Casca Rija Diversos 14.00%
+Emveretarcon Diversos 7.00%
+Guisarme [3] Arma 3.00%
+Carta Besouro-Chifre Carta 0.20%
+Onde encontrar
+12 mapas · 291 ao mesmo tempo
+mjolnir_09 ×70
+yuno_fild02 ×40
+yuno_fild09 ×40
+yuno_fild05 ×30
+um_fild04 ×21
+mjolnir_01 ×20
+mjolnir_06 ×20
+mjolnir_07 ×20
+lhz_fild02 ×10
+lhz_fild03 ×10
+prt_maze01 ×5
+ein_fild03 ×5

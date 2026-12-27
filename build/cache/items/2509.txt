@@ -1,0 +1,28 @@
+===== #2509
+Capa do Sobrevivente
+#2509 · Clack_Of_Servival · Garment
+Armadura Refinável
+Peso
+55.0
+Compra
+20.000z
+Venda
+—
+Nível mínimo
+75
+Efeito neste servidor
+bonus bMdef,5;
+bonus bVit,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ktullanux [dica: MVP] Nv 98 100.00%
+Como aparece no jogo
+Capa do Sobrevivente
+Armadura
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bMdef,5;
+bonus bVit,10;
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 55.0 Compra: 20.000z #2509

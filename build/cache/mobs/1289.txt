@@ -1,0 +1,44 @@
+===== #1289
+← Monstros
+Maya Macho
+#1289 · MAYA_PUPLE
+Miniboss Terra 4 Inseto Grande
+Nível
+81
+HP
+55.479
+Ataque
+1447
+Defesa
+68
+EXP base
+10.496
+EXP classe
+3.893
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cyfar Diversos 100.00%
+Minério de Oridecon Diversos 30.00%
+Minério de Elunium Diversos 25.00%
+Oridecon Diversos 15.00%
+Ouro Diversos 10.00%
+Receitas de Nível 10 Diversos 0.20%
+Ornamento da Rainha Equipamento de Pet 0.10%
+Carta Maya Macho Carta 0.01%
+Onde encontrar
+2 mapas · 4 ao mesmo tempo
+gld_dun03 ×3
+anthell01 ×1

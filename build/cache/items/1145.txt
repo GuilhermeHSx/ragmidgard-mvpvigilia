@@ -1,0 +1,33 @@
+===== #1145
+Vingadora Sagrada
+#1145 · Holy_Avenger · Right_Hand
+Arma 1hSword Refinável
+Peso
+135.0
+Compra
+450.000z
+Venda
+—
+Ataque
+125
+Nível mínimo
+75
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bVit,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 68 48.00%
+Como aparece no jogo
+Vingadora Sagrada
+Arma · 1hSword
+Ataque: 125
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bVit,2;
+Classes: Crusader
+Peso: 135.0 Compra: 450.000z #1145

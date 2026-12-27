@@ -1,0 +1,28 @@
+===== #7583
+Mente Maligna
+#7583 · Evil_Mind
+Diversos
+Peso
+1.0
+Compra
+10z
+Venda
+—
+Dropado por (12)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lorde Seyren Miniboss Nv 99 100.00%
+Algoz Eremes Miniboss Nv 99 100.00%
+Mestre Ferreiro Howard Miniboss Nv 99 100.00%
+Margaretha Sorin Miniboss Nv 99 100.00%
+Atirador de Elite Cecil Miniboss Nv 99 100.00%
+Arquimaga Kathryne Miniboss Nv 99 100.00%
+Lorde Seyren Miniboss Nv 99 30.00%
+Algoz Eremes Miniboss Nv 99 30.00%
+Mestre Ferreiro Howard Miniboss Nv 99 30.00%
+Margaretha Sorin Miniboss Nv 99 30.00%
+Atirador de Elite Cecil Miniboss Nv 99 30.00%
+Arquimaga Kathryne Miniboss Nv 99 30.00%
+Como aparece no jogo
+Mente Maligna
+Diversos
+Peso: 1.0 Compra: 10z #7583

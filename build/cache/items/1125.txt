@@ -1,0 +1,29 @@
+===== #1125
+Sabre de Impacto [3]
+#1125 · Ring_Pommel_Saber_ · Right_Hand
+Arma 1hSword Refinável
+Peso
+90.0
+Compra
+24.000z
+Venda
+—
+Ataque
+100
+Slots
+3
+Nível mínimo
+14
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Drake [dica: MVP] Nv 70 95.00%
+Executor Miniboss Nv 65 4.00%
+Como aparece no jogo
+Sabre de Impacto [3]
+Arma · 1hSword
+Ataque: 100
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 14
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 90.0 Compra: 24.000z #1125

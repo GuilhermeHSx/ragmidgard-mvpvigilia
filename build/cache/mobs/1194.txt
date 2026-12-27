@@ -1,0 +1,46 @@
+===== #1194
+← Monstros
+Arclouse
+#1194 · ARCLOUSE
+Terra 2 Inseto Médio
+Nível
+59
+HP
+6.075
+Ataque
+570
+Defesa
+10
+EXP base
+860
+EXP classe
+1.000
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Arredondada Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Casca Rija Diversos 100.00%
+Zargônio Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Gema Vermelha Diversos 60.00%
+Natureza Grandiosa Diversos 4.00%
+Carta Arclouse Carta 0.20%
+Onde encontrar
+5 mapas · 150 ao mesmo tempo
+alde_dun01 ×50
+gl_dun01 ×50
+alde_dun02 ×20
+moc_pryd06 ×20
+gl_sew01 ×10

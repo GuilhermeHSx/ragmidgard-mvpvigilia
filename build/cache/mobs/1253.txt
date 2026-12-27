@@ -1,0 +1,47 @@
+===== #1253
+← Monstros
+Gárgula
+#1253 · GARGOYLE
+Vento 3 Demônio Médio
+Nível
+48
+HP
+3.950
+Ataque
+290
+Defesa
+10
+EXP base
+1.650
+EXP classe
+1.650
+Dano que recebe por elemento
+Vento 3
+Neutro 100%
+Água 0%
+Terra 200%
+Fogo 100%
+Vento -25%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Pequena Asa Maligna Diversos 100.00%
+Flecha Emudecedora Munição 100.00%
+Minério de Elunium Diversos 47.60%
+Luva de Puxada Armadura 0.20%
+Carta Gárgula Carta 0.20%
+Onde encontrar
+7 mapas · 172 ao mesmo tempo
+gl_sew02 ×55
+gl_sew03 ×40
+gl_sew01 ×30
+gl_sew04 ×20
+gl_dun02 ×15
+glast_01 ×10
+cmd_fild09 ×2

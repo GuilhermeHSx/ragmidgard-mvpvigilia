@@ -1,0 +1,39 @@
+===== #1138
+Mysteltain
+#1138 · Mysteltainn_ · Right_Hand
+Arma 1hSword Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+170
+Nível mínimo
+40
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEle,Ele_Ghost,15;
+bonus3 bAutoSpell,"MG_STONECURSE",3,100;
+bonus2 bAddEff,Eff_Stone,10;
+bonus bDex,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mestre Ferreiro Howard [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Mysteltain
+Arma · 1hSword
+Ataque: 170
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bAddEle,Ele_Ghost,15;
+bonus3 bAutoSpell,"MG_STONECURSE",3,100;
+bonus2 bAddEff,Eff_Stone,10;
+bonus bDex,3;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 100.0 Compra: 20z #1138

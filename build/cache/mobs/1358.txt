@@ -1,0 +1,42 @@
+===== #1358
+← Monstros
+Baú do Tesouro
+#1358 · TREASURE_BOX35
+Miniboss Neutro 1 Amorfo Pequeno
+Nível
+99
+HP
+0
+Ataque
+0
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Diamante de 3 quilates Diversos 77.60%
+Semente de Yggdrasil Curativo 30.00%
+Fruto de Yggdrasil Curativo 25.00%
+Velho Álbum de Cartas Consumível 10.00%
+Sobrepeliz [1] Armadura 8.00%
+Sapatos [1] Armadura 8.00%
+Cota de Malha [1] Armadura 8.00%
+Broquel [1] Armadura 8.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

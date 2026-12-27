@@ -1,0 +1,52 @@
+===== #2104
+Broquel [1]
+#2104 · Buckler_ · Left_Hand
+Armadura Refinável
+Peso
+60.0
+Compra
+14.000z
+Venda
+—
+Defesa
+4
+Slots
+1
+Dropado por (31)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 5.00%
+Howard Alt-Eisen Nv 83 2.00%
+Goblin Nv 25 1.00%
+Kobold Nv 36 1.00%
+Goblin Natalino Nv 25 1.00%
+Kobold Nv 31 0.60%
+Kobold Nv 31 0.60%
+Goblin Nv 24 0.20%
+Goblin Nv 24 0.20%
+Goblin Nv 23 0.20%
+Mostrando 30 de 31.
+Como aparece no jogo
+Broquel [1]
+Armadura
+Defesa: 4
+Peso: 60.0 Compra: 14.000z #2104

@@ -1,0 +1,50 @@
+===== #1104
+← Monstros
+Belinha
+#1104 · COCO
+Terra 1 Bruto Pequeno
+Nível
+17
+HP
+817
+Ataque
+56
+Defesa
+0
+EXP base
+120
+EXP classe
+78
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Avelã Diversos 100.00%
+Felpa Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Batata Doce Curativo 100.00%
+Morango Curativo 100.00%
+Sandálias [1] Armadura 5.00%
+Capuz [1] Armadura 4.00%
+Carta Koko Carta 0.20%
+Onde encontrar
+8 mapas · 175 ao mesmo tempo
+mjolnir_01 ×70
+ayo_fild01 ×30
+mjolnir_06 ×20
+mjolnir_07 ×20
+gef_fild02 ×10
+mjolnir_09 ×10
+um_fild02 ×10
+prt_maze01 ×5

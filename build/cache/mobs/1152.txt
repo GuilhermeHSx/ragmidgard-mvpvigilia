@@ -1,0 +1,43 @@
+===== #1152
+← Monstros
+Orc Esqueleto
+#1152 · ORC_SKELETON
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+28
+HP
+2.278
+Ataque
+190
+Defesa
+10
+EXP base
+315
+EXP classe
+194
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Presa de Orc Diversos 100.00%
+Osso Diversos 100.00%
+Minério de Elunium Diversos 16.00%
+Erva Verde Curativo 10.00%
+Demolidor [2] Arma 2.00%
+Capacete de Orc Armadura 0.40%
+Carta Orc Esqueleto Carta 0.20%
+Onde encontrar
+2 mapas · 60 ao mesmo tempo
+orcsdun02 ×50
+orcsdun01 ×10

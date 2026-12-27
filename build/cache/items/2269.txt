@@ -1,0 +1,27 @@
+===== #2269
+Flor Romântica
+#2269 · Centimental_Flower · Head_Low
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bSubRace,RC_Plant,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 2.50%
+Breeze Nv 56 2.00%
+Planta vermelha Nv 1 0.40%
+Planta Amarela Nv 1 0.40%
+Planta Branca Nv 1 0.40%
+Como aparece no jogo
+Flor Romântica
+Armadura
+Efeito neste servidor
+bonus2 bSubRace,RC_Plant,3;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2269

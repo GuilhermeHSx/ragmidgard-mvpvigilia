@@ -1,0 +1,43 @@
+===== #1405
+← Monstros
+Tengu
+#1405 · TENGU
+Terra 2 Demônio Grande
+Nível
+65
+HP
+16.940
+Ataque
+660
+Defesa
+12
+EXP base
+4.207
+EXP classe
+2.843
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Nariz de Tengu Diversos 100.00%
+Jarro de Saquê Diversos 100.00%
+Mastela Curativo 30.00%
+Coluna de Pedra Nível 5 Consumível 20.00%
+Kit de Culinária Real Consumível 4.00%
+Shuriken Roda-Gigante Huuma [3] Arma 1.00%
+Shuriken Roda-Gigante Huuma [4] Arma 1.00%
+Carta Tengu Carta 0.20%
+Onde encontrar
+1 mapa · 55 ao mesmo tempo
+ama_dun03 ×55

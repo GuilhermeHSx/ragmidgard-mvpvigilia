@@ -1,0 +1,45 @@
+===== #1637
+Apaga-Mentes
+#1637 · Eraser · Right_Hand
+Arma Staff Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+80
+Nível mínimo
+70
+Efeito neste servidor
+bonus bMatkRate,20;
+bonus bInt,3;
+bonus bDex,2;
+bonus bSPrecovRate,8;
+if (getrefine()>9 )
+bonus5 bAutoSpell,"NPC_WIDESOULDRAIN",3,5,BF_MAGIC,0;
+else
+bonus5 bAutoSpell,"NPC_WIDESOULDRAIN",1,5,BF_MAGIC,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Leão de Vinhas Miniboss Nv 113 10.00%
+Como aparece no jogo
+Apaga-Mentes
+Arma · Staff
+Ataque: 80
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bMatkRate,20;
+bonus bInt,3;
+bonus bDex,2;
+bonus bSPrecovRate,8;
+if (getrefine()>9 )
+bonus5 bAutoSpell,"NPC_WIDESOULDRAIN",3,5,BF_MAGIC,0;
+else
+bonus5 bAutoSpell,"NPC_WIDESOULDRAIN",1,5,BF_MAGIC,0;
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 50.0 Compra: 20z #1637

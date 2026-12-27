@@ -1,0 +1,43 @@
+===== #1293
+← Monstros
+Creamy Ameaçador
+#1293 · CREMY_FEAR
+Vento 1 Inseto Pequeno
+Nível
+62
+HP
+13.387
+Ataque
+666
+Defesa
+45
+EXP base
+7.365
+EXP classe
+2.691
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Borboleta Diversos 100.00%
+Mel Curativo 100.00%
+Asa de Borboleta Consumível 40.00%
+Mastela Curativo 10.00%
+Manto Prateado [1] Armadura 2.00%
+Livro [3] Arma 1.60%
+Asas de Ícaro Armadura 1.00%
+Carta Creamy Ameaçador Carta 0.20%
+Onde encontrar
+1 mapa · 20 ao mesmo tempo
+gld_dun03 ×20

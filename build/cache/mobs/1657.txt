@@ -1,0 +1,44 @@
+===== #1657
+← Monstros
+Laurell Weinder
+#1657 · RAWREL
+Fantasma 2 Demihuman Médio
+Nível
+61
+HP
+6.168
+Ataque
+430
+Defesa
+8
+EXP base
+4.620
+EXP classe
+30
+Dano que recebe por elemento
+Fantasma 2
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 150%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espólio Diversos 100.00%
+Cajado [3] Arma 10.00%
+Manto Prateado [1] Armadura 6.00%
+Manto de Seda [1] Armadura 2.00%
+Vembrassa [1] Armadura 1.00%
+Cajado do Vento Arma 0.20%
+Presilha [1] Armadura 0.20%
+Carta Laurell Weinder Carta 0.20%
+Onde encontrar
+2 mapas · 61 ao mesmo tempo
+lhz_dun02 ×50
+lhz_dun01 ×11

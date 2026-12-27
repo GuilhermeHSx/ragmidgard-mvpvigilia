@@ -1,0 +1,27 @@
+===== #2353
+Bênção de Odin [1]
+#2353 · Odin's_Blessing · Armor
+Armadura Refinável
+Peso
+250.0
+Compra
+30.000z
+Venda
+—
+Defesa
+6
+Slots
+1
+Nível mínimo
+65
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Skeggiold Miniboss Nv 81 10.00%
+Skeggiold Miniboss Nv 83 10.00%
+Como aparece no jogo
+Bênção de Odin [1]
+Armadura
+Defesa: 6
+Nível Mínimo: 65
+Classes: All, Novice, SuperNovice
+Peso: 250.0 Compra: 30.000z #2353

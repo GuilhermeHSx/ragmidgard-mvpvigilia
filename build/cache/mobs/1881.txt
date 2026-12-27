@@ -1,0 +1,43 @@
+===== #1881
+← Monstros
+Les
+#1881 · LES
+Terra 4 Planta Médio
+Nível
+39
+HP
+3.080
+Ataque
+102
+Defesa
+0
+EXP base
+1.521
+EXP classe
+912
+Dano que recebe por elemento
+Terra 4
+Neutro 100%
+Água 100%
+Terra -25%
+Fogo 200%
+Vento 0%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha Afiada Diversos 100.00%
+Erva Verde Curativo 100.00%
+Broto Diversos 100.00%
+Caule Diversos 100.00%
+Folha de Aloe Curativo 100.00%
+Erva Azul Curativo 10.00%
+Folha Romântica Armadura 0.20%
+Onde encontrar
+2 mapas · 73 ao mesmo tempo
+mosk_dun02 ×40
+mosk_dun01 ×33

@@ -1,0 +1,36 @@
+===== #2991
+← Monstros
+Presente das Trevas
+#2991 · XM_MYSTCASE
+Sombrio 3 Demônio Médio
+Nível
+94
+HP
+54.203
+Ataque
+2038
+Defesa
+36
+EXP base
+40.230
+EXP classe
+42.400
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Bolor Diversos 30.00%
+Pedaço de Bolo Curativo 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

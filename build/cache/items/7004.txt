@@ -1,0 +1,19 @@
+===== #7004
+Monte de Lama
+#7004 · Mud_Lump
+Diversos
+Peso
+1.0
+Compra
+876z
+Venda
+—
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sting Nv 61 100.00%
+Golem Estalactítico Nv 60 100.00%
+Mi Gao Nv 51 100.00%
+Como aparece no jogo
+Monte de Lama
+Diversos
+Peso: 1.0 Compra: 876z #7004

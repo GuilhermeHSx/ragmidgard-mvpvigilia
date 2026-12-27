@@ -1,0 +1,32 @@
+===== #5053
+Coroa de Faraó
+#5053 · Spinx_Helm · Head_Low, Head_Top
+Armadura
+Peso
+300.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Nível mínimo
+65
+Efeito neste servidor
+bonus bStr,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osíris [dica: MVP] Nv 78 15.00%
+Amon Ra [dica: MVP] Nv 88 15.00%
+Rei Anubis [dica: MVP] Nv 99 15.00%
+Baú do Tesouro Miniboss Nv 99 0.50%
+Como aparece no jogo
+Coroa de Faraó
+Armadura
+Defesa: 5
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bStr,2;
+Classes: Crusader, Knight, Swordman
+Peso: 300.0 Compra: 20z #5053

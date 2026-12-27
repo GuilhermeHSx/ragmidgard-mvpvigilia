@@ -1,0 +1,43 @@
+===== #1772
+← Monstros
+Isilla
+#1772 · ISILLA
+Neutro 4 Demihuman Médio
+Nível
+62
+HP
+8.297
+Ataque
+89
+Defesa
+11
+EXP base
+3.001
+EXP classe
+3.001
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Máscara Branca Diversos 100.00%
+Runa Sangrenta Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Anel de Ouro Armadura 2.00%
+Sandálias Elegantes [1] Armadura 0.20%
+Anel Armadura 0.20%
+Carta Isilla Carta 0.20%
+Onde encontrar
+3 mapas · 131 ao mesmo tempo
+ra_san02 ×85
+ra_san01 ×36
+ra_san05 ×10

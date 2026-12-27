@@ -1,0 +1,43 @@
+===== #1108
+← Monstros
+Deviace
+#1108 · DEVIACE
+Água 4 Peixe Médio
+Nível
+47
+HP
+20.090
+Ataque
+514
+Defesa
+10
+EXP base
+9.988
+EXP classe
+7.207
+Dano que recebe por elemento
+Água 4
+Neutro 100%
+Água -50%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 25%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dente Fossilizado Diversos 100.00%
+Lábios Fossilizados Diversos 100.00%
+Detrimindexta Diversos 40.00%
+Minério de Oridecon Diversos 32.20%
+Gelo Místico Diversos 5.00%
+Katar Gélida Arma 0.60%
+Antena Armadura 0.40%
+Carta Deviace Carta 0.20%
+Onde encontrar
+1 mapa · 3 ao mesmo tempo
+iz_dun04 ×3

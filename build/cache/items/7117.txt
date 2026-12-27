@@ -1,0 +1,18 @@
+===== #7117
+Velho Grimório
+#7117 · Rent_Spell_Book
+Diversos
+Peso
+1.0
+Compra
+1.142z
+Venda
+—
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ancião Nv 64 100.00%
+Necromante Miniboss Nv 88 100.00%
+Como aparece no jogo
+Velho Grimório
+Diversos
+Peso: 1.0 Compra: 1.142z #7117

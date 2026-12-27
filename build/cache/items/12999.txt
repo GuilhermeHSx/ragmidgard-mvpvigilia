@@ -1,0 +1,30 @@
+===== #12999
+Caixa de Galhos Secos
+#12999 · Branch_Of_Dead_Tree_Box
+Cash
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+getitem 604,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Baú do Tesouro Miniboss Nv 99 100.00%
+Como aparece no jogo
+Caixa de Galhos Secos
+Cash
+Efeito neste servidor
+getitem 604,3;
+Peso: 1.0 Compra: 20z #12999

@@ -1,0 +1,44 @@
+===== #1072
+← Monstros
+Kaho
+#1072 · KAHO
+Fogo 4 Demônio Médio
+Nível
+60
+HP
+8.409
+Ataque
+110
+Defesa
+5
+EXP base
+3.990
+EXP classe
+450
+Dano que recebe por elemento
+Fogo 4
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -50%
+Vento 100%
+Veneno 75%
+Sagrado 75%
+Sombrio 75%
+Fantasma 25%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Incandescente Diversos 100.00%
+Minério de Elunium Diversos 100.00%
+Gema Vermelha Diversos 60.00%
+Carvão Diversos 30.00%
+Lanças de Fogo Nível 3 Consumível 20.00%
+Coração Flamejante Diversos 6.00%
+Álcool Diversos 1.00%
+Carta Kaho Carta 0.20%
+Onde encontrar
+2 mapas · 30 ao mesmo tempo
+mag_dun01 ×20
+thor_v02 ×10

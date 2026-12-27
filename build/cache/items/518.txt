@@ -1,0 +1,41 @@
+===== #518
+Mel
+#518 · Honey
+Curativo
+Peso
+2.5
+Compra
+500z
+Venda
+—
+Efeito neste servidor
+itemheal rand(70,100),rand(20,40);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (20)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Abelha-Rainha [dica: MVP] Nv 74 100.00%
+Planta Brilhante Nv 1 100.00%
+Sapo-Cururu Miniboss Nv 10 100.00%
+Eddga [dica: MVP] Nv 65 100.00%
+Creamy Ameaçador Nv 62 100.00%
+Zangão Gigante Nv 56 100.00%
+Leib Olmai Nv 58 100.00%
+Solidificador Nv 70 100.00%
+Zipper Nv 35 100.00%
+Chung E Nv 49 100.00%
+Ursinho Nv 71 100.00%
+Chung E Nv 59 100.00%
+Draco Nv 82 100.00%
+Vitata Nv 20 91.00%
+Pé-Grande Nv 25 90.00%
+Luciola Vespa Nv 104 60.00%
+Creamy Nv 16 36.00%
+Zangão Nv 8 30.00%
+Creamy Nv 16 30.00%
+Mascarado Nv 55 20.00%
+Como aparece no jogo
+Mel
+Curativo
+Efeito neste servidor
+itemheal rand(70,100),rand(20,40);
+Peso: 2.5 Compra: 500z #518

@@ -1,0 +1,17 @@
+===== #12018
+Fogo de Artifício
+#12018 · Fire_Cracker
+Consumível
+Peso
+2.0
+Compra
+2z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zhu Po Long Miniboss Nv 54 100.00%
+Como aparece no jogo
+Fogo de Artifício
+Consumível
+Peso: 2.0 Compra: 2z #12018

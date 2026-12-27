@@ -1,0 +1,43 @@
+===== #1250
+← Monstros
+Chepet
+#1250 · CHEPET
+Fogo 1 Demihuman Médio
+Nível
+42
+HP
+4.950
+Ataque
+380
+Defesa
+0
+EXP base
+1.518
+EXP classe
+946
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Palito de Fósforo Diversos 100.00%
+Zargônio Diversos 100.00%
+Maçã Curativo 100.00%
+Erva Amarela Curativo 100.00%
+Maçã Verde Consumível 8.00%
+Pano Vermelho Equipamento de Pet 1.00%
+Capa Velha Armadura 1.00%
+Carta Chepet Carta 0.20%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+xmas_dun01 ×1

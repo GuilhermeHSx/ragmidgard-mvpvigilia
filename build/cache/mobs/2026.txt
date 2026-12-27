@@ -1,0 +1,42 @@
+===== #2026
+← Monstros
+Dandelion Fugitivo
+#2026 · DANDELION_
+Sombrio 1 Demihuman Médio
+Nível
+90
+HP
+552.000
+Ataque
+3050
+Defesa
+25
+EXP base
+50.000
+EXP classe
+25.000
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Frigideira Velha Diversos 100.00%
+Peixe Fresco Curativo 100.00%
+Colher Entortada Diversos 100.00%
+Cogumelo Comestível Curativo 100.00%
+Kit de Culinária Portátil Consumível 100.00%
+Erva Verde Curativo 100.00%
+Pedaço de Casca de Ovo Diversos 100.00%
+Raiz de Árvore Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

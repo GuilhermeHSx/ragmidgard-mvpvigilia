@@ -1,0 +1,17 @@
+===== #10040
+Coleira Vermelha
+#10040 · Red_Chorker_Bell
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rosa Selvagem Nv 38 0.60%
+Como aparece no jogo
+Coleira Vermelha
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10040

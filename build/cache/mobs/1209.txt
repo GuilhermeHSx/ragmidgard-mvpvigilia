@@ -1,0 +1,47 @@
+===== #1209
+← Monstros
+Cãibra
+#1209 · CRAMP
+Veneno 2 Bruto Pequeno
+Nível
+56
+HP
+4.720
+Ataque
+395
+Defesa
+0
+EXP base
+2.300
+EXP classe
+1.513
+Dano que recebe por elemento
+Veneno 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 25%
+Fantasma 75%
+Morto-Vivo 25%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Rato Diversos 100.00%
+Ração para Monstros Curativo 100.00%
+Limão Curativo 50.00%
+Bolinha de Gude Diversos 22.00%
+Oridecon Diversos 19.00%
+Safira Diversos 16.00%
+Erva Azul Curativo 14.00%
+Carta Cãibra Carta 0.20%
+Onde encontrar
+5 mapas · 84 ao mesmo tempo
+alde_dun03 ×56
+gl_sew02 ×15
+gl_prison1 ×5
+prt_sewb4 ×5
+mjo_dun03 ×3

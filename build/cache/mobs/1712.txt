@@ -1,0 +1,38 @@
+===== #1712
+← Monstros
+Pesar de Thanatos
+#1712 · G_THA_DOLOR
+Miniboss Fantasma 4 Morto-Vivo Pequeno
+Nível
+83
+HP
+59.922
+Ataque
+1392
+Defesa
+21
+EXP base
+10.000
+EXP classe
+5.000
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Diamante de 2 quilates Diversos 50.00%
+Diamante de 3 quilates Diversos 10.00%
+Onde encontrar
+1 mapa · 3 ao mesmo tempo
+tha_t09 ×3

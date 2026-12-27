@@ -1,0 +1,35 @@
+===== #1413
+Gungnir
+#1413 · Gungnir · Right_Hand
+Arma 1hSpear Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Nível mínimo
+4
+Efeito neste servidor
+bonus bAtkEle,Ele_Wind;
+bonus bPerfectHitRate,25;
+bonus bHit,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Abelha-Rainha [dica: MVP] Nv 74 15.00%
+Como aparece no jogo
+Gungnir
+Arma · 1hSpear
+Ataque: 120
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 4
+Efeito neste servidor
+bonus bAtkEle,Ele_Wind;
+bonus bPerfectHitRate,25;
+bonus bHit,30;
+Classes: Crusader, Knight, Swordman
+Peso: 50.0 Compra: 20z #1413

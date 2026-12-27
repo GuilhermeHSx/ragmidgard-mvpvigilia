@@ -1,0 +1,40 @@
+===== #1836
+← Monstros
+Magmaring
+#1836 · MAGMARING
+Fogo 2 Amorfo Pequeno
+Nível
+40
+HP
+5.300
+Ataque
+550
+Defesa
+25
+EXP base
+2.110
+EXP classe
+1.910
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Incandescente Diversos 100.00%
+Minério de Elunium Diversos 6.80%
+Carta Magmaring Carta 0.20%
+Onde encontrar
+3 mapas · 30 ao mesmo tempo
+thor_v01 ×10
+thor_v02 ×10
+ve_fild03 ×10

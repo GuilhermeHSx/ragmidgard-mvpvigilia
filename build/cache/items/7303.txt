@@ -1,0 +1,17 @@
+===== #7303
+Saco de Arroz
+#7303 · Bag_Of_Rice
+Diversos
+Peso
+80.0
+Compra
+—
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gullinbrusti Miniboss Nv 20 100.00%
+Como aparece no jogo
+Saco de Arroz
+Diversos
+Peso: 80.0 #7303

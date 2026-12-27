@@ -1,0 +1,40 @@
+===== #1478
+Ahlspiess
+#1478 · Ahlspiess · Both_Hand
+Arma 2hSpear Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Nível mínimo
+65
+Efeito neste servidor
+bonus bIgnoreDefClass,Class_Normal;
+bonus bIgnoreDefClass,Class_Boss;
+bonus2 bAddRace,RC_DemiHuman,10;
+bonus2 bAddRace,RC_Player_Human,10;
+bonus3 bAutoSpell,"KN_PIERCE",5,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.50%
+Diabinho Nv 68 1.00%
+Como aparece no jogo
+Ahlspiess
+Arma · 2hSpear
+Ataque: 120
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bIgnoreDefClass,Class_Normal;
+bonus bIgnoreDefClass,Class_Boss;
+bonus2 bAddRace,RC_DemiHuman,10;
+bonus2 bAddRace,RC_Player_Human,10;
+bonus3 bAutoSpell,"KN_PIERCE",5,30;
+Classes: Crusader, Knight
+Peso: 100.0 Compra: 20z #1478

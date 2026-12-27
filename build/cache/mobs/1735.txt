@@ -1,0 +1,45 @@
+===== #1735
+← Monstros
+Alicel
+#1735 · ALICEL
+Neutro 3 Demônio Médio
+Nível
+75
+HP
+37.520
+Ataque
+1800
+Defesa
+30
+EXP base
+8.890
+EXP classe
+5.420
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Peça Queimada Diversos 100.00%
+Pedaço de Ferro Sólido Diversos 100.00%
+Parafuso Enferrujado Diversos 100.00%
+Aço Diversos 40.00%
+Manteau de Vali Armadura 4.00%
+Elunium Diversos 2.00%
+Katar Perfurante [1] Arma 1.00%
+Carta Alicel Carta 0.20%
+Onde encontrar
+3 mapas · 34 ao mesmo tempo
+kh_dun02 ×30
+kh_dun01 ×3
+kh_kiehl01 ×1

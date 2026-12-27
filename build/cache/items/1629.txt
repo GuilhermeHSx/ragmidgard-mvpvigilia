@@ -1,0 +1,35 @@
+===== #1629
+Cajado do Cavalheiro [1]
+#1629 · Walking_Stick · Right_Hand
+Arma Staff Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+40
+Slots
+1
+Nível mínimo
+50
+Efeito neste servidor
+bonus bMatkRate,15;
+bonus bDex,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Barão Coruja Miniboss Nv 75 0.20%
+Como aparece no jogo
+Cajado do Cavalheiro [1]
+Arma · Staff
+Ataque: 40
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bMatkRate,15;
+bonus bDex,1;
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 50.0 Compra: 20z #1629

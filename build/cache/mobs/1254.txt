@@ -1,0 +1,46 @@
+===== #1254
+← Monstros
+Raggler
+#1254 · RAGGLER
+Vento 1 Bruto Pequeno
+Nível
+21
+HP
+1.020
+Ataque
+102
+Defesa
+0
+EXP base
+218
+EXP classe
+140
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cyfar Diversos 100.00%
+Plumas de Ave Diversos 100.00%
+Poção da Concentração Consumível 40.00%
+Uvas Curativo 40.00%
+Frescor do Vento Diversos 18.00%
+Minério de Oridecon Diversos 6.40%
+Óculos de Proteção [1] Armadura 1.40%
+Carta Raggler Carta 0.20%
+Onde encontrar
+4 mapas · 91 ao mesmo tempo
+ve_fild07 ×35
+cmd_fild02 ×32
+cmd_fild04 ×20
+cmd_fild07 ×4

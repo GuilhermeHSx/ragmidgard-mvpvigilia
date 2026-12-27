@@ -1,0 +1,44 @@
+===== #1672
+← Monstros
+Dimik
+#1672 · DIMIK_3
+Terra 2 Amorfo Médio
+Nível
+80
+HP
+19.000
+Ataque
+1240
+Defesa
+68
+EXP base
+5.900
+EXP classe
+2.800
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Placa de Ferro Usada Diversos 100.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Prato Transparente Diversos 10.00%
+Kit de Culinária Real Consumível 10.00%
+Talismã da Armadura Armadura 2.00%
+Oridecon Diversos 2.00%
+Carta Dimik Carta 0.20%
+Onde encontrar
+2 mapas · 45 ao mesmo tempo
+jupe_core ×40
+juperos_01 ×5

@@ -1,0 +1,39 @@
+===== #2004
+Kronos
+#2004 · Kronos · Both_Hand
+Arma 2hStaff Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+30
+Nível mínimo
+50
+Efeito neste servidor
+.@r = getrefine();
+bonus bMatkRate,20;
+bonus bInt,3+(.@r/2);
+bonus bMaxHP,300+(50*.@r/2);
+autobonus "{ bonus bMatkRate,12; bonus buseSPRate,20; }",1,5000,BF_MAGIC,"{ specialeffect2 EF_ENHANCE; }";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Senhor das Trevas [dica: MVP] Nv 80 10.00%
+Como aparece no jogo
+Kronos
+Arma · 2hStaff
+Ataque: 30
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 50
+Efeito neste servidor
+.@r = getrefine();
+bonus bMatkRate,20;
+bonus bInt,3+(.@r/2);
+bonus bMaxHP,300+(50*.@r/2);
+autobonus "{ bonus bMatkRate,12; bonus buseSPRate,20; }",1,5000,BF_MAGIC,"{ specialeffect2 EF_ENHANCE; }";
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 100.0 Compra: 20z #2004

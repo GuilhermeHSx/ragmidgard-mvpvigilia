@@ -1,0 +1,47 @@
+===== #1651
+← Monstros
+Arquimaga Kathryne
+#1651 · B_KATRINN
+[dica: MVP] Fantasma 3 Demihuman Médio
+Nível
+99
+HP
+1.069.920
+Ataque
+1197
+Defesa
+10
+EXP base
+4.008.200
+EXP classe
+1.636.700
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Adaga Profana Arma 100.00%
+Adaga Certeira Arma 100.00%
+Anel Certeiro Armadura 100.00%
+Manto da Conjuração Armadura 100.00%
+Robe da Donzela Celestial [1] Armadura 100.00%
+Bastão do Sobrevivente I [1] Arma 100.00%
+Jaqueta Brilhante [1] Armadura 100.00%
+Carta Arquimaga Kathryne Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Velha Caixa Roxa 33.33%
+Velha Caixa Azul 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

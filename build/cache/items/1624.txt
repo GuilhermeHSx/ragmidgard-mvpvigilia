@@ -1,0 +1,53 @@
+===== #1624
+Cajado do Feiticeiro [2]
+#1624 · Lich_Bone_Wand · Right_Hand
+Arma Staff Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Ataque
+60
+Slots
+2
+Nível mínimo
+70
+Efeito neste servidor
+bonus bInt,1;
+bonus bDex,1;
+bonus bAtkEle,Ele_Undead;
+bonus bMatkRate,20;
+.@r = getrefine();
+bonus3 bAutoSpellWhenHit,"NPC_WIDECURSE",5,10+.@r;
+if (.@r>=9) {
+bonus bMatkRate,3;
+bonus bMaxSP,300;
+}
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Entweihen Crothen Miniboss Nv 90 100.00%
+Necromante Miniboss Nv 88 2.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Como aparece no jogo
+Cajado do Feiticeiro [2]
+Arma · Staff
+Ataque: 60
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bInt,1;
+bonus bDex,1;
+bonus bAtkEle,Ele_Undead;
+bonus bMatkRate,20;
+.@r = getrefine();
+bonus3 bAutoSpellWhenHit,"NPC_WIDECURSE",5,10+.@r;
+if (.@r>=9) {
+bonus bMatkRate,3;
+bonus bMaxSP,300;
+}
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 80.0 Compra: 20z #1624

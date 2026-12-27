@@ -1,0 +1,24 @@
+===== #12239
+Doce de Ano Novo
+#12239 · New_Year_Rice_Cake_2
+Consumível
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+sc_start SC_DPoison,10000,0,1000,0;
+sc_start SC_Poison,50000,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Selvagem Dourado Miniboss Nv 99 100.00%
+Como aparece no jogo
+Doce de Ano Novo
+Consumível
+Efeito neste servidor
+sc_start SC_DPoison,10000,0,1000,0;
+sc_start SC_Poison,50000,0;
+Peso: 10.0 Compra: 20z #12239

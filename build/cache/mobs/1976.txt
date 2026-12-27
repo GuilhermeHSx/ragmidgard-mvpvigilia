@@ -1,0 +1,42 @@
+===== #1976
+← Monstros
+Cobalto
+#1976 · COBALT_MINERAL
+Neutro 2 Amorfo Médio
+Nível
+72
+HP
+29.665
+Ataque
+1446
+Defesa
+40
+EXP base
+12.332
+EXP classe
+10.379
+Dano que recebe por elemento
+Neutro 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fragmento de Cristal Diversos 100.00%
+Topázio Diversos 100.00%
+Emveretarcon Diversos 100.00%
+Gema Amarela Diversos 20.00%
+Oridecon Diversos 16.00%
+Espada Elemental [3] Arma 1.00%
+Ouro Diversos 0.40%
+Emperium Diversos 0.40%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,40 @@
+===== #1062
+← Monstros
+Poring Noel
+#1062 · PORING_
+Sagrado 1 Planta Médio
+Nível
+3
+HP
+69
+Ataque
+12
+Defesa
+0
+EXP base
+4
+EXP classe
+5
+Dano que recebe por elemento
+Sagrado 1
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 75%
+Sagrado 0%
+Sombrio 125%
+Fantasma 75%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bala Curativo 100.00%
+Bengala Doce Curativo 100.00%
+Erva Vermelha Curativo 100.00%
+Maçã Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Gorro de Natal Armadura 20.00%
+Carta Poring Noel Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

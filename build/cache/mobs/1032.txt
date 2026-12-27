@@ -1,0 +1,45 @@
+===== #1032
+← Monstros
+Verit
+#1032 · VERIT
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+38
+HP
+5.272
+Ataque
+389
+Defesa
+0
+EXP base
+835
+EXP classe
+517
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Imortal Diversos 100.00%
+Zargônio Diversos 100.00%
+Bandagem Estragada Diversos 100.00%
+Erva Branca Curativo 100.00%
+Anel de Flor Armadura 40.00%
+Bracelete da Obediência Consumível 4.00%
+Anel de Caveira Armadura 0.20%
+Carta Verit Carta 0.20%
+Onde encontrar
+3 mapas · 80 ao mesmo tempo
+moc_pryd05 ×50
+moc_pryd03 ×20
+moc_pryd06 ×10

@@ -1,0 +1,30 @@
+===== #2701
+Luvas de Orleans [1]
+#2701 · Orleans_Glove · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Slots
+1
+Nível mínimo
+90
+Efeito neste servidor
+bonus bDex,2;
+bonus bMatkRate,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arqueiro Guardião Miniboss Nv 80 0.90%
+Como aparece no jogo
+Luvas de Orleans [1]
+Armadura
+Nível Mínimo: 90
+Efeito neste servidor
+bonus bDex,2;
+bonus bMatkRate,3;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2701

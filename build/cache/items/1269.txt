@@ -1,0 +1,35 @@
+===== #1269
+Escama Invertida
+#1269 · Inverse_Scale · Both_Hand
+Arma Katar Refinável
+Peso
+150.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+55
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus3 bAutoSpell,"NPC_DRAGONFEAR",1,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Wyvern Dourado Nv 80 2.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Mula Sem Cabeça Nv 80 0.20%
+Como aparece no jogo
+Escama Invertida
+Arma · Katar
+Ataque: 140
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus3 bAutoSpell,"NPC_DRAGONFEAR",1,30;
+Classes: Assassin
+Peso: 150.0 Compra: 20z #1269

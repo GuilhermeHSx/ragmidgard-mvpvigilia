@@ -1,0 +1,32 @@
+===== #2109
+Grimório
+#2109 · Memorize_Book · Left_Hand
+Armadura Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Efeito neste servidor
+bonus bInt,1;
+bonus bMdef,2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 3.00%
+Gerente Nv 63 0.20%
+Agav Nv 73 0.20%
+Aunoe Nv 62 0.20%
+Fanat Nv 62 0.20%
+Como aparece no jogo
+Grimório
+Armadura
+Defesa: 3
+Efeito neste servidor
+bonus bInt,1;
+bonus bMdef,2;
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 100.0 Compra: 20z #2109

@@ -1,0 +1,45 @@
+===== #1055
+← Monstros
+Muka
+#1055 · MUKA
+Terra 1 Planta Grande
+Nível
+17
+HP
+610
+Ataque
+40
+Defesa
+5
+EXP base
+273
+EXP classe
+120
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espinho de Cacto Diversos 100.00%
+Garrafa Vazia Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Erva Verde Curativo 80.00%
+Minério de Ferro Diversos 50.00%
+Vida Verdejante Diversos 14.00%
+Guisarme [2] Arma 10.00%
+Carta Muka Carta 0.20%
+Onde encontrar
+3 mapas · 170 ao mesmo tempo
+moc_fild18 ×80
+ve_fild01 ×70
+moc_fild11 ×20

@@ -1,0 +1,49 @@
+===== #1565
+Death Note [2]
+#1565 · Death_Note · Right_Hand
+Arma Book Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Ataque
+137
+Slots
+2
+Nível mínimo
+85
+Efeito neste servidor
+bonus bMatkRate,15;
+bonus bStr,3;
+bonus bInt,3;
+bonus bLuk,-20;
+bonus2 bComaRace,RC_DemiHuman,10;
+bonus2 bComaRace,RC_Player_Human,10;
+bonus bAspdRate,getrefine();
+if (BaseJob == Job_Sage)
+bonus3 bAutoSpell,"NPC_HELLJUDGEMENT",5,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Belzebu [dica: MVP] Nv 98 7.00%
+Como aparece no jogo
+Death Note [2]
+Arma · Book
+Ataque: 137
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 85
+Efeito neste servidor
+bonus bMatkRate,15;
+bonus bStr,3;
+bonus bInt,3;
+bonus bLuk,-20;
+bonus2 bComaRace,RC_DemiHuman,10;
+bonus2 bComaRace,RC_Player_Human,10;
+bonus bAspdRate,getrefine();
+if (BaseJob == Job_Sage)
+bonus3 bAutoSpell,"NPC_HELLJUDGEMENT",5,20;
+Classes: Priest, Sage, StarGladiator
+Peso: 100.0 Compra: 20z #1565

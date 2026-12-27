@@ -1,0 +1,35 @@
+===== #1788
+← Monstros
+Titã de Gelo
+#1788 · G_ICE_TITAN
+Água 3 Amorfo Grande
+Nível
+60
+HP
+32.900
+Ataque
+1090
+Defesa
+71
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Água 3
+Neutro 100%
+Água -25%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Glacial Diversos 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

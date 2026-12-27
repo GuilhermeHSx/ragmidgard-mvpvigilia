@@ -1,0 +1,35 @@
+===== #1898
+← Monstros
+Zumbi
+#1898 · EVENT_ZOMBIE
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+12
+HP
+434
+Ataque
+67
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jade Plate Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

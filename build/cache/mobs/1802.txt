@@ -1,0 +1,35 @@
+===== #1802
+← Monstros
+Margaretha Sorin
+#1802 · G_MAGALETA_
+Miniboss Sagrado 4 Demihuman Médio
+Nível
+99
+HP
+182.910
+Ataque
+1688
+Defesa
+35
+EXP base
+18.000
+EXP classe
+10.000
+Dano que recebe por elemento
+Sagrado 4
+Neutro 100%
+Água 0%
+Terra 0%
+Fogo 0%
+Vento 0%
+Veneno 0%
+Sagrado -100%
+Sombrio 200%
+Fantasma 0%
+Morto-Vivo 175%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mente Maligna Diversos 30.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

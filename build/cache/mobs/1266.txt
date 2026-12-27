@@ -1,0 +1,46 @@
+===== #1266
+← Monstros
+Estrela do Mar
+#1266 · ASTER
+Terra 1 Peixe Pequeno
+Nível
+18
+HP
+1.372
+Ataque
+56
+Defesa
+0
+EXP base
+122
+EXP classe
+78
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Muco Pegajoso Diversos 100.00%
+Célula Única Diversos 100.00%
+Erva Amarela Curativo 40.00%
+Maçã Curativo 20.00%
+Zargônio Diversos 12.00%
+Coral Diversos 8.00%
+Carta Estrela-do-Mar Carta 0.20%
+Onde encontrar
+5 mapas · 73 ao mesmo tempo
+cmd_fild04 ×45
+cmd_fild02 ×10
+ve_fild07 ×10
+cmd_fild07 ×5
+jawaii ×3

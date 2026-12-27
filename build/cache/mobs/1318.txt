@@ -1,0 +1,44 @@
+===== #1318
+← Monstros
+Aquecedor
+#1318 · HEATER
+Fogo 2 Bruto Médio
+Nível
+68
+HP
+11.020
+Ataque
+683
+Defesa
+40
+EXP base
+3.766
+EXP classe
+2.359
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Tartaruga Diversos 100.00%
+Casca Quebrada Diversos 100.00%
+Zargônio Diversos 100.00%
+Brigan Diversos 100.00%
+Madeira Queimada Diversos 100.00%
+Geleia Real Curativo 28.00%
+Bolas de Fogo Nível 5 Consumível 20.00%
+Carta Aquecedor Carta 0.20%
+Onde encontrar
+2 mapas · 43 ao mesmo tempo
+tur_dun04 ×33
+tur_dun03 ×10

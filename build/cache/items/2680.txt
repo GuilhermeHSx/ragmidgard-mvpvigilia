@@ -1,0 +1,39 @@
+===== #2680
+Anel Elemental Menor
+#2680 · Lesser_Elemental_Ring · Both_Accessory
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bAllStats,1;
+bonus3 bAutoSpell,"WZ_ESTIMATION",1,80;
+bonus3 bAutoSpell,"MC_IDENTIFY",1,50;
+bonus3 bAutoSpell,"TF_PICKSTONE",1,100;
+bonus3 bAutoSpell,"BS_GREED",1,10;
+bonus3 bAutoSpellWhenHit,"TK_RUN",5,20;
+bonus3 bAutoSpellWhenHit,"TK_HIGHJUMP",3,30;
+bonus3 bAutoSpellWhenHit,"NV_FIRSTAID",1,100;
+bonus3 bAutoSpellWhenHit,"TF_BACKSLIDING",1,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Salamandra Miniboss Nv 91 0.10%
+Kasa Miniboss Nv 85 0.10%
+Como aparece no jogo
+Anel Elemental Menor
+Armadura
+Efeito neste servidor
+bonus bAllStats,1;
+bonus3 bAutoSpell,"WZ_ESTIMATION",1,80;
+bonus3 bAutoSpell,"MC_IDENTIFY",1,50;
+bonus3 bAutoSpell,"TF_PICKSTONE",1,100;
+bonus3 bAutoSpell,"BS_GREED",1,10;
+bonus3 bAutoSpellWhenHit,"TK_RUN",5,20;
+bonus3 bAutoSpellWhenHit,"TK_HIGHJUMP",3,30;
+bonus3 bAutoSpellWhenHit,"NV_FIRSTAID",1,100;
+bonus3 bAutoSpellWhenHit,"TF_BACKSLIDING",1,50;
+Peso: 10.0 Compra: 20z #2680

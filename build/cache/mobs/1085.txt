@@ -1,0 +1,61 @@
+===== #1085
+← Monstros
+Cogumelo Vermelho
+#1085 · RED_MUSHROOM
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+15
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pluma Diversos 100.00%
+Sangue Escarlate Diversos 100.00%
+Esporo de Cogumelo Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Esporo Venenoso Diversos 100.00%
+Álcool Diversos 10.00%
+Karvodailnirol Diversos 10.00%
+Musgo Encharcado Consumível 4.00%
+Onde encontrar
+20 mapas · 150 ao mesmo tempo
+prt_fild10 ×15
+moc_fild13 ×13
+mjolnir_09 ×11
+ein_fild07 ×10
+ein_fild08 ×10
+ein_fild09 ×10
+gef_fild09 ×10
+hu_fild03 ×10
+prt_fild11 ×10
+mjolnir_06 ×8
+pay_fild06 ×8
+pay_fild03 ×6
+pay_fild11 ×6
+prt_maze01 ×5
+prt_maze03 ×5
+gef_fild02 ×5
+pay_fild02 ×4
+mjolnir_07 ×2
+jawaii_in ×1
+lhz_in01 ×1

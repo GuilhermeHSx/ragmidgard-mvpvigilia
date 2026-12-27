@@ -1,0 +1,43 @@
+===== #1883
+← Monstros
+Kikimora
+#1883 · UZHAS
+Água 3 Demihuman Médio
+Nível
+61
+HP
+13.707
+Ataque
+293
+Defesa
+11
+EXP base
+4.002
+EXP classe
+3.003
+Dano que recebe por elemento
+Água 3
+Neutro 100%
+Água -25%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha de Hinalle Curativo 100.00%
+Pata Pegajosa Diversos 100.00%
+Peixe Fresco Curativo 100.00%
+Erva Amarga Consumível 20.00%
+Mastela Curativo 20.00%
+Magia Antiga [2] Arma 1.00%
+Velha Caixa Azul Consumível 0.60%
+Onde encontrar
+2 mapas · 40 ao mesmo tempo
+mosk_dun03 ×35
+mosk_dun02 ×5

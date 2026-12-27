@@ -1,0 +1,29 @@
+===== #1214
+Adaga [3]
+#1214 · Dagger_ · Right_Hand
+Arma Dagger Refinável
+Peso
+60.0
+Compra
+14.000z
+Venda
+—
+Ataque
+73
+Slots
+3
+Nível mínimo
+12
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Filhote de Leopardo Nv 32 20.00%
+Tirfing Miniboss Nv 71 7.00%
+Esqueleto Soldado Nv 29 2.40%
+Como aparece no jogo
+Adaga [3]
+Arma · Dagger
+Ataque: 73
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 12
+Peso: 60.0 Compra: 14.000z #1214

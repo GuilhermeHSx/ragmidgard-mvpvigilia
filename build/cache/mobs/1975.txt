@@ -1,0 +1,41 @@
+===== #1975
+← Monstros
+Mestre Beholder
+#1975 · BEHOLDER_MASTER
+Vento 2 Amorfo Médio
+Nível
+70
+HP
+24.150
+Ataque
+1723
+Defesa
+17
+EXP base
+9.000
+EXP classe
+11.400
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fruta Espinhosa Curativo 100.00%
+Analgésico Consumível 20.00%
+Vento Bruto Diversos 20.00%
+Elunium Diversos 2.00%
+Armadura Camaleão Armadura 2.00%
+Velha Caixa Azul Consumível 0.40%
+Luva de Linho [1] Armadura 0.40%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

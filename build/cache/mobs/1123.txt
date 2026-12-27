@@ -1,0 +1,45 @@
+===== #1123
+← Monstros
+Goblin
+#1123 · GOBLIN_2
+Fogo 1 Demihuman Médio
+Nível
+24
+HP
+1.034
+Ataque
+88
+Defesa
+10
+EXP base
+287
+EXP classe
+176
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Scell Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Ferro Diversos 50.00%
+Anel de Goblin (Mangual) Consumível 4.00%
+Mangual [3] Arma 2.00%
+Penacho Armadura 0.60%
+Máscara de Goblin Armadura 0.60%
+Broquel [1] Armadura 0.20%
+Carta Goblin Carta 0.20%
+Onde encontrar
+2 mapas · 40 ao mesmo tempo
+gef_fild11 ×20
+prt_fild11 ×20

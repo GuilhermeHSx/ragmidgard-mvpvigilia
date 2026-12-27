@@ -1,0 +1,65 @@
+===== #1191
+← Monstros
+Mímico
+#1191 · MIMIC
+Neutro 3 Amorfo Médio
+Nível
+51
+HP
+6.120
+Ataque
+150
+Defesa
+10
+EXP base
+165
+EXP classe
+165
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Armadilha Diversos 100.00%
+Lupa Consumível 100.00%
+Minério de Elunium Diversos 54.00%
+Velha Caixa Azul Consumível 9.00%
+Velha Caixa Roxa Consumível 1.00%
+Emperium Diversos 0.60%
+Rosário [1] Armadura 0.20%
+Carta Mímico Carta 0.20%
+Onde encontrar
+23 mapas · 225 ao mesmo tempo
+tha_t02 ×30
+moc_pryd06 ×20
+tha_t01 ×20
+tha_t04 ×20
+moc_pryd04 ×15
+c_tower4 ×12
+abyss_01 ×10
+abyss_02 ×10
+abyss_03 ×10
+tha_t03 ×10
+gl_church ×9
+treasure02 ×8
+c_tower3 ×7
+in_sphinx5 ×7
+ama_dun03 ×5
+gl_step ×5
+in_sphinx3 ×5
+lou_dun02 ×5
+moc_pryd03 ×5
+in_sphinx4 ×4
+c_tower2 ×3
+gl_chyard ×3
+gl_cas02 ×2

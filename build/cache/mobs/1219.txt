@@ -1,0 +1,50 @@
+===== #1219
+← Monstros
+Cavaleiro do Abismo
+#1219 · KNIGHT_OF_ABYSS
+Sombrio 4 Demihuman Grande
+Nível
+79
+HP
+36.140
+Ataque
+1600
+Defesa
+55
+EXP base
+8.469
+EXP classe
+6.268
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rédeas Diversos 100.00%
+Elunium Diversos 73.80%
+Oridecon Diversos 51.80%
+Lança de Gancho [1] Arma 5.00%
+Lâmina Perdida nas Trevas Diversos 1.00%
+Vestimental Nobre [1] Armadura 0.20%
+Espada Larga [2] Arma 0.20%
+Carta Cavaleiro do Abismo Carta 0.20%
+Onde encontrar
+8 mapas · 65 ao mesmo tempo
+gefenia01 ×10
+gefenia02 ×10
+gefenia03 ×10
+gefenia04 ×10
+gl_knt01 ×10
+gl_cas02 ×7
+gl_knt02 ×6
+glast_01 ×2

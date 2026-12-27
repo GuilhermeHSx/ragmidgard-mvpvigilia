@@ -1,0 +1,34 @@
+===== #13404
+Foice de Platina [1]
+#13404 · Platinum_Shotel · Right_Hand
+Arma 1hSword Refinável
+Peso
+150.0
+Compra
+20z
+Venda
+—
+Ataque
+130
+Slots
+1
+Nível mínimo
+55
+Efeito neste servidor
+bonus bCritical,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Massacre Nv 77 2.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Como aparece no jogo
+Foice de Platina [1]
+Arma · 1hSword
+Ataque: 130
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bCritical,50;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 150.0 Compra: 20z #13404

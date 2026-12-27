@@ -1,0 +1,41 @@
+===== #1184
+← Monstros
+Fabre
+#1184 · FABRE_
+Terra 1 Inseto Pequeno
+Nível
+1
+HP
+30
+Ataque
+4
+Defesa
+0
+EXP base
+1
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Felpa Diversos 100.00%
+Trevo Diversos 100.00%
+Erva Verde Curativo 70.00%
+Pluma Diversos 50.00%
+Clava [3] Arma 40.00%
+Clava [4] Arma 16.00%
+Esmeralda Diversos 0.40%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

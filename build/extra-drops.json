@@ -1,0 +1,13 @@
+{
+  "_sobre": "Drops que o servidor entrega por script e que não aparecem na tabela de drop do site. A chance não é publicada: o programa mostra '?'. Fonte de cada um em 'fonte'.",
+  "items": [
+    {
+      "id": 25375,
+      "name": "Âmago",
+      "type": "Diversos",
+      "note": "Só matando no mapa dele · os pets de MVP pedem 30 pra evoluir",
+      "fonte": "tooltip do item no jogo, 25/12/2026",
+      "mobs": [1272, 1418, 1112, 1059, 1630, 1871, 1688]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+===== #1386
+← Monstros
+Dorminhoco
+#1386 · SLEEPER
+Terra 2 Amorfo Médio
+Nível
+67
+HP
+8.237
+Ataque
+593
+Defesa
+49
+EXP base
+3.603
+EXP classe
+2.144
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Areia Molhada Diversos 100.00%
+Torrão de Areia Diversos 100.00%
+Natureza Grandiosa Diversos 100.00%
+Areia Fina Diversos 100.00%
+Minério de Oridecon Diversos 60.00%
+Damascus [2] Arma 1.00%
+Cajado do Hipnotizador [2] Arma 1.00%
+Carta Rochoso Carta 0.20%
+Onde encontrar
+5 mapas · 180 ao mesmo tempo
+yuno_fild06 ×70
+ve_fild05 ×55
+yuno_fild11 ×43
+hu_fild04 ×7
+ve_fild03 ×5

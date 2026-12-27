@@ -1,0 +1,35 @@
+===== #1365
+Sabbath
+#1365 · Sabbath · Both_Hand
+Arma 2hAxe Refinável
+Peso
+230.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Nível mínimo
+44
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bComaRace,RC_Demon,50;
+bonus2 bCriticalAddRace,RC_Undead,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mestre Ferreiro Howard [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Sabbath
+Arma · 2hAxe
+Ataque: 120
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 44
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+bonus2 bComaRace,RC_Demon,50;
+bonus2 bCriticalAddRace,RC_Undead,50;
+Classes: Alchemist, Blacksmith, Crusader, Knight, Merchant, Swordman
+Peso: 230.0 Compra: 20z #1365

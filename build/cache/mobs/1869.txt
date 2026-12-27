@@ -1,0 +1,43 @@
+===== #1869
+← Monstros
+Crânio Flamejante
+#1869 · FLAME_SKULL
+Fantasma 3 Demônio Pequeno
+Nível
+60
+HP
+10.080
+Ataque
+100
+Defesa
+20
+EXP base
+3.000
+EXP classe
+2.600
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Crânio Diversos 100.00%
+Mandíbula Horrenda Diversos 100.00%
+Botas Pretas de Couro Armadura 4.00%
+Rifle Calibre 12 [2] Arma 4.00%
+Carta Crânio Flamejante Carta 0.20%
+Onde encontrar
+4 mapas · 70 ao mesmo tempo
+abbey03 ×25
+abbey01 ×21
+abbey02 ×21
+nameless_n ×3

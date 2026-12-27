@@ -1,0 +1,30 @@
+===== #1127
+Sabre [3]
+#1127 · Saber_ · Right_Hand
+Arma 1hSword Refinável
+Peso
+100.0
+Compra
+49.000z
+Venda
+—
+Ataque
+115
+Slots
+3
+Nível mínimo
+27
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Drake [dica: MVP] Nv 70 60.00%
+Egnigem Cenia Nv 58 4.00%
+Khalitzburg Nv 63 0.40%
+Como aparece no jogo
+Sabre [3]
+Arma · 1hSword
+Ataque: 115
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 27
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 100.0 Compra: 49.000z #1127

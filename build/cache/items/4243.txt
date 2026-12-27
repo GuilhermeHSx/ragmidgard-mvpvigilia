@@ -1,0 +1,22 @@
+===== #4243
+Carta Antonio
+#4243 · Antonio_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus3 bAutoSpellWhenHit,"AL_TELEPORT",1,500;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Antonio Sombrio Miniboss Nv 90 0.01%
+Como aparece no jogo
+Carta Antonio
+Carta
+Efeito neste servidor
+bonus3 bAutoSpellWhenHit,"AL_TELEPORT",1,500;
+Peso: 1.0 Compra: 20z #4243

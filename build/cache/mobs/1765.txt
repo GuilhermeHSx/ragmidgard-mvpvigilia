@@ -1,0 +1,39 @@
+===== #1765
+← Monstros
+Valquíria
+#1765 · G_RANDGRIS
+Miniboss Sagrado 4 Anjo Grande
+Nível
+99
+HP
+1.567.200
+Ataque
+5560
+Defesa
+25
+EXP base
+10.000
+EXP classe
+10.000
+Dano que recebe por elemento
+Sagrado 4
+Neutro 100%
+Água 0%
+Terra 0%
+Fogo 0%
+Vento 0%
+Veneno 0%
+Sagrado -100%
+Sombrio 200%
+Fantasma 0%
+Morto-Vivo 175%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor de Valhalla Diversos 50.00%
+Escudo da Valquíria [1] Armadura 50.00%
+Velha Caixa Roxa Consumível 10.00%
+Onde encontrar
+2 mapas · 3 ao mesmo tempo
+odin_tem03 ×2
+odin_tem02 ×1

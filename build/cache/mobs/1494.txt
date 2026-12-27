@@ -1,0 +1,47 @@
+===== #1494
+← Monstros
+Encouraçado
+#1494 · KIND_OF_BEETLE
+Terra 1 Inseto Pequeno
+Nível
+34
+HP
+1.874
+Ataque
+191
+Defesa
+45
+EXP base
+679
+EXP classe
+442
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Inseto Diversos 100.00%
+Pata de Besouro Diversos 100.00%
+Antenas de Inseto Diversos 100.00%
+Pele de Verme Diversos 100.00%
+Vembrassa [1] Armadura 0.20%
+Carta Encouraçado Carta 0.20%
+Onde encontrar
+7 mapas · 240 ao mesmo tempo
+um_fild04 ×50
+yuno_fild02 ×40
+yuno_fild09 ×40
+yuno_fild10 ×40
+ayo_fild02 ×30
+um_fild02 ×30
+yuno_fild05 ×10

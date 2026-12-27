@@ -1,0 +1,28 @@
+===== #5027
+Chapéu de Mestre Arcano
+#5027 · Wizardry_Hat · Head_Top
+Armadura Refinável
+Peso
+30.0
+Compra
+20z
+Venda
+—
+Defesa
+1
+Efeito neste servidor
+bonus bInt,2;
+bonus bMaxSP,150;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 0.75%
+Como aparece no jogo
+Chapéu de Mestre Arcano
+Armadura
+Defesa: 1
+Efeito neste servidor
+bonus bInt,2;
+bonus bMaxSP,150;
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 30.0 Compra: 20z #5027

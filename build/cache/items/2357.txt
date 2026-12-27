@@ -1,0 +1,41 @@
+===== #2357
+Armadura das Valquírias [1]
+#2357 · Valkyrie_Armor · Armor
+Armadura Refinável
+Peso
+280.0
+Compra
+—
+Venda
+—
+Defesa
+6
+Slots
+1
+Nível mínimo
+1
+Efeito neste servidor
+bonus bAllStats,1;
+bonus bUnbreakableArmor;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus2 bResEff,Eff_Silence,5000;
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus2 bResEff,Eff_Stun,5000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Valquíria Randgris [dica: MVP] Nv 99 7.00%
+Como aparece no jogo
+Armadura das Valquírias [1]
+Armadura
+Defesa: 6
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bAllStats,1;
+bonus bUnbreakableArmor;
+if (BaseClass == Job_Mage || BaseClass == Job_Archer || BaseClass == Job_Acolyte)
+bonus2 bResEff,Eff_Silence,5000;
+else if (BaseClass == Job_Swordman || BaseClass == Job_Merchant || BaseClass == Job_Thief)
+bonus2 bResEff,Eff_Stun,5000;
+Classes: All, Novice, SuperNovice
+Peso: 280.0 #2357

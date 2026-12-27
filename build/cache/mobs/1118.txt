@@ -1,0 +1,53 @@
+===== #1118
+← Monstros
+Flora
+#1118 · FLORA
+Terra 1 Planta Grande
+Nível
+26
+HP
+2.092
+Ataque
+242
+Defesa
+10
+EXP base
+357
+EXP classe
+226
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor de Planta Carnívora Diversos 100.00%
+Caule Diversos 100.00%
+Folha de Aloe Curativo 10.00%
+Flor Cantante Consumível 4.00%
+Aloés Diversos 2.00%
+Girassol Armadura 0.60%
+Rosa Eterna Diversos 0.20%
+Carta Flora Carta 0.20%
+Onde encontrar
+11 mapas · 238 ao mesmo tempo
+mjolnir_11 ×60
+mjolnir_02 ×30
+mjolnir_04 ×30
+mjolnir_10 ×30
+ein_fild07 ×20
+ein_fild10 ×20
+mjolnir_05 ×20
+sec_in02 ×10
+mjolnir_03 ×10
+ein_fild09 ×5
+um_fild02 ×3

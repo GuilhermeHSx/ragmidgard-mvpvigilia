@@ -1,0 +1,42 @@
+===== #1631
+← Monstros
+Chung E
+#1631 · CHUNG_E_
+Vento 2 Demihuman Médio
+Nível
+59
+HP
+23.900
+Ataque
+460
+Defesa
+8
+EXP base
+4.256
+EXP classe
+920
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cyfar Diversos 100.00%
+Mel Curativo 100.00%
+Boneco de Pelúcia Diversos 20.00%
+Bao-Bao Armadura 10.00%
+Soco Inglês [3] Arma 2.00%
+Macarrão Tantan Consumível 2.00%
+Carta Chung E Carta 0.20%
+Onde encontrar
+1 mapa · 5 ao mesmo tempo
+lou_dun03 ×5

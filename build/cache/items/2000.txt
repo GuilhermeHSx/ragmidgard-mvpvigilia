@@ -1,0 +1,45 @@
+===== #2000
+Bastão da Destruição [1]
+#2000 · Destruction_Rod · Both_Hand
+Arma 2hStaff Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Ataque
+130
+Slots
+1
+Nível mínimo
+80
+Efeito neste servidor
+.@r = getrefine();
+bonus bMatkRate,25+(.@r/2);
+bonus bInt,3;
+bonus bAgi,10;
+bonus bUseSPrate,(.@r*2);
+bonus3 bAutoSpellWhenHit,"WZ_JUPITEL",5,(.@r*20);
+bonus2 bCastrate,"HW_MAGICPOWER",-50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Belzebu [dica: MVP] Nv 98 7.00%
+Como aparece no jogo
+Bastão da Destruição [1]
+Arma · 2hStaff
+Ataque: 130
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 80
+Efeito neste servidor
+.@r = getrefine();
+bonus bMatkRate,25+(.@r/2);
+bonus bInt,3;
+bonus bAgi,10;
+bonus bUseSPrate,(.@r*2);
+bonus3 bAutoSpellWhenHit,"WZ_JUPITEL",5,(.@r*20);
+bonus2 bCastrate,"HW_MAGICPOWER",-50;
+Classes: SoulLinker, Wizard
+Peso: 250.0 Compra: 20z #2000

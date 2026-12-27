@@ -1,0 +1,25 @@
+===== #5104
+Venda Sombria
+#5104 · Dark_Blindfold · Head_Mid
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bResEff,Eff_Blind,10000;
+bonus2 bResEff,Eff_Stun,200;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+RSX-0806 Nv 86 33.33%
+Como aparece no jogo
+Venda Sombria
+Armadura
+Efeito neste servidor
+bonus2 bResEff,Eff_Blind,10000;
+bonus2 bResEff,Eff_Stun,200;
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #5104

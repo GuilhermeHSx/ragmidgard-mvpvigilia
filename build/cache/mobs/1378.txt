@@ -1,0 +1,48 @@
+===== #1378
+← Monstros
+Pungus
+#1378 · DEMON_PUNGUS
+Veneno 3 Demônio Pequeno
+Nível
+56
+HP
+7.259
+Ataque
+360
+Defesa
+48
+EXP base
+3.148
+EXP classe
+1.817
+Dano que recebe por elemento
+Veneno 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 125%
+Sombrio 0%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bactérias Diversos 100.00%
+Pó de Bolor Diversos 100.00%
+Gema Amarela Diversos 100.00%
+Areia Estelar de Bruxa Diversos 100.00%
+Carta Pungus Carta 0.20%
+Onde encontrar
+9 mapas · 188 ao mesmo tempo
+ein_fild01 ×55
+ein_fild02 ×30
+hu_fild01 ×30
+yuno_fild06 ×20
+yuno_fild12 ×20
+ein_fild05 ×10
+hu_fild07 ×10
+yuno_fild11 ×10
+hu_fild02 ×3

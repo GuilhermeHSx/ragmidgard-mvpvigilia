@@ -1,0 +1,34 @@
+===== #505
+Poção Azul
+#505 · Blue_Potion
+Curativo
+Peso
+15.0
+Compra
+5.000z
+Venda
+10z
+Efeito neste servidor
+itemheal 0,rand(40,60);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Succubus Nv 85 100.00%
+Pesadelo Miniboss Nv 30 100.00%
+Wyvern Dourado Nv 76 30.00%
+Pesadelo Nv 49 20.00%
+Yakuza Nv 61 12.00%
+Sacerdote Maldito Miniboss Nv 79 10.00%
+Pesadelo Sombrio Nv 78 10.00%
+Minhoca Sage Nv 43 8.00%
+Lagarta Nv 64 2.40%
+Prêmio de MVP de (2)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Doppelganger Nv 72 50.00%
+Tao Gunka Nv 70 33.33%
+Como aparece no jogo
+Poção Azul
+Curativo
+Efeito neste servidor
+itemheal 0,rand(40,60);
+Peso: 15.0 Compra: 5.000z #505

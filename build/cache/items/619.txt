@@ -1,0 +1,25 @@
+===== #619
+Maçã Verde
+#619 · Unripe_Apple
+Consumível
+Peso
+5.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+pet;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Chepet Nv 42 8.00%
+Mastering Miniboss Nv 2 5.00%
+Poring Nv 1 4.00%
+Macaco Mimado Nv 40 4.00%
+Como aparece no jogo
+Maçã Verde
+Consumível
+Efeito neste servidor
+pet;
+Peso: 5.0 Compra: 1.000z #619

@@ -1,0 +1,44 @@
+===== #1302
+← Monstros
+Ilusão das Trevas
+#1302 · DARK_ILLUSION
+Miniboss Morto-Vivo 4 Demônio Grande
+Nível
+77
+HP
+103.631
+Ataque
+1300
+Defesa
+64
+EXP base
+11.163
+EXP classe
+4.181
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Erva Branca Curativo 100.00%
+Mastela Curativo 12.00%
+Bastão Arcano Arma 0.30%
+Capa Velha Armadura 0.30%
+Elmo de Osso Armadura 0.20%
+Espada Larga [2] Arma 0.20%
+Carta Ilusão das Trevas Carta 0.01%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+gl_church ×1
+gld_dun04 ×1

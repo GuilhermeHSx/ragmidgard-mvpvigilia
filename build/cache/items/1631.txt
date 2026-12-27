@@ -1,0 +1,41 @@
+===== #1631
+Vara Sagrada [1]
+#1631 · Holy_Stick · Right_Hand
+Arma Staff Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+50
+Slots
+1
+Nível mínimo
+70
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bMatkRate,15;
+bonus2 bCastrate,"AL_HOLYLIGHT",-25;
+bonus2 bCastrate,"PR_TURNUNDEAD",-25;
+bonus2 bCastrate,"PR_MAGNUS",-25;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Entweihen Crothen Miniboss Nv 90 100.00%
+Como aparece no jogo
+Vara Sagrada [1]
+Arma · Staff
+Ataque: 50
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 70
+Efeito neste servidor
+bonus bAtkEle,Ele_Holy;
+bonus bMatkRate,15;
+bonus2 bCastrate,"AL_HOLYLIGHT",-25;
+bonus2 bCastrate,"PR_TURNUNDEAD",-25;
+bonus2 bCastrate,"PR_MAGNUS",-25;
+Classes: Monk, Priest
+Peso: 50.0 Compra: 20z #1631

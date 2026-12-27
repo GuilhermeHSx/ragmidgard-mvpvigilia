@@ -1,0 +1,42 @@
+===== #1515
+← Monstros
+Filhote Hatii
+#1515 · GARM_BABY
+Água 2 Bruto Médio
+Nível
+61
+HP
+20.199
+Ataque
+680
+Defesa
+34
+EXP base
+1.022
+EXP classe
+2.980
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mamadeira Diversos 100.00%
+Babador Diversos 100.00%
+Cubo de Gelo Diversos 100.00%
+Rosa de Gelo Diversos 20.00%
+Rajada Congelante Nível 5 Consumível 20.00%
+Carta Filhote de Hatii Carta 0.20%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+xmas_dun02 ×1
+xmas_fild01 ×1

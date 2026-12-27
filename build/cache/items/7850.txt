@@ -1,0 +1,25 @@
+===== #7850
+Tronco Especial
+#7850 · Wooden_Block_
+Diversos
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bathory Nv 44 100.00%
+Pé-Grande Nv 25 100.00%
+Lobo do Deserto Nv 27 100.00%
+Deviruchi Nv 46 100.00%
+Congelador Nv 72 100.00%
+Filhote Hatii Nv 61 100.00%
+Goblin Natalino Nv 25 100.00%
+Névoa Nv 38 100.00%
+Sasquatch Nv 30 100.00%
+Como aparece no jogo
+Tronco Especial
+Diversos
+Peso: 10.0 Compra: 20z #7850

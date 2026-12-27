@@ -1,0 +1,45 @@
+===== #1510
+← Monstros
+Poltergeist
+#1510 · HYLOZOIST
+Sombrio 2 Demônio Pequeno
+Nível
+51
+HP
+7.186
+Ataque
+317
+Defesa
+16
+EXP base
+2.314
+EXP classe
+1.297
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espeto Quebrado Diversos 100.00%
+Carretel Diversos 100.00%
+Almofada de Alfinetes Diversos 100.00%
+Ectoplasma Diversos 60.00%
+Boneco de Pelúcia Diversos 16.00%
+Minério de Elunium Diversos 2.00%
+Resmungo Furioso Armadura 0.20%
+Carta Poltergeist Carta 0.20%
+Onde encontrar
+3 mapas · 30 ao mesmo tempo
+nif_fild01 ×10
+nif_fild02 ×10
+niflheim ×10

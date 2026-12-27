@@ -1,0 +1,58 @@
+===== #1082
+← Monstros
+Planta Branca
+#1082 · WHITE_PLANT
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+10
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Branca Curativo 100.00%
+Flor Diversos 100.00%
+Caule Diversos 100.00%
+Escama Afiada Diversos 100.00%
+Folha de Aloe Curativo 10.00%
+Hinalle Diversos 10.00%
+Erva Letal Consumível 4.00%
+Flor Romântica Armadura 0.40%
+Onde encontrar
+16 mapas · 117 ao mesmo tempo
+gef_dun02 ×12
+gef_dun01 ×10
+gef_dun03 ×10
+gon_dun01 ×10
+gon_dun03 ×10
+mosk_dun03 ×10
+ve_fild07 ×10
+pay_dun02 ×6
+pay_dun04 ×6
+orcsdun01 ×5
+orcsdun02 ×5
+pay_dun03 ×5
+yggdrasil01 ×5
+mosk_fild02 ×5
+ve_fild05 ×5
+prt_maze01 ×3

@@ -1,0 +1,25 @@
+===== #4005
+Carta Poring Noel
+#4005 · Poring__Card · Right_Hand
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bAddEle,Ele_Dark,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poring Noel Nv 3 0.20%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Bring it on! Nv 99 4.67%
+Como aparece no jogo
+Carta Poring Noel
+Carta
+Efeito neste servidor
+bonus2 bAddEle,Ele_Dark,20;
+Peso: 1.0 Compra: 20z #4005

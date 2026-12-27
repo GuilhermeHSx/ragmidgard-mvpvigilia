@@ -1,0 +1,47 @@
+===== #1586
+← Monstros
+Gato de Folha
+#1586 · LEAF_CAT
+Terra 1 Bruto Pequeno
+Nível
+38
+HP
+2.396
+Ataque
+266
+Defesa
+5
+EXP base
+165
+EXP classe
+1.212
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha Gigante Diversos 100.00%
+Cauda de Peixe Diversos 100.00%
+Camarão Curativo 100.00%
+Folha de Figo Diversos 100.00%
+Folha de Hinalle Curativo 60.00%
+Limão Curativo 50.00%
+Folha Macia Consumível 4.00%
+Semente de Yggdrasil Curativo 1.00%
+Bolsa Verde de joias Equipamento de Pet 0.60%
+Carta Gato de Folha Carta 0.20%
+Onde encontrar
+3 mapas · 118 ao mesmo tempo
+ayo_dun01 ×65
+ayo_fild02 ×50
+ayo_fild01 ×3

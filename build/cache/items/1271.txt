@@ -1,0 +1,40 @@
+===== #1271
+Lágrimas Sangrentas [2]
+#1271 · Blood_Tears · Both_Hand
+Arma Katar Refinável
+Peso
+170.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Slots
+2
+Nível mínimo
+55
+Efeito neste servidor
+if (getrefine()>=9)
+bonus3 bAutoSpell,"NPC_WIDEBLEEDING",2,30;
+else
+bonus3 bAutoSpell,"NPC_WIDEBLEEDING",1,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.50%
+Skogul Nv 70 1.00%
+Como aparece no jogo
+Lágrimas Sangrentas [2]
+Arma · Katar
+Ataque: 120
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 55
+Efeito neste servidor
+if (getrefine()>=9)
+bonus3 bAutoSpell,"NPC_WIDEBLEEDING",2,30;
+else
+bonus3 bAutoSpell,"NPC_WIDEBLEEDING",1,30;
+Classes: Assassin
+Peso: 170.0 Compra: 20z #1271

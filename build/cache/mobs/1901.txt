@@ -1,0 +1,35 @@
+===== #1901
+← Monstros
+Condor
+#1901 · E_CONDOR
+Sagrado 1 Anjo Pequeno
+Nível
+5
+HP
+8.000
+Ataque
+200
+Defesa
+10
+EXP base
+100
+EXP classe
+100
+Dano que recebe por elemento
+Sagrado 1
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 75%
+Sagrado 0%
+Sombrio 125%
+Fantasma 75%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Engrave Treasure Box Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

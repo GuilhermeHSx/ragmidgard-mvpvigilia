@@ -1,0 +1,41 @@
+===== #1977
+← Monstros
+Metaling Pesado
+#1977 · HEAVY_METALING
+Neutro 1 Amorfo Pequeno
+Nível
+73
+HP
+28.433
+Ataque
+1350
+Defesa
+40
+EXP base
+9.320
+EXP classe
+8.831
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tubo Flexível Diversos 100.00%
+Minério de Ferro Diversos 100.00%
+Ferro Diversos 100.00%
+Jellopy Tamanho Família Diversos 100.00%
+Jubileu Diversos 100.00%
+Parafuso Enferrujado Diversos 40.00%
+Adaga do Perseguidor [3] Arma 1.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

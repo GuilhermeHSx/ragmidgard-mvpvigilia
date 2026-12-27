@@ -1,0 +1,32 @@
+===== #5025
+Elmo Angelical
+#5025 · Helm_Of_Angel · Head_Top
+Armadura Refinável
+Peso
+160.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Nível mínimo
+74
+Efeito neste servidor
+bonus bAgi,1;
+bonus bLuk,1;
+bonus bMdef,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 0.24%
+Como aparece no jogo
+Elmo Angelical
+Armadura
+Defesa: 5
+Nível Mínimo: 74
+Efeito neste servidor
+bonus bAgi,1;
+bonus bLuk,1;
+bonus bMdef,3;
+Peso: 160.0 Compra: 20z #5025

@@ -1,0 +1,43 @@
+===== #1142
+← Monstros
+Esfera Marinha
+#1142 · MARINE_SPHERE
+Água 2 Planta Pequeno
+Nível
+28
+HP
+3.518
+Ataque
+120
+Defesa
+0
+EXP base
+461
+EXP classe
+284
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tendões Diversos 100.00%
+Neurônio Diversos 100.00%
+Gema Azul Diversos 30.00%
+Mangual Pesado [3] Arma 2.00%
+Aquamarina Diversos 2.00%
+Capacete Espacial Equipamento de Pet 2.00%
+Carta Esfera Marinha Carta 0.20%
+Onde encontrar
+2 mapas · 30 ao mesmo tempo
+iz_dun03 ×20
+iz_dun04 ×10

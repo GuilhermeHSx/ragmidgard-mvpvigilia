@@ -1,0 +1,45 @@
+===== #1403
+← Monstros
+Zumbi Atirador
+#1403 · ANTIQUE_FIRELOCK
+Morto-Vivo 2 Morto-Vivo Médio
+Nível
+47
+HP
+3.852
+Ataque
+289
+Defesa
+10
+EXP base
+1.293
+EXP classe
+1.003
+Dano que recebe por elemento
+Morto-Vivo 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 100%
+Veneno -50%
+Sagrado 175%
+Sombrio -50%
+Fantasma 125%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ferro Diversos 100.00%
+Jellopy Tamanho Família Diversos 100.00%
+Batata Doce Assada Curativo 70.00%
+Panaceia Curativo 50.00%
+Erva Amarela Curativo 8.00%
+Ciclone [2] Arma 1.00%
+Maçã de Guilherme Tell Armadura 0.20%
+Carta Zumbi Atirador Carta 0.20%
+Onde encontrar
+3 mapas · 90 ao mesmo tempo
+ama_dun01 ×45
+ama_dun03 ×25
+ama_dun02 ×20

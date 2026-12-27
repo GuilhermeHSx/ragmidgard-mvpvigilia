@@ -1,0 +1,17 @@
+===== #10045
+Pingente de Estrela
+#10045 · C_Twinkle_Star_Button
+PetArmor
+Peso
+1.0
+Compra
+—
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Picky Nv 3 0.60%
+Como aparece no jogo
+Pingente de Estrela
+PetArmor
+Peso: 1.0 #10045

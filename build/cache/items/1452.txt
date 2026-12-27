@@ -1,0 +1,30 @@
+===== #1452
+Guisarme [3]
+#1452 · Guisarme_ · Both_Hand
+Arma 2hSpear Refinável
+Peso
+100.0
+Compra
+13.000z
+Venda
+—
+Ataque
+84
+Slots
+3
+Nível mínimo
+18
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Grifo Miniboss Nv 72 100.00%
+Besouro-Chifre Nv 18 3.00%
+Selo Nv 63 0.20%
+Como aparece no jogo
+Guisarme [3]
+Arma · 2hSpear
+Ataque: 84
+Alcance: 3
+Nível da Arma: 2
+Nível Mínimo: 18
+Classes: Crusader, Knight, Swordman
+Peso: 100.0 Compra: 13.000z #1452

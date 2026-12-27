@@ -1,0 +1,22 @@
+===== #5096
+Máscara do Sicário
+#5096 · Assassin_Mask_ · Head_Low
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Nível mínimo
+70
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Samurai Encarnado [dica: MVP] Nv 71 50.00%
+Byorgue Miniboss Nv 86 0.30%
+Como aparece no jogo
+Máscara do Sicário
+Armadura
+Nível Mínimo: 70
+Classes: Assassin, Priest
+Peso: 10.0 Compra: 20z #5096

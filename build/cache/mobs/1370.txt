@@ -1,0 +1,47 @@
+===== #1370
+← Monstros
+Succubus
+#1370 · SUCCUBUS
+Sombrio 3 Demônio Médio
+Nível
+85
+HP
+16.955
+Ataque
+1268
+Defesa
+54
+EXP base
+5.357
+EXP classe
+4.322
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poção Azul Curativo 100.00%
+Mastela Curativo 60.00%
+Anel de Diamante Armadura 3.00%
+Sapatilha de Cristal Armadura 0.60%
+Máscara de Festa Equipamento de Pet 0.60%
+Coração Puro Consumível 0.20%
+Chifre de Succubus Armadura 0.20%
+Cajado Cabalístico Arma 0.20%
+Carta Succubus Carta 0.20%
+Onde encontrar
+4 mapas · 50 ao mesmo tempo
+gefenia02 ×20
+gefenia01 ×10
+gefenia03 ×10
+gefenia04 ×10

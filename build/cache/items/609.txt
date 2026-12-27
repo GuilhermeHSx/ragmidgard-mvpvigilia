@@ -1,0 +1,20 @@
+===== #609
+Amuleto
+#609 · Amulet
+Consumível
+Peso
+10.0
+Compra
+100z
+Venda
+—
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Yao Jun Nv 56 20.00%
+Necromante Miniboss Nv 88 10.00%
+Munak Nv 30 4.00%
+Bongun Nv 32 3.00%
+Como aparece no jogo
+Amuleto
+Consumível
+Peso: 10.0 Compra: 100z #609

@@ -1,0 +1,45 @@
+===== #1107
+← Monstros
+Filhote de Lobo
+#1107 · DESERT_WOLF_B
+Fogo 1 Bruto Pequeno
+Nível
+9
+HP
+164
+Ataque
+30
+Defesa
+0
+EXP base
+20
+EXP classe
+16
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Couro de Animal Diversos 100.00%
+Carne Curativo 100.00%
+Laranja Curativo 100.00%
+Camisa de Algodão Armadura 40.00%
+Fracon Diversos 17.00%
+Túnica [1] Armadura 16.00%
+Osso Seco Consumível 4.00%
+Asura [3] Arma 1.00%
+Carta Filhote de Lobo do Deserto Carta 0.20%
+Onde encontrar
+2 mapas · 90 ao mesmo tempo
+moc_fild01 ×70
+prt_fild09 ×20

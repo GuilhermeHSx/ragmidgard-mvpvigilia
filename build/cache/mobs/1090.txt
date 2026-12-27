@@ -1,0 +1,45 @@
+===== #1090
+← Monstros
+Mastering
+#1090 · MASTERING
+Miniboss Água 1 Planta Médio
+Nível
+2
+HP
+2.415
+Ataque
+18
+Defesa
+0
+EXP base
+30
+EXP classe
+10
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pérola Diversos 100.00%
+Guardião Angelical [1] Armadura 100.00%
+Maçã Curativo 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Suco de Maçã Curativo 100.00%
+Chifre de Unicórnio Armadura 20.00%
+Maçã Verde Consumível 5.00%
+Carta Mastering Carta 0.01%
+Onde encontrar
+4 mapas · 4 ao mesmo tempo
+prt_maze03 ×1
+xmas_dun01 ×1
+pay_fild04 ×1
+yuno_fild04 ×1

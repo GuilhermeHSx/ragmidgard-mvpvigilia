@@ -1,0 +1,46 @@
+===== #1120
+← Monstros
+Ghostring
+#1120 · GHOSTRING
+Miniboss Fantasma 4 Demônio Médio
+Nível
+18
+HP
+73.300
+Ataque
+82
+Defesa
+0
+EXP base
+101
+EXP classe
+108
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tecido Diversos 100.00%
+Galho Seco Consumível 50.00%
+Faixa de Fantasma Armadura 10.00%
+Espíritos Anciões Nível 5 Consumível 10.00%
+Traje de Gatuno [1] Armadura 5.00%
+Emperium Diversos 3.00%
+Velha Caixa Azul Consumível 1.00%
+Carta Ghostring Carta 0.01%
+Onde encontrar
+4 mapas · 4 ao mesmo tempo
+gld_dun04 ×1
+prt_maze03 ×1
+treasure02 ×1
+pay_fild04 ×1

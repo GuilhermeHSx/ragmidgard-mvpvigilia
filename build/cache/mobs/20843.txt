@@ -1,0 +1,39 @@
+===== #20843
+← Monstros
+Deus do Desespero
+#20843 · ILL_ABYSMAL_WITCH
+[dica: MVP] Sombrio 3 Demônio Grande
+Nível
+99
+HP
+1.600.000
+Ataque
+4305
+Defesa
+51
+EXP base
+1.231.725
+EXP classe
+275.249
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Semente de Yggdrasil Curativo 100.00% [dica: Este item ocupa 5 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 5 slots
+Caixa de Fruto de Yggdrasil(10) Cash 50.00%
+Seguro de Vida Consumível 25.00%
+Caixa de Visuais Consumível 0.80%
+Ovo Surpresa Consumível 0.05%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

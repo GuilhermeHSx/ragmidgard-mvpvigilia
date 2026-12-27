@@ -1,0 +1,49 @@
+===== #1700
+← Monstros
+Anjo da Observação
+#1700 · OBSERVATION
+Miniboss Neutro 4 Anjo Médio
+Nível
+81
+HP
+65.111
+Ataque
+1666
+Defesa
+55
+EXP base
+39.872
+EXP classe
+33.120
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Topázio Diversos 100.00%
+Pena Azul Diversos 50.00%
+Selo Maldito Diversos 10.00%
+Pedra do Sábio Consumível 10.00%
+Ornamento Dourado Diversos 10.00%
+Faixa de Cabelo Armadura 1.00%
+Anel [1] Armadura 0.10%
+Carta Observação Carta 0.01%
+Onde encontrar
+7 mapas · 44 ao mesmo tempo
+tha_t12 ×13
+tha_t07 ×7
+tha_t08 ×5
+tha_t09 ×5
+tha_t10 ×5
+tha_t11 ×5
+tha_t04 ×4

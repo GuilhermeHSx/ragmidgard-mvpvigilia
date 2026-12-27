@@ -1,0 +1,24 @@
+===== #12100
+Nove Caudas Cozidas
+#12100 · Luk_Dish10
+Curativo
+Peso
+5.0
+Compra
+100.000z
+Venda
+—
+Efeito neste servidor
+sc_start SC_LUKFOOD,1200000,10;
+percentheal 14,8;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Detardeurus Miniboss Nv 99 100.00%
+Como aparece no jogo
+Nove Caudas Cozidas
+Curativo
+Efeito neste servidor
+sc_start SC_LUKFOOD,1200000,10;
+percentheal 14,8;
+Peso: 5.0 Compra: 100.000z #12100

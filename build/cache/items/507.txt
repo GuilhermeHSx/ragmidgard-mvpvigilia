@@ -1,0 +1,52 @@
+===== #507
+Erva Vermelha
+#507 · Red_Herb
+Curativo
+Peso
+0.8
+Compra
+18z
+Venda
+—
+Efeito neste servidor
+itemheal rand(18,28),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (41)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Familiar Nv 8 100.00%
+Esporo Nv 16 100.00%
+Esqueleto Arqueiro Nv 31 100.00%
+PecoPeco Nv 19 100.00%
+Jiboia Nv 15 100.00%
+Esqueleto Soldado Nv 29 100.00%
+Picky Nv 3 100.00%
+Picky Nv 4 100.00%
+Muka Nv 17 100.00%
+Poring Noel Nv 3 100.00%
+Lunático Nv 3 100.00%
+Kukre Nv 11 100.00%
+Esqueleto Nv 10 100.00%
+Planta vermelha Nv 1 100.00%
+Libélula Miniboss Nv 8 100.00%
+Eclipse Miniboss Nv 6 100.00%
+Drainliar Nv 24 100.00%
+Poeira Nv 21 100.00%
+Eggyra Nv 24 100.00%
+Frilldora Nv 30 100.00%
+Goblin Nv 25 100.00%
+Goblin Nv 24 100.00%
+Goblin Nv 24 100.00%
+Goblin Nv 23 100.00%
+Goblin Nv 22 100.00%
+Louva-a-Deus Nv 26 100.00%
+Sohee Nv 33 100.00%
+Orc Arqueiro Nv 49 100.00%
+Picky Nv 3 100.00%
+Picky Nv 4 100.00%
+Mostrando 30 de 41.
+Como aparece no jogo
+Erva Vermelha
+Curativo
+Efeito neste servidor
+itemheal rand(18,28),0;
+Peso: 0.8 Compra: 18z #507

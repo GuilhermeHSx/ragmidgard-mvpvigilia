@@ -1,0 +1,29 @@
+===== #561
+Chocolate Branco
+#561 · White_Chocolate
+Curativo
+Peso
+8.0
+Compra
+5.000z
+Venda
+—
+Efeito neste servidor
+itemheal 50,50;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal de Vento Miniboss Nv 1 100.00%
+Cristal de Terra Miniboss Nv 1 100.00%
+Cristal de Fogo Miniboss Nv 1 100.00%
+Cristal de Água Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Como aparece no jogo
+Chocolate Branco
+Curativo
+Efeito neste servidor
+itemheal 50,50;
+Peso: 8.0 Compra: 5.000z #561

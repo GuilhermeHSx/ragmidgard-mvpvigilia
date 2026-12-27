@@ -1,0 +1,22 @@
+===== #4392
+Carta Observação
+#4392 · Observation_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bDex,readparam(bVit)/18;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Anjo da Observação Miniboss Nv 81 0.01%
+Como aparece no jogo
+Carta Observação
+Carta
+Efeito neste servidor
+bonus bDex,readparam(bVit)/18;
+Peso: 1.0 Compra: 20z #4392

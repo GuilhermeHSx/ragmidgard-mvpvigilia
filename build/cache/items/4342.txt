@@ -1,0 +1,26 @@
+===== #4342
+Carta RSX-0806
+#4342 · Rsx_0806_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bVit,3;
+bonus bUnbreakableArmor;
+bonus bNoKnockback;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+RSX-0806 [dica: MVP] Nv 86 0.01%
+Como aparece no jogo
+Carta RSX-0806
+Carta
+Efeito neste servidor
+bonus bVit,3;
+bonus bUnbreakableArmor;
+bonus bNoKnockback;
+Peso: 1.0 Compra: 20z #4342

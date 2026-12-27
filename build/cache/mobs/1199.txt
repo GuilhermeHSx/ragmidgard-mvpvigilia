@@ -1,0 +1,45 @@
+===== #1199
+← Monstros
+Punk
+#1199 · PUNK
+Vento 1 Planta Pequeno
+Nível
+43
+HP
+3.620
+Ataque
+292
+Defesa
+0
+EXP base
+1.699
+EXP classe
+1.033
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Bolor Diversos 100.00%
+Gema Amarela Diversos 100.00%
+Areia Estelar de Bruxa Diversos 100.00%
+Pó de Traça Diversos 100.00%
+Asa de Mosca Consumível 100.00%
+Chupeta Equipamento de Pet 20.00%
+Capuz [1] Armadura 3.00%
+Carta Punk Carta 0.20%
+Onde encontrar
+3 mapas · 160 ao mesmo tempo
+c_tower1 ×70
+ein_fild01 ×50
+c_tower2 ×40

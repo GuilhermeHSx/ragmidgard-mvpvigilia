@@ -1,0 +1,39 @@
+===== #1811
+← Monstros
+Fumacento
+#1811 · G_SMOKIE_
+Terra 1 Bruto Pequeno
+Nível
+18
+HP
+641
+Ataque
+61
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tanga de Tigre Diversos 100.00%
+Aloe Vera Consumível 100.00%
+Sorvete Curativo 100.00%
+Cesto de Palha Diversos 100.00%
+Óculos Escuros Armadura 20.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

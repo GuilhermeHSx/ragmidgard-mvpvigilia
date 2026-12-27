@@ -1,0 +1,28 @@
+===== #2342
+Armadura Legionária [1]
+#2342 · Full_Plate_Armor_ · Armor
+Armadura Refinável
+Peso
+550.0
+Compra
+102.500z
+Venda
+—
+Defesa
+11
+Slots
+1
+Nível mínimo
+70
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lorde Seyren [dica: MVP] Nv 99 100.00%
+Memória de Thanatos [dica: MVP] Nv 99 100.00%
+Cavaleiro Sangrento Miniboss Nv 82 30.00%
+Como aparece no jogo
+Armadura Legionária [1]
+Armadura
+Defesa: 11
+Nível Mínimo: 70
+Classes: Crusader
+Peso: 550.0 Compra: 102.500z #2342

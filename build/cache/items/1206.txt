@@ -1,0 +1,25 @@
+===== #1206
+Punhal
+#1206 · Cutter__ · Right_Hand
+Arma Dagger Refinável
+Peso
+50.0
+Compra
+1.250z
+Venda
+—
+Ataque
+30
+Nível mínimo
+1
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gângster Miniboss Nv 40 100.00%
+Como aparece no jogo
+Punhal
+Arma · Dagger
+Ataque: 30
+Alcance: 1
+Nível da Arma: 1
+Nível Mínimo: 1
+Peso: 50.0 Compra: 1.250z #1206

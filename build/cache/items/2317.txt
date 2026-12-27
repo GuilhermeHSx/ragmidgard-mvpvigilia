@@ -1,0 +1,33 @@
+===== #2317
+Armadura Metálica [1]
+#2317 · Plate_Armor_ · Armor
+Armadura Refinável
+Peso
+450.0
+Compra
+80.000z
+Venda
+—
+Defesa
+10
+Slots
+1
+Nível mínimo
+40
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Doppelganger [dica: MVP] Nv 72 25.00%
+Mula Sem Cabeça Nv 80 1.20%
+Cavaleiro Sangrento Nv 82 1.00%
+Baú do Tesouro Miniboss Nv 99 0.35%
+ArchAngeling Miniboss Nv 60 0.30%
+Golem de Lava Nv 77 0.20%
+Seyren Windsor Nv 91 0.20%
+Egnigem Cenia Nv 58 0.20%
+Como aparece no jogo
+Armadura Metálica [1]
+Armadura
+Defesa: 10
+Nível Mínimo: 40
+Classes: Crusader, Knight, Swordman
+Peso: 450.0 Compra: 80.000z #2317

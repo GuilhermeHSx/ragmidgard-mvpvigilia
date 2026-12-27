@@ -1,0 +1,19 @@
+===== #7154
+Poeira Venenosa
+#7154 · Poison_Powder
+Diversos
+Peso
+1.0
+Compra
+160z
+Venda
+—
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Sapo Venenoso Nv 46 100.00%
+Nuvem Venenosa Nv 42 100.00%
+Quve Nv 40 20.00%
+Como aparece no jogo
+Poeira Venenosa
+Diversos
+Peso: 1.0 Compra: 160z #7154

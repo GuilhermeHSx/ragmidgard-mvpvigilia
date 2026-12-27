@@ -1,0 +1,31 @@
+===== #2345
+Couraça da Fúria Flamejante [1]
+#2345 · Flame_Sprits_Armor_ · Armor
+Armadura Refinável
+Peso
+220.0
+Compra
+136.000z
+Venda
+—
+Defesa
+4
+Slots
+1
+Nível mínimo
+45
+Efeito neste servidor
+bonus bDefEle,Ele_Fire;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ifrit [dica: MVP] Nv 99 10.00%
+Como aparece no jogo
+Couraça da Fúria Flamejante [1]
+Armadura
+Defesa: 4
+Nível Mínimo: 45
+Efeito neste servidor
+bonus bDefEle,Ele_Fire;
+Classes: All, Novice, SuperNovice
+Peso: 220.0 Compra: 136.000z #2345

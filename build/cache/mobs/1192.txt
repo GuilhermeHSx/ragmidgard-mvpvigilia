@@ -1,0 +1,45 @@
+===== #1192
+← Monstros
+Alma Penada
+#1192 · WRAITH
+Morto-Vivo 4 Morto-Vivo Grande
+Nível
+53
+HP
+10.999
+Ataque
+580
+Defesa
+5
+EXP base
+2.199
+EXP classe
+1.099
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tecido Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Asa de Borboleta Consumível 100.00%
+Véu de Noiva Armadura 2.00%
+Manteau Armadura 2.00%
+Diamante de 2 quilates Diversos 1.00%
+Manteau [1] Armadura 0.40%
+Carta Alma Penada Carta 0.20%
+Onde encontrar
+3 mapas · 58 ao mesmo tempo
+gl_chyard ×45
+gef_dun03 ×8
+gl_church ×5

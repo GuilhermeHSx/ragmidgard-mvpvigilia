@@ -1,0 +1,40 @@
+===== #1796
+← Monstros
+Aunoe
+#1796 · AUNOE
+Neutro 4 Demihuman Médio
+Nível
+62
+HP
+21.297
+Ataque
+89
+Defesa
+11
+EXP base
+4.102
+EXP classe
+4.102
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Máscara Branca Diversos 100.00%
+Runa Sangrenta Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Aljava Sagrada Consumível 10.00%
+Mushika [1] Armadura 1.00%
+Sandálias Elegantes [1] Armadura 0.40%
+Grimório Armadura 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

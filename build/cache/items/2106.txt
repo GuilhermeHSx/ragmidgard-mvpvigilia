@@ -1,0 +1,26 @@
+===== #2106
+Escudo [1]
+#2106 · Shield_ · Left_Hand
+Armadura Refinável
+Peso
+130.0
+Compra
+56.000z
+Venda
+—
+Defesa
+6
+Slots
+1
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Orc Herói [dica: MVP] Nv 77 25.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Cornutus Nv 23 1.00%
+Líder Goblin Nv 64 0.40%
+Como aparece no jogo
+Escudo [1]
+Armadura
+Defesa: 6
+Classes: Crusader, Knight, Swordman
+Peso: 130.0 Compra: 56.000z #2106

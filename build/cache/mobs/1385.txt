@@ -1,0 +1,43 @@
+===== #1385
+← Monstros
+Deletério
+#1385 · DELETER_
+Fogo 2 Dragão Médio
+Nível
+65
+HP
+15.168
+Ataque
+446
+Defesa
+52
+EXP base
+3.403
+EXP classe
+2.066
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Dragão Diversos 100.00%
+Canino de Dragão Diversos 100.00%
+Cauda de Dragão Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Cristal de Âmbar Consumível 4.00%
+Carta Deletério Carta 0.20%
+Onde encontrar
+3 mapas · 60 ao mesmo tempo
+mag_dun02 ×40
+hu_fild04 ×10
+hu_fild07 ×10

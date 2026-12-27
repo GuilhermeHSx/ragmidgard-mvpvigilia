@@ -1,0 +1,44 @@
+===== #1071
+← Monstros
+Esqueleto Pirata
+#1071 · PIRATE_SKEL
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+25
+HP
+1.676
+Ataque
+145
+Defesa
+10
+EXP base
+233
+EXP classe
+142
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osso Diversos 100.00%
+Bandana Armadura 50.00%
+Alfanje [3] Arma 50.00%
+Minério de Oridecon Diversos 8.60%
+Osso Seco Consumível 4.00%
+Bandana Pirata Armadura 3.00%
+Receitas de Nível 6 Diversos 1.00%
+Carta Esqueleto Pirata Carta 0.20%
+Onde encontrar
+2 mapas · 63 ao mesmo tempo
+treasure01 ×43
+treasure02 ×20

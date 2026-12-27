@@ -1,0 +1,44 @@
+===== #1206
+← Monstros
+Anolian
+#1206 · ANOLIAN
+Água 2 Peixe Médio
+Nível
+61
+HP
+18.960
+Ataque
+640
+Defesa
+15
+EXP base
+5.900
+EXP classe
+3.700
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Anolian Diversos 100.00%
+Flecha de Cristal Munição 100.00%
+Casca Rija Diversos 100.00%
+Oridecon Diversos 26.80%
+Pano Vermelho Equipamento de Pet 2.00%
+Geleia Real Curativo 1.00%
+Broche [1] Armadura 0.20%
+Carta Anolian Carta 0.20%
+Onde encontrar
+2 mapas · 190 ao mesmo tempo
+gl_sew04 ×100
+cmd_fild03 ×90

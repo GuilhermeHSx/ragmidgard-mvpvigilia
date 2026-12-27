@@ -1,0 +1,27 @@
+===== #5116
+Chapéu de Banana
+#5116 · Banana_Hat · Head_Top
+Armadura Refinável
+Peso
+20.0
+Compra
+20z
+Venda
+—
+Defesa
+1
+Efeito neste servidor
+bonus3 bAutoSpell,"SM_PROVOKE",3,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lady Tanee [dica: MVP] Nv 89 100.00%
+Artilheiro Wootan Nv 39 2.00%
+Guerreiro Wootan Nv 41 1.00%
+Como aparece no jogo
+Chapéu de Banana
+Armadura
+Defesa: 1
+Efeito neste servidor
+bonus3 bAutoSpell,"SM_PROVOKE",3,30;
+Peso: 20.0 Compra: 20z #5116

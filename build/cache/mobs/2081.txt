@@ -1,0 +1,36 @@
+===== #2081
+← Monstros
+Hidra Estranha
+#2081 · E_HYDRA
+Água 2 Planta Pequeno
+Nível
+14
+HP
+660
+Ataque
+22
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esfera de Captura Consumível 4.00%
+Onde encontrar
+1 mapa · 18 ao mesmo tempo
+brasilis ×18

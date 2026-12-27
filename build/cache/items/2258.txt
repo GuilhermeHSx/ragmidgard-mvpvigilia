@@ -1,0 +1,24 @@
+===== #2258
+Chifres Pontudos
+#2258 · Sharp_Gear · Head_Top
+Armadura Refinável
+Peso
+100.0
+Compra
+20z
+Venda
+—
+Defesa
+6
+Nível mínimo
+50
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Doppelganger [dica: MVP] Nv 72 35.00%
+Baú do Tesouro Miniboss Nv 99 0.38%
+Como aparece no jogo
+Chifres Pontudos
+Armadura
+Defesa: 6
+Nível Mínimo: 50
+Peso: 100.0 Compra: 20z #2258

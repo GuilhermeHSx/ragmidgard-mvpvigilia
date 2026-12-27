@@ -1,0 +1,50 @@
+===== #1097
+← Monstros
+Ovo de Andre
+#1097 · ANT_EGG
+Neutro 3 Amorfo Pequeno
+Nível
+4
+HP
+420
+Ataque
+1
+Defesa
+20
+EXP base
+5
+EXP classe
+4
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Diversos 100.00%
+Jellopy Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Garrafa Vazia Diversos 100.00%
+Fracon Diversos 64.00%
+Minério de Ferro Diversos 40.00%
+Carta Ovo de Andre Carta 0.20%
+Onde encontrar
+9 mapas · 177 ao mesmo tempo
+anthell01 ×87
+moc_fild01 ×20
+anthell02 ×15
+moc_fild02 ×10
+moc_fild11 ×10
+moc_fild16 ×10
+moc_fild17 ×10
+moc_fild20 ×10
+moc_fild18 ×5

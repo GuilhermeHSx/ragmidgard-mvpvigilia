@@ -1,0 +1,31 @@
+===== #2336
+Traje de Gatuno [1]
+#2336 · Thief_Clothes_ · Armor
+Armadura Refinável
+Peso
+10.0
+Compra
+74.000z
+Venda
+—
+Defesa
+6
+Slots
+1
+Efeito neste servidor
+bonus bAgi,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ghostring Miniboss Nv 18 5.00%
+Baú do Tesouro Miniboss Nv 99 0.69%
+Eremes Guile Nv 87 0.40%
+Shinobi Nv 69 0.20%
+Como aparece no jogo
+Traje de Gatuno [1]
+Armadura
+Defesa: 6
+Efeito neste servidor
+bonus bAgi,1;
+Classes: Assassin, Ninja, Rogue, Thief
+Peso: 10.0 Compra: 74.000z #2336

@@ -1,0 +1,43 @@
+===== #1197
+← Monstros
+Zumbi Prisioneiro
+#1197 · ZOMBIE_PRISONER
+Morto-Vivo 3 Morto-Vivo Médio
+Nível
+53
+HP
+11.280
+Ataque
+780
+Defesa
+10
+EXP base
+2.635
+EXP classe
+1.724
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Uniforme Velho de Presidiário Diversos 100.00%
+Gema Vermelha Diversos 100.00%
+Bandagem Estragada Diversos 100.00%
+Elunium Diversos 22.40%
+Colher Entortada Diversos 21.00%
+Grilhões Armadura 7.80%
+Bevor Armadura 0.20%
+Carta Zumbi Prisioneiro Carta 0.20%
+Onde encontrar
+1 mapa · 30 ao mesmo tempo
+gl_prison ×30

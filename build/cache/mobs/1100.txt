@@ -1,0 +1,47 @@
+===== #1100
+← Monstros
+Argos
+#1100 · ARGOS
+Veneno 1 Inseto Grande
+Nível
+25
+HP
+1.117
+Ataque
+158
+Defesa
+15
+EXP base
+388
+EXP classe
+188
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Teia de Aranha Diversos 100.00%
+Scell Diversos 100.00%
+Pata de Inseto Diversos 100.00%
+Erva Verde Curativo 100.00%
+Erva Amarela Curativo 50.00%
+Minério de Elunium Diversos 12.20%
+Saia Havaiana Equipamento de Pet 3.00%
+Carta Argos Carta 0.20%
+Onde encontrar
+5 mapas · 123 ao mesmo tempo
+mjolnir_10 ×60
+mjolnir_03 ×20
+mjolnir_05 ×20
+mjolnir_08 ×20
+prt_maze01 ×3

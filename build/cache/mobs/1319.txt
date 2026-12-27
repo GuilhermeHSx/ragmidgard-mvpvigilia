@@ -1,0 +1,46 @@
+===== #1319
+← Monstros
+Congelador
+#1319 · FREEZER
+Água 2 Bruto Médio
+Nível
+72
+HP
+8.636
+Ataque
+671
+Defesa
+55
+EXP base
+3.665
+EXP classe
+2.197
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Tartaruga Diversos 100.00%
+Casca Quebrada Diversos 100.00%
+Cubo de Gelo Diversos 100.00%
+Zargônio Diversos 100.00%
+Cyfar Diversos 100.00%
+Geleia Real Curativo 32.00%
+Lanças de Gelo Nível 5 Consumível 20.00%
+Carta Congelador Carta 0.20%
+Onde encontrar
+4 mapas · 80 ao mesmo tempo
+tur_dun03 ×40
+tur_dun02 ×20
+tur_dun04 ×15
+tur_dun05 ×5

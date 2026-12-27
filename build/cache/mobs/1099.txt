@@ -1,0 +1,46 @@
+===== #1099
+← Monstros
+Argiope
+#1099 · ARGIOPE
+Veneno 1 Inseto Grande
+Nível
+41
+HP
+4.382
+Ataque
+395
+Defesa
+30
+EXP base
+1.797
+EXP classe
+849
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata de Inseto Diversos 100.00%
+Zargônio Diversos 100.00%
+Erva Verde Curativo 100.00%
+Minério de Elunium Diversos 35.00%
+Ametista Diversos 2.00%
+Botas [1] Armadura 1.00%
+Carta Argiope Carta 0.20%
+Onde encontrar
+5 mapas · 133 ao mesmo tempo
+mjolnir_05 ×70
+mjolnir_08 ×30
+mjolnir_04 ×20
+mjolnir_11 ×10
+prt_maze01 ×3

@@ -1,0 +1,60 @@
+===== #616
+Velho Álbum de Cartas
+#616 · Old_Card_Album
+Consumível
+Peso
+5.0
+Compra
+10.000z
+Venda
+—
+Efeito neste servidor
+getgroupitem(IG_CARDALBUM);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (35)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Abelha-Rainha [dica: MVP] Nv 74 100.00%
+Pesar Noturno [dica: MVP] Nv 89 100.00%
+Ktullanux [dica: MVP] Nv 98 100.00%
+Naght Sieger Miniboss Nv 99 100.00%
+Entweihen Crothen Miniboss Nv 90 100.00%
+Amon Ra [dica: MVP] Nv 88 40.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Baú do Tesouro Miniboss Nv 99 10.00%
+Odium de Thanatos Miniboss Nv 92 1.00%
+Despero de Thanatos Miniboss Nv 88 1.00%
+Maero de Thanatos Miniboss Nv 83 1.00%
+Pesar de Thanatos Miniboss Nv 83 1.00%
+Mostrando 30 de 35.
+Prêmio de MVP de (6)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Kiel D-01 Nv 90 33.33%
+Valquíria Randgris Nv 99 33.33%
+Ifrit Nv 99 33.33%
+Sombra de Nidhogg Nv 117 33.33%
+Boitatá Nv 93 33.33%
+Rei Anubis Nv 99 33.33%
+Como aparece no jogo
+Velho Álbum de Cartas
+Consumível
+Efeito neste servidor
+getgroupitem(IG_CARDALBUM);
+Peso: 5.0 Compra: 10.000z #616

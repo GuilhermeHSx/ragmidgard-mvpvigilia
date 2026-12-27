@@ -1,0 +1,17 @@
+===== #10012
+Casca de Ovo Minúscula
+#10012 · Tiny_Egg_Shell
+Equipamento de Pet
+Peso
+0.0
+Compra
+20z
+Venda
+—
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Picky Nv 4 2.00%
+Como aparece no jogo
+Casca de Ovo Minúscula
+Equipamento de Pet
+Peso: 0.0 Compra: 20z #10012

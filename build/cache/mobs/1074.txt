@@ -1,0 +1,46 @@
+===== #1074
+← Monstros
+Molusco
+#1074 · SHELLFISH
+Água 1 Peixe Pequeno
+Nível
+15
+HP
+920
+Ataque
+35
+Defesa
+35
+EXP base
+66
+EXP classe
+44
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Ostra Diversos 100.00%
+Carne de Ostra Diversos 100.00%
+Pedra Diversos 100.00%
+Torrão de Areia Diversos 100.00%
+Minério de Elunium Diversos 3.60%
+Poeira Estelar Diversos 2.00%
+Carta Molusco Carta 0.20%
+Onde encontrar
+5 mapas · 78 ao mesmo tempo
+cmd_fild02 ×40
+cmd_fild04 ×20
+ve_fild07 ×10
+cmd_fild07 ×5
+jawaii ×3

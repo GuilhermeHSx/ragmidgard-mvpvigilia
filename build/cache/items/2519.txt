@@ -1,0 +1,31 @@
+===== #2519
+Manteau de Morrigane
+#2519 · Morrigane's_Manteau · Garment
+Armadura Refinável
+Peso
+60.0
+Compra
+30.000z
+Venda
+—
+Defesa
+3
+Nível mínimo
+61
+Efeito neste servidor
+bonus bLuk,2;
+bonus bFlee2,8;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Memória de Thanatos [dica: MVP] Nv 99 100.00%
+Como aparece no jogo
+Manteau de Morrigane
+Armadura
+Defesa: 3
+Nível Mínimo: 61
+Efeito neste servidor
+bonus bLuk,2;
+bonus bFlee2,8;
+Classes: All, Novice, SuperNovice
+Peso: 60.0 Compra: 30.000z #2519

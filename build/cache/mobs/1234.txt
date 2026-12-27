@@ -1,0 +1,42 @@
+===== #1234
+← Monstros
+Yoyo
+#1234 · PROVOKE_YOYO
+Terra 1 Bruto Pequeno
+Nível
+19
+HP
+879
+Ataque
+71
+Defesa
+0
+EXP base
+135
+EXP classe
+85
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cauda de Yoyo Diversos 100.00%
+Cacau Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Morango Curativo 100.00%
+Laranja Curativo 100.00%
+Erva Amarela Curativo 26.00%
+Boneco de Yoyo Diversos 1.40%
+Carta Yoyo Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

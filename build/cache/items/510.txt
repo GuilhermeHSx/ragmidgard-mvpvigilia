@@ -1,0 +1,42 @@
+===== #510
+Erva Azul
+#510 · Blue_Herb
+Curativo
+Peso
+1.8
+Compra
+60z
+Venda
+—
+Efeito neste servidor
+itemheal 0,rand(15,30);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (21)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pesadelo Nv 49 100.00%
+Planta Azul Nv 1 100.00%
+Planta Brilhante Nv 1 100.00%
+Bode Nv 69 100.00%
+Mavka Nv 63 100.00%
+Pesadelo Miniboss Nv 30 100.00%
+Selo Nv 63 50.00%
+Nereida Nv 40 46.00%
+Coelho Nv 58 40.00%
+Pesadelo Sombrio Nv 78 30.00%
+Wyvern Dourado Nv 76 30.00%
+Megalodon Nv 24 16.00%
+Marin Nv 15 15.00%
+Cãibra Nv 56 14.00%
+Esporo Venenoso Nv 19 12.00%
+Esporo Nv 16 10.00%
+Yeti Nv 60 10.00%
+Les Nv 39 10.00%
+Espírito do Ar Nv 70 10.00%
+Vento da Colina Nv 45 2.00%
+Siroma Nv 42 2.00%
+Como aparece no jogo
+Erva Azul
+Curativo
+Efeito neste servidor
+itemheal 0,rand(15,30);
+Peso: 1.8 Compra: 60z #510

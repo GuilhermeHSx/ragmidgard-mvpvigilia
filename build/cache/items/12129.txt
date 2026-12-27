@@ -1,0 +1,22 @@
+===== #12129
+Kit de Culinária Fantástico
+#12129 · Fantastic_Cooking_Kits
+Consumível
+Peso
+7.0
+Compra
+10.000z
+Venda
+—
+Efeito neste servidor
+cooking 15;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lady Tanee [dica: MVP] Nv 89 100.00%
+Como aparece no jogo
+Kit de Culinária Fantástico
+Consumível
+Efeito neste servidor
+cooking 15;
+Peso: 7.0 Compra: 10.000z #12129

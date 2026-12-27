@@ -1,0 +1,40 @@
+===== #1878
+← Monstros
+Planta Brilhante
+#1878 · E_SHINING_PLANT
+Sagrado 1 Planta Pequeno
+Nível
+1
+HP
+20
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Sagrado 1
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 75%
+Sagrado 0%
+Sombrio 125%
+Fantasma 75%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor do Amor Diversos 100.00%
+Escama Afiada Diversos 100.00%
+Erva Verde Curativo 100.00%
+Erva Vermelha Curativo 100.00%
+Erva Amarela Curativo 100.00%
+Felpa Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

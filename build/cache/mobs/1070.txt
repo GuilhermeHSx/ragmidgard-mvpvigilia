@@ -1,0 +1,46 @@
+===== #1070
+← Monstros
+Kukre
+#1070 · KUKRE
+Água 1 Peixe Pequeno
+Nível
+11
+HP
+507
+Ataque
+28
+Defesa
+15
+EXP base
+38
+EXP classe
+28
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Verme Diversos 100.00%
+Ração para Monstros Curativo 100.00%
+Erva Vermelha Curativo 100.00%
+Antenas de Inseto Diversos 90.00%
+Garleta Diversos 80.00%
+Cristal Azul Diversos 6.00%
+Minhoca Boa-Pinta Consumível 4.00%
+Carta Kukre Carta 0.20%
+Onde encontrar
+4 mapas · 105 ao mesmo tempo
+iz_dun01 ×50
+treasure01 ×20
+treasure02 ×20
+iz_dun00 ×15

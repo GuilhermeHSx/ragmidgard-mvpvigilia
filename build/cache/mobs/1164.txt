@@ -1,0 +1,44 @@
+===== #1164
+← Monstros
+Réquiem
+#1164 · REQUIEM
+Sombrio 1 Demihuman Médio
+Nível
+35
+HP
+3.089
+Ataque
+220
+Defesa
+0
+EXP base
+800
+EXP classe
+458
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zargônio Diversos 100.00%
+Mandíbula Horrenda Diversos 100.00%
+Espólio Diversos 100.00%
+Velha Caixa Azul Consumível 7.00%
+Capote [1] Armadura 2.00%
+Emperium Diversos 0.20%
+Receitas de Nível 6 Diversos 0.20%
+Carta Réquiem Carta 0.20%
+Onde encontrar
+2 mapas · 70 ao mesmo tempo
+in_sphinx2 ×50
+in_sphinx1 ×20

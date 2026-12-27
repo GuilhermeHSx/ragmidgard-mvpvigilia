@@ -1,0 +1,44 @@
+===== #1069
+← Monstros
+Peixe-Espada
+#1069 · SWORD_FISH
+Água 2 Peixe Grande
+Nível
+30
+HP
+4.299
+Ataque
+168
+Defesa
+5
+EXP base
+1.251
+EXP classe
+638
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escama Aquática Diversos 100.00%
+Guelra Diversos 100.00%
+Minério de Elunium Diversos 10.00%
+Minério de Oridecon Diversos 6.60%
+Kataná [4] Arma 5.00%
+Gelo Místico Diversos 2.00%
+Chifre de Unicórnio Armadura 0.40%
+Carta Peixe-Espada Carta 0.20%
+Onde encontrar
+2 mapas · 50 ao mesmo tempo
+iz_dun03 ×40
+iz_dun04 ×10

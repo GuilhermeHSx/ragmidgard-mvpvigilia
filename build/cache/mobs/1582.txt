@@ -1,0 +1,44 @@
+===== #1582
+← Monstros
+Deviling
+#1582 · DEVILING
+Miniboss Sombrio 4 Demônio Médio
+Nível
+31
+HP
+64.500
+Ataque
+135
+Defesa
+5
+EXP base
+211
+EXP classe
+412
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pequena Asa Maligna Diversos 100.00%
+Zargônio Diversos 100.00%
+Maçã Curativo 100.00%
+Asas de Demônio Armadura 10.00%
+Tintura Preta Diversos 10.00%
+Espíritos Anciões Nível 3 Consumível 10.00%
+Lâmina Perdida nas Trevas Diversos 0.10%
+Carta Deviling Carta 0.01%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+pay_fild04 ×1
+yuno_fild03 ×1

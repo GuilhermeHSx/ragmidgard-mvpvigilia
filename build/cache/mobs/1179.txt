@@ -1,0 +1,50 @@
+===== #1179
+← Monstros
+Sussurro
+#1179 · WHISPER
+Fantasma 3 Demônio Pequeno
+Nível
+34
+HP
+1.796
+Ataque
+180
+Defesa
+0
+EXP base
+591
+EXP classe
+599
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tecido Diversos 100.00%
+Poeira Estelar Diversos 30.00%
+Caixão Tenebroso Consumível 4.00%
+Manto Prateado [1] Armadura 2.00%
+Auréola Brilhante Equipamento de Pet 0.60%
+Auréola Armadura 0.20%
+Carta Sussurro Carta 0.20%
+Onde encontrar
+9 mapas · 144 ao mesmo tempo
+gl_sew01 ×40
+ayo_dun02 ×20
+gef_dun02 ×20
+treasure01 ×15
+treasure02 ×14
+alde_dun04 ×10
+ayo_dun01 ×10
+gl_cas01 ×10
+c_tower4 ×5

@@ -1,0 +1,18 @@
+===== #7320
+Poeira Poluente
+#7320 · Air_Pollutant
+Diversos
+Peso
+1.0
+Compra
+256z
+Venda
+—
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Nuvem Tóxica Nv 35 100.00%
+Nuvem Venenosa Nv 42 100.00%
+Como aparece no jogo
+Poeira Poluente
+Diversos
+Peso: 1.0 Compra: 256z #7320

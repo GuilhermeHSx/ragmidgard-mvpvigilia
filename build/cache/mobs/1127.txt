@@ -1,0 +1,46 @@
+===== #1127
+← Monstros
+Hode
+#1127 · HODE
+Terra 2 Bruto Médio
+Nível
+26
+HP
+2.282
+Ataque
+146
+Defesa
+0
+EXP base
+550
+EXP classe
+300
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pele de Minhoca Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Vida Verdejante Diversos 24.00%
+Minério de Elunium Diversos 16.00%
+Minhoca Gorducha Consumível 4.00%
+Espada Citadina [2] Arma 2.00%
+Tolice do Cego Diversos 0.20%
+Carta Hode Carta 0.20%
+Onde encontrar
+4 mapas · 143 ao mesmo tempo
+moc_fild17 ×100
+moc_fild16 ×30
+moc_fild11 ×10
+cmd_fild09 ×3

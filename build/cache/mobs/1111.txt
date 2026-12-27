@@ -1,0 +1,55 @@
+===== #1111
+← Monstros
+Drainliar
+#1111 · DRAINLIAR
+Sombrio 2 Bruto Pequeno
+Nível
+24
+HP
+1.162
+Ataque
+74
+Defesa
+0
+EXP base
+431
+EXP classe
+176
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dente de Morcego Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Asa de Morcego Vermelho Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Emveretarcon Diversos 12.00%
+Biscoito de Morcego Curativo 10.00%
+Minério de Oridecon Diversos 8.00%
+Peridoto Diversos 4.00%
+Carta Drainliar Carta 0.20%
+Onde encontrar
+13 mapas · 275 ao mesmo tempo
+alde_dun03 ×55
+alde_dun01 ×40
+in_sphinx1 ×40
+gef_dun01 ×20
+mjo_dun02 ×20
+moc_pryd02 ×20
+orcsdun02 ×20
+prt_sewb4 ×20
+in_sphinx2 ×15
+gl_sew04 ×10
+moc_pryd03 ×5
+orcsdun01 ×5
+pay_dun01 ×5

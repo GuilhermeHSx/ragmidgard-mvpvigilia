@@ -1,0 +1,44 @@
+===== #1918
+← Monstros
+Sombra da Inveja
+#1918 · MOROCC_1
+Miniboss Sombrio 1 Anjo Grande
+Nível
+97
+HP
+190.000
+Ataque
+7000
+Defesa
+20
+EXP base
+61.000
+EXP classe
+140.000
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal da Escuridão Diversos 100.00%
+Fragmento da Escuridão Diversos 100.00%
+Brigan Diversos 100.00%
+Elunium Diversos 16.00%
+Nêmesis Arma 2.00%
+Spiritus Sancti Armadura 1.00%
+Manteau de Diabolus [1] Armadura 0.30%
+Onde encontrar
+3 mapas · 107 ao mesmo tempo
+moc_fild22 ×60
+moc_fild21 ×46
+moc_fild20 ×1

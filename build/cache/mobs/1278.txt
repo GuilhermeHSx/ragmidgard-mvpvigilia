@@ -1,0 +1,43 @@
+===== #1278
+← Monstros
+Golem Estalactítico
+#1278 · STALACTIC_GOLEM
+Neutro 4 Amorfo Grande
+Nível
+60
+HP
+18.700
+Ataque
+950
+Defesa
+50
+EXP base
+5.808
+EXP classe
+2.695
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Monte de Lama Diversos 100.00%
+Brigan Diversos 100.00%
+Fragmento Estelar Diversos 50.00%
+Minério de Elunium Diversos 50.00%
+Elunium Diversos 32.60%
+Natureza Grandiosa Diversos 6.00%
+Carta Golem Estalactítico Carta 0.20%
+Onde encontrar
+2 mapas · 111 ao mesmo tempo
+beach_dun2 ×65
+moc_fild21 ×46

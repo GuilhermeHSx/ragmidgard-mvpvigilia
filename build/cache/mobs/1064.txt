@@ -1,0 +1,43 @@
+===== #1064
+← Monstros
+Megalodon
+#1064 · MEGALODON
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+24
+HP
+1.648
+Ataque
+155
+Defesa
+0
+EXP base
+215
+EXP classe
+132
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escama Fétida Diversos 100.00%
+Osso Diversos 100.00%
+Gema Azul Diversos 24.00%
+Erva Azul Curativo 16.00%
+Peixe Podre Consumível 4.00%
+Ametista Diversos 2.00%
+Velha Caixa Azul Consumível 0.40%
+Carta Megalodon Carta 0.20%
+Onde encontrar
+1 mapa · 30 ao mesmo tempo
+beach_dun3 ×30

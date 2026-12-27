@@ -1,0 +1,21 @@
+===== #7326
+Líquido Fluorescente
+#7326 · Fluorescent_Liquid
+Diversos
+Peso
+1.0
+Compra
+712z
+Venda
+—
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ungoliant Nv 69 100.00%
+Elemental da Água Nv 83 100.00%
+Rhyncho Nv 85 100.00%
+Phylla Nv 85 100.00%
+Porcellio Nv 28 6.00%
+Como aparece no jogo
+Líquido Fluorescente
+Diversos
+Peso: 1.0 Compra: 712z #7326

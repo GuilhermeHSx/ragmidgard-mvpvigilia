@@ -1,0 +1,38 @@
+===== #13039
+Adaga de Marfim [2]
+#13039 · Ivory_Knife · Right_Hand
+Arma Dagger Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+130
+Slots
+2
+Nível mínimo
+50
+Efeito neste servidor
+bonus bAgi,2;
+bonus bAspdRate,3;
+bonus2 bAddEff,Eff_Bleeding,300;
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mamute Rochoso Miniboss Nv 115 40.00%
+Como aparece no jogo
+Adaga de Marfim [2]
+Arma · Dagger
+Ataque: 130
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus bAgi,2;
+bonus bAspdRate,3;
+bonus2 bAddEff,Eff_Bleeding,300;
+bonus3 bAutoSpell,"NPC_CRITICALWOUND",1,30;
+Peso: 70.0 Compra: 20z #13039

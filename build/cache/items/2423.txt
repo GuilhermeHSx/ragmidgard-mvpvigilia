@@ -1,0 +1,33 @@
+===== #2423
+Sapatos Divergentes
+#2423 · Variant_Shoes · Shoes
+Armadura Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Nível mínimo
+85
+Efeito neste servidor
+bonus bMaxHPRate,20-getrefine();
+bonus bMaxSPRate,20-getrefine();
+bonus bDef,getrefine()/2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Belzebu [dica: MVP] Nv 98 7.00%
+Como aparece no jogo
+Sapatos Divergentes
+Armadura
+Defesa: 3
+Nível Mínimo: 85
+Efeito neste servidor
+bonus bMaxHPRate,20-getrefine();
+bonus bMaxSPRate,20-getrefine();
+bonus bDef,getrefine()/2;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 20z #2423

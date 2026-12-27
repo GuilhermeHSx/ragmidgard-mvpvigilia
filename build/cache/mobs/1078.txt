@@ -1,0 +1,81 @@
+===== #1078
+← Monstros
+Planta vermelha
+#1078 · RED_PLANT
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+10
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Vermelha Curativo 100.00%
+Flor Diversos 100.00%
+Broto Diversos 100.00%
+Caule Diversos 100.00%
+Felpa Diversos 100.00%
+Escama Afiada Diversos 60.00%
+Menta Diversos 10.00%
+Flor Romântica Armadura 0.40%
+Onde encontrar
+39 mapas · 388 ao mesmo tempo
+ein_fild10 ×20
+pay_dun03 ×16
+pay_dun00 ×15
+yggdrasil01 ×15
+gef_fild05 ×15
+yuno_fild01 ×15
+yuno_fild03 ×15
+gef_dun00 ×12
+pay_dun01 ×10
+pay_dun04 ×10
+ein_fild04 ×10
+ein_fild06 ×10
+ein_fild07 ×10
+ein_fild08 ×10
+ein_fild09 ×10
+lhz_fild01 ×10
+lhz_fild03 ×10
+mjolnir_05 ×10
+ve_fild01 ×10
+ve_fild02 ×10
+ve_fild03 ×10
+yuno_fild02 ×10
+yuno_fild04 ×10
+yuno_fild05 ×10
+yuno_fild06 ×10
+yuno_fild07 ×10
+yuno_fild08 ×10
+yuno_fild09 ×10
+yuno_fild11 ×10
+pay_dun02 ×9
+mjolnir_02 ×6
+gon_dun01 ×5
+prt_maze01 ×5
+prt_maze03 ×5
+um_dun02 ×5
+ra_fild11 ×5
+ra_fild12 ×5
+um_fild02 ×5
+um_fild04 ×5

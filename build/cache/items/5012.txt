@@ -1,0 +1,22 @@
+===== #5012
+Capelo
+#5012 · Ph.D_Hat · Head_Top
+Armadura Refinável
+Peso
+20.0
+Compra
+20z
+Venda
+—
+Defesa
+3
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Serpente Suprema [dica: MVP] Nv 73 8.00%
+Minhoca Sage Nv 43 0.20%
+Como aparece no jogo
+Capelo
+Armadura
+Defesa: 3
+Classes: All, Novice, SuperNovice
+Peso: 20.0 Compra: 20z #5012

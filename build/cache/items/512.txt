@@ -1,0 +1,37 @@
+===== #512
+Maçã
+#512 · Apple
+Curativo
+Peso
+2.0
+Compra
+15z
+Venda
+—
+Efeito neste servidor
+itemheal rand(16,22),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (16)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Poring Nv 1 100.00%
+Poring Noel Nv 3 100.00%
+Lunático Nv 3 100.00%
+Mastering Miniboss Nv 2 100.00%
+Drops Nv 3 100.00%
+Chepet Nv 42 100.00%
+Deviling Miniboss Nv 31 100.00%
+Macaco Mimado Nv 40 100.00%
+Stapo Nv 23 100.00%
+Gourd Miniboss Nv 12 100.00%
+Poring Nv 1 100.00%
+Poporing Nv 14 50.50%
+Estrela do Mar Nv 18 20.00%
+Artilheiro Wootan Nv 39 20.00%
+Zipper Nv 35 18.00%
+Angeling Miniboss Nv 20 2.80%
+Como aparece no jogo
+Maçã
+Curativo
+Efeito neste servidor
+itemheal rand(16,22),0;
+Peso: 2.0 Compra: 15z #512

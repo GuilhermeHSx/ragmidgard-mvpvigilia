@@ -1,0 +1,28 @@
+===== #1114
+Cimitarra [3]
+#1114 · Scimiter_ · Right_Hand
+Arma 1hSword Refinável
+Peso
+70.0
+Compra
+17.000z
+Venda
+—
+Ataque
+85
+Slots
+3
+Nível mínimo
+14
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Executor Miniboss Nv 65 6.00%
+Como aparece no jogo
+Cimitarra [3]
+Arma · 1hSword
+Ataque: 85
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 14
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Novice, Rogue, SuperNovice, Swordman, Thief
+Peso: 70.0 Compra: 17.000z #1114

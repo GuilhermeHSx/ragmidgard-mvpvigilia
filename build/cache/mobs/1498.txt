@@ -1,0 +1,45 @@
+===== #1498
+← Monstros
+Artilheiro Wootan
+#1498 · WOOTAN_SHOOTER
+Terra 2 Demihuman Médio
+Nível
+39
+HP
+3.977
+Ataque
+84
+Defesa
+10
+EXP base
+886
+EXP classe
+453
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Estilingue Diversos 100.00%
+Elástico Diversos 100.00%
+Banana Curativo 100.00%
+Pedra Diversos 100.00%
+Maçã Curativo 20.00%
+Cacau Diversos 20.00%
+Chapéu de Banana Armadura 2.00%
+Carta Artilheiro Wootan Carta 0.20%
+Onde encontrar
+3 mapas · 40 ao mesmo tempo
+um_dun02 ×20
+um_dun01 ×10
+um_fild04 ×10

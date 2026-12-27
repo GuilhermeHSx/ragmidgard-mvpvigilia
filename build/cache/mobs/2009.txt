@@ -1,0 +1,35 @@
+===== #2009
+← Monstros
+Woomawang
+#2009 · WOOMAWANG_
+Fantasma 2 Demônio Médio
+Nível
+82
+HP
+2.000.000
+Ataque
+16000
+Defesa
+40
+EXP base
+100.000
+EXP classe
+100.000
+Dano que recebe por elemento
+Fantasma 2
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 150%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Devil's Cattle Ring Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

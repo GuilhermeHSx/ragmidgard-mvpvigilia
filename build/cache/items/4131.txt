@@ -1,0 +1,22 @@
+===== #4131
+Carta Flor do Luar
+#4131 · Moonlight_Flower_Card · Shoes
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bSpeedRate,25;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor do Luar [dica: MVP] Nv 67 0.01%
+Como aparece no jogo
+Carta Flor do Luar
+Carta
+Efeito neste servidor
+bonus bSpeedRate,25;
+Peso: 1.0 Compra: 20z #4131

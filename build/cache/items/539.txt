@@ -1,0 +1,33 @@
+===== #539
+Pedaço de Bolo
+#539 · Piece_Of_Cake
+Curativo
+Peso
+10.0
+Compra
+3.000z
+Venda
+—
+Efeito neste servidor
+itemheal rand(270,330),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (12)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Presente Nv 38 100.00%
+Cristal de Vento Miniboss Nv 1 100.00%
+Cristal de Terra Miniboss Nv 1 100.00%
+Cristal de Fogo Miniboss Nv 1 100.00%
+Cristal de Água Miniboss Nv 1 100.00%
+Baba-Yaga Nv 49 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Cristal Miniboss Nv 1 100.00%
+Antonio Nv 10 10.00%
+Presente das Trevas Nv 94 10.00%
+Como aparece no jogo
+Pedaço de Bolo
+Curativo
+Efeito neste servidor
+itemheal rand(270,330),0;
+Peso: 10.0 Compra: 3.000z #539

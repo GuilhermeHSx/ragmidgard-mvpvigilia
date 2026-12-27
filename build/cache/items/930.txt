@@ -1,0 +1,23 @@
+===== #930
+Bandagem Estragada
+#930 · Rotten_Bandage
+Diversos
+Peso
+1.0
+Compra
+350z
+Venda
+—
+Dropado por (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Verit Nv 38 100.00%
+Múmia Nv 37 100.00%
+Anubis Nv 75 100.00%
+Esqueleto Prisioneiro Nv 52 100.00%
+Zumbi Prisioneiro Nv 53 100.00%
+Múmia Anciã Nv 64 100.00%
+Dragão Mutante Miniboss Nv 65 50.00%
+Como aparece no jogo
+Bandagem Estragada
+Diversos
+Peso: 1.0 Compra: 350z #930

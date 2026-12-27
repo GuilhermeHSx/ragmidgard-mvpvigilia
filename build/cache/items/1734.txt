@@ -1,0 +1,32 @@
+===== #1734
+Arco de Orc
+#1734 · Orc_Archer_Bow · Both_Hand
+Arma Bow Refinável
+Peso
+160.0
+Compra
+20z
+Venda
+—
+Ataque
+120
+Nível mínimo
+65
+Efeito neste servidor
+bonus2 bAddMonsterDropItem,1753,2000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 1.50%
+Orc Arqueiro Nv 49 0.40%
+Como aparece no jogo
+Arco de Orc
+Arma · Bow
+Ataque: 120
+Alcance: 5
+Nível da Arma: 3
+Nível Mínimo: 65
+Efeito neste servidor
+bonus2 bAddMonsterDropItem,1753,2000;
+Classes: Archer, BardDancer, Hunter, Rogue
+Peso: 160.0 Compra: 20z #1734

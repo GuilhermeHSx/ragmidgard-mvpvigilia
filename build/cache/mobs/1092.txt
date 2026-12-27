@@ -1,0 +1,46 @@
+===== #1092
+← Monstros
+Lobo Errante
+#1092 · VAGABOND_WOLF
+Miniboss Terra 1 Bruto Médio
+Nível
+24
+HP
+12.240
+Ataque
+135
+Defesa
+10
+EXP base
+247
+EXP classe
+176
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Lobo Diversos 100.00%
+Topázio Diversos 100.00%
+Cardigã Angelical [1] Armadura 100.00%
+Chapéu do Velho Oeste Armadura 20.00%
+Lâmina de Poeira Estelar [1] Arma 10.00%
+Suco de Monstro Consumível 5.00%
+Peridoto Diversos 1.00%
+Carta Lobo Errante Carta 0.01%
+Onde encontrar
+4 mapas · 4 ao mesmo tempo
+gld_dun01 ×1
+prt_maze01 ×1
+prt_maze03 ×1
+moc_fild03 ×1

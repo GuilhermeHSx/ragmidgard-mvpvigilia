@@ -1,0 +1,20 @@
+===== #931
+Amuleto dos Orcs
+#931 · Orcish_Voucher
+Diversos
+Peso
+1.0
+Compra
+142z
+Venda
+—
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Guerreiro Orc Nv 24 100.00%
+Grand Orc Nv 52 100.00%
+Orc Fumante Nv 24 100.00%
+Orc Natalino Nv 24 100.00%
+Como aparece no jogo
+Amuleto dos Orcs
+Diversos
+Peso: 1.0 Compra: 142z #931

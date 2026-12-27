@@ -1,0 +1,49 @@
+===== #1115
+← Monstros
+Eddga
+#1115 · EDDGA
+[dica: MVP] Fogo 1 Bruto Grande
+Nível
+65
+HP
+152.000
+Ataque
+1215
+Defesa
+15
+EXP base
+25.025
+EXP classe
+12.870
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mel Curativo 100.00%
+Elunium Diversos 100.00%
+Katar da Chama Impetuosa Arma 50.00%
+Cachimbo Armadura 25.00%
+Pata de Tigre Diversos 25.00%
+Língua de Fogo Arma 15.00%
+Krieg [3] Arma 10.00%
+Carta Eddga Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Pele de Tigre 33.33%
+Pata de Tigre 33.33%
+Coração Flamejante 33.33%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+gld_dun01 ×1
+pay_fild11 ×1

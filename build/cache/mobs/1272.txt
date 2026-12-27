@@ -1,0 +1,49 @@
+===== #1272
+← Monstros
+Senhor das Trevas
+#1272 · DARK_LORD
+[dica: MVP] Morto-Vivo 4 Demônio Grande
+Nível
+80
+HP
+720.000
+Ataque
+2800
+Defesa
+30
+EXP base
+65.780
+EXP classe
+45.045
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Elunium Diversos 100.00%
+Bastão Arcano Arma 80.00%
+Adaga Sinistra Arma 30.00%
+Vestimenta Arcana Armadura 30.00%
+Kronos Arma 10.00%
+Capa do Marquês Armadura 10.00%
+Elmo de Osso [1] Armadura 1.00%
+Carta Senhor das Trevas Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Crânio 41.67%
+Velha Caixa Roxa 41.67%
+Chapéu de Freira 16.67%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+gl_chyard ×1
+gld_dun04 ×1

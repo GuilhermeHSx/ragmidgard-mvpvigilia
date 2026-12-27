@@ -1,0 +1,48 @@
+===== #1312
+← Monstros
+General Tartaruga
+#1312 · TURTLE_GENERAL
+[dica: MVP] Terra 2 Bruto Grande
+Nível
+97
+HP
+320.700
+Ataque
+2438
+Defesa
+50
+EXP base
+18.202
+EXP classe
+9.800
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casca Quebrada Diversos 100.00%
+Receitas de Nível 9 Diversos 20.00%
+Espada Imaterial Arma 8.00%
+Bardiche [1] Arma 0.90%
+Taco Arma 0.80%
+Machado de Combate [1] Arma 0.50%
+União da Tribo Consumível 0.10%
+Carta General Tartaruga Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Casco de Tartaruga 33.33%
+Fruto de Yggdrasil 33.33%
+Velha Caixa Roxa 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+tur_dun04 ×1

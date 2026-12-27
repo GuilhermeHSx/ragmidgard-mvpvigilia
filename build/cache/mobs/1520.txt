@@ -1,0 +1,38 @@
+===== #1520
+← Monstros
+Bolinho de Massa
+#1520 · BOILED_RICE
+Água 1 Planta Médio
+Nível
+15
+HP
+400
+Ataque
+49
+Defesa
+0
+EXP base
+84
+EXP classe
+45
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bolinho de Arroz Curativo 100.00%
+Boneco de Bolinho de Arroz Diversos 100.00%
+Grama Diversos 100.00%
+Folha Gigante Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

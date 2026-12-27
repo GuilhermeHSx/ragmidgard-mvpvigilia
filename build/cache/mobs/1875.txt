@@ -1,0 +1,36 @@
+===== #1875
+← Monstros
+Rei morto
+#1875 · TRISTAN_3RD
+Morto-Vivo 4 Morto-Vivo Médio
+Nível
+80
+HP
+43.000
+Ataque
+1366
+Defesa
+25
+EXP base
+1
+EXP classe
+1
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coroa Quebrada Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

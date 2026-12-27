@@ -1,0 +1,37 @@
+===== #2111
+Spiritus Sancti
+#2111 · Herald_Of_GOD · Left_Hand
+Armadura Refinável
+Peso
+160.0
+Compra
+128.000z
+Venda
+—
+Defesa
+5
+Nível mínimo
+83
+Efeito neste servidor
+bonus bVit,3;
+bonus bInt,2;
+bonus bMdef,3;
+bonus bUnbreakableShield;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ktullanux [dica: MVP] Nv 98 100.00%
+Bafomé [dica: MVP] Nv 68 50.00%
+Sombra da Inveja Miniboss Nv 97 1.00%
+Como aparece no jogo
+Spiritus Sancti
+Armadura
+Defesa: 5
+Nível Mínimo: 83
+Efeito neste servidor
+bonus bVit,3;
+bonus bInt,2;
+bonus bMdef,3;
+bonus bUnbreakableShield;
+Classes: Crusader
+Peso: 160.0 Compra: 128.000z #2111

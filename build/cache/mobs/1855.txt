@@ -1,0 +1,42 @@
+===== #1855
+← Monstros
+Esporo Venenoso
+#1855 · E_POISONSPORE
+Veneno 1 Planta Médio
+Nível
+19
+HP
+665
+Ataque
+89
+Defesa
+0
+EXP base
+186
+EXP classe
+93
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esporo Venenoso Diversos 100.00%
+Erva Verde Curativo 100.00%
+Esporo de Cogumelo Diversos 100.00%
+Geleia de Morango Diversos 12.00%
+Karvodailnirol Diversos 10.00%
+Chapéu [1] Armadura 4.00%
+Zargônio Diversos 1.00%
+Carta Esporo Venenoso Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

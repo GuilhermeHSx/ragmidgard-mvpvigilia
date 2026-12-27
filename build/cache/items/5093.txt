@@ -1,0 +1,31 @@
+===== #5093
+Chapéu de Freira [1]
+#5093 · Blue_Coif_ · Head_Mid, Head_Top
+Armadura Refinável
+Peso
+30.0
+Compra
+150.000z
+Venda
+—
+Defesa
+5
+Slots
+1
+Nível mínimo
+65
+Efeito neste servidor
+bonus bMaxSP,100;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Senhor das Trevas Nv 80 16.67%
+Como aparece no jogo
+Chapéu de Freira [1]
+Armadura
+Defesa: 5
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bMaxSP,100;
+Classes: Assassin, Priest
+Peso: 30.0 Compra: 150.000z #5093

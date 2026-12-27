@@ -1,0 +1,74 @@
+===== #607
+Fruto de Yggdrasil
+#607 · Yggdrasilberry
+Curativo
+Peso
+30.0
+Compra
+5.000z
+Venda
+—
+Efeito neste servidor
+percentheal 100,100;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (32)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Drácula [dica: MVP] Nv 85 100.00%
+Samurai Encarnado [dica: MVP] Nv 71 100.00%
+Amon Ra [dica: MVP] Nv 88 100.00%
+Ktullanux [dica: MVP] Nv 98 100.00%
+Atroce [dica: MVP] Nv 82 100.00%
+Boitatá [dica: MVP] Nv 93 50.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Baú do Tesouro Miniboss Nv 99 25.00%
+Cristal de Vento Miniboss Nv 1 20.00%
+Cristal Miniboss Nv 1 20.00%
+Planta Brilhante Nv 1 10.00%
+Bafomé Jr. Nv 50 10.00%
+Mostrando 30 de 32.
+Prêmio de MVP de (20)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Bafomé Nv 81 41.67%
+Orc Herói Nv 77 33.33%
+Faraó Nv 93 33.33%
+General Tartaruga Nv 97 33.33%
+Senhor dos Mortos Nv 94 33.33%
+Drácula Nv 85 33.33%
+Bafomé Nv 68 33.33%
+Serpente Suprema Nv 73 33.33%
+Samurai Encarnado Nv 71 33.33%
+Amon Ra Nv 88 33.33%
+RSX-0806 Nv 86 33.33%
+Lady Branca Nv 85 33.33%
+Pesar Noturno Nv 89 33.33%
+Ktullanux Nv 98 33.33%
+Atroce Nv 82 33.33%
+Bispo Decadente Nv 80 33.33%
+Belzebu Nv 98 33.33%
+Gorynych Nv 85 33.33%
+Morroc Ferido Nv 99 33.33%
+Rei Anubis Nv 99 33.33%
+Como aparece no jogo
+Fruto de Yggdrasil
+Curativo
+Efeito neste servidor
+percentheal 100,100;
+Peso: 30.0 Compra: 5.000z #607

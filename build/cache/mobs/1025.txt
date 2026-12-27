@@ -1,0 +1,45 @@
+===== #1025
+← Monstros
+Jiboia
+#1025 · SNAKE
+Terra 1 Bruto Médio
+Nível
+15
+HP
+471
+Ataque
+46
+Defesa
+0
+EXP base
+72
+EXP classe
+48
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escamas de Cobra Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Canino Venenoso Diversos 100.00%
+Morango Curativo 100.00%
+Emveretarcon Diversos 7.00%
+Kataná [4] Arma 3.00%
+Escama Brilhante Diversos 0.20%
+Carta Jiboia Carta 0.20%
+Onde encontrar
+3 mapas · 65 ao mesmo tempo
+moc_fild13 ×30
+pay_fild02 ×30
+prt_maze01 ×5

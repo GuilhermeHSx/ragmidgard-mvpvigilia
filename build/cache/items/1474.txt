@@ -1,0 +1,33 @@
+===== #1474
+Gae Bolg
+#1474 · Gae_Bolg · Both_Hand
+Arma 2hSpear Refinável
+Peso
+200.0
+Compra
+20z
+Venda
+—
+Ataque
+160
+Nível mínimo
+60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bAddClass,Class_Boss,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Serpente Suprema [dica: MVP] Nv 73 50.00%
+Como aparece no jogo
+Gae Bolg
+Arma · 2hSpear
+Ataque: 160
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bIgnoreDefRace,RC_Dragon;
+bonus2 bAddClass,Class_Boss,10;
+Classes: Crusader, Knight, Swordman
+Peso: 200.0 Compra: 20z #1474

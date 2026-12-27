@@ -1,0 +1,22 @@
+===== #546
+Poção Amarela Compacta
+#546 · Yellow_Slim_Potion
+Curativo
+Peso
+2.0
+Compra
+600z
+Venda
+—
+Efeito neste servidor
+itemheal rand(175,235),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gemini-S58 Miniboss Nv 72 50.00%
+Como aparece no jogo
+Poção Amarela Compacta
+Curativo
+Efeito neste servidor
+itemheal rand(175,235),0;
+Peso: 2.0 Compra: 600z #546

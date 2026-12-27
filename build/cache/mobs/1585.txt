@@ -1,0 +1,41 @@
+===== #1585
+← Monstros
+Macaco Mimado
+#1585 · MIME_MONKEY
+Água 1 Planta Médio
+Nível
+40
+HP
+6.000
+Ataque
+300
+Defesa
+40
+EXP base
+200
+EXP classe
+22
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Jellopy Diversos 100.00%
+Maçã Curativo 100.00%
+Garrafa Vazia Diversos 100.00%
+Muco Pegajoso Diversos 80.00%
+Faca [4] Arma 20.00%
+Maçã Verde Consumível 4.00%
+Boneco de Poring Diversos 1.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

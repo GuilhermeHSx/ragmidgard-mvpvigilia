@@ -1,0 +1,24 @@
+===== #12017
+Poção da Lentidão
+#12017 · Slow_Down_Potion
+Consumível
+Peso
+10.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+sc_start SC_SLOWDOWN,5000,100;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Munak Miniboss Nv 30 10.00%
+Bongun Miniboss Nv 32 10.00%
+Yao Jun Miniboss Nv 56 10.00%
+Como aparece no jogo
+Poção da Lentidão
+Consumível
+Efeito neste servidor
+sc_start SC_SLOWDOWN,5000,100;
+Peso: 10.0 Compra: 2z #12017

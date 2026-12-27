@@ -1,0 +1,43 @@
+===== #1015
+← Monstros
+Zumbi
+#1015 · ZOMBIE
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+15
+HP
+534
+Ataque
+67
+Defesa
+0
+EXP base
+50
+EXP classe
+33
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Unha Apodrecida Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Opala Diversos 14.00%
+Mandíbula Horrenda Diversos 10.00%
+Rubi Amaldiçoado Diversos 1.00%
+Carta Zumbi Carta 0.20%
+Onde encontrar
+3 mapas · 65 ao mesmo tempo
+gef_dun01 ×25
+gl_chyard ×20
+pay_dun00 ×20

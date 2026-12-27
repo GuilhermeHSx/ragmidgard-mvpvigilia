@@ -1,0 +1,28 @@
+===== #1529
+Taco
+#1529 · Iron_Driver · Right_Hand
+Arma Mace Refinável
+Peso
+300.0
+Compra
+20z
+Venda
+—
+Ataque
+155
+Nível mínimo
+78
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+General Tartaruga [dica: MVP] Nv 97 0.80%
+Baú do Tesouro Miniboss Nv 99 0.38%
+Senhor dos Mortos [dica: MVP] Nv 94 0.20%
+Como aparece no jogo
+Taco
+Arma · Mace
+Ataque: 155
+Alcance: 2
+Nível da Arma: 3
+Nível Mínimo: 78
+Classes: Monk, Priest
+Peso: 300.0 Compra: 20z #1529

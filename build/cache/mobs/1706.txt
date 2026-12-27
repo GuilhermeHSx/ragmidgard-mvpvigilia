@@ -1,0 +1,43 @@
+===== #1706
+← Monstros
+Maero de Thanatos
+#1706 · THA_MAERO
+Miniboss Fantasma 4 Morto-Vivo Médio
+Nível
+83
+HP
+62.000
+Ataque
+2022
+Defesa
+29
+EXP base
+56.699
+EXP classe
+63.880
+Dano que recebe por elemento
+Fantasma 4
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 25%
+Sagrado 100%
+Sombrio 100%
+Fantasma 200%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Brigan Diversos 100.00%
+Fragmento de Desgraça Diversos 100.00%
+Armadura de Goibne Armadura 100.00%
+Diamante de 2 quilates Diversos 50.00%
+Diamante de 3 quilates Diversos 10.00%
+Velho Álbum de Cartas Consumível 1.00%
+Carta Maero de Thanatos Carta 0.01%
+Onde encontrar
+2 mapas · 3 ao mesmo tempo
+tha_t06 ×2
+tha_t10 ×1

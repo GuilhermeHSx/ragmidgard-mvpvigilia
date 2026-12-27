@@ -1,0 +1,35 @@
+===== #1888
+← Monstros
+Filhote Hatii
+#1888 · GARM_BABY_R
+Água 2 Bruto Médio
+Nível
+61
+HP
+15.199
+Ataque
+680
+Defesa
+24
+EXP base
+100
+EXP classe
+100
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cubo de Gelo Diversos 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,44 @@
+===== #1290
+← Monstros
+Esqueleto General
+#1290 · SKELETON_GENERAL
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+73
+HP
+17.402
+Ataque
+910
+Defesa
+25
+EXP base
+8.170
+EXP classe
+3.370
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Madeira Queimada Diversos 100.00%
+Erva Amarela Curativo 100.00%
+Minério de Oridecon Diversos 32.00%
+Gladius [2] Arma 16.00%
+Gladius [3] Arma 7.00%
+Tempestade de Areia [4] Arma 3.00%
+Faixa de Fantasma Armadura 0.20%
+Carta Esqueleto General Carta 0.20%
+Onde encontrar
+2 mapas · 11 ao mesmo tempo
+gld_dun01 ×10
+pay_dun04 ×1

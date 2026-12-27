@@ -1,0 +1,23 @@
+===== #7507
+Pedaço de Ferro Sólido
+#7507 · Sturdy_Iron_Piece
+Diversos
+Peso
+1.0
+Compra
+842z
+Venda
+—
+Dropado por (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Alicel Nv 75 100.00%
+Aliot Nv 75 100.00%
+Constant Nv 55 100.00%
+Alicel Nv 75 100.00%
+Aliot Nv 75 100.00%
+Constant Nv 55 100.00%
+Aliza Nv 69 100.00%
+Como aparece no jogo
+Pedaço de Ferro Sólido
+Diversos
+Peso: 1.0 Compra: 842z #7507

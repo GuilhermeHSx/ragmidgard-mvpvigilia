@@ -1,0 +1,48 @@
+===== #1215
+← Monstros
+Talo de Verme
+#1215 · STEM_WORM
+Vento 1 Planta Médio
+Nível
+40
+HP
+6.136
+Ataque
+290
+Defesa
+5
+EXP base
+1.452
+EXP classe
+939
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pedaço de Escama Dura Diversos 100.00%
+Erva Branca Curativo 100.00%
+Minério de Oridecon Diversos 23.00%
+Semente de Yggdrasil Curativo 9.00%
+Glaive [2] Arma 4.00%
+Corda de Pular Arma 2.00%
+Natureza Grandiosa Diversos 1.00%
+Carta Talo de Verme Carta 0.20%
+Onde encontrar
+6 mapas · 135 ao mesmo tempo
+lhz_fild03 ×50
+cmd_fild08 ×25
+prt_maze03 ×20
+mjolnir_12 ×20
+um_fild01 ×15
+cmd_fild05 ×5

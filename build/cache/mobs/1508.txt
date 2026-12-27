@@ -1,0 +1,42 @@
+===== #1508
+← Monstros
+Quve
+#1508 · QUVE
+Morto-Vivo 1 Morto-Vivo Pequeno
+Nível
+40
+HP
+4.559
+Ataque
+299
+Defesa
+12
+EXP base
+414
+EXP classe
+306
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Retalho Negro Diversos 100.00%
+Ectoplasma Diversos 100.00%
+Asa de Mosca Consumível 100.00%
+Poeira Venenosa Diversos 20.00%
+Minério de Oridecon Diversos 2.00%
+Carta Quve Carta 0.20%
+Onde encontrar
+2 mapas · 50 ao mesmo tempo
+nif_fild01 ×30
+niflheim ×20

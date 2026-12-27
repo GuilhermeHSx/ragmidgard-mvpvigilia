@@ -1,0 +1,39 @@
+===== #2992
+← Monstros
+Lude Grotesco
+#2992 · XM_LUDE
+Sombrio 3 Morto-Vivo Pequeno
+Nível
+90
+HP
+25.252
+Ataque
+1392
+Defesa
+55
+EXP base
+18.740
+EXP classe
+19.750
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ectoplasma Diversos 30.00%
+Lanterna de Abóbora Diversos 20.00%
+Tecido Diversos 10.00%
+Ouro Diversos 0.20%
+Platina em Barra Diversos 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

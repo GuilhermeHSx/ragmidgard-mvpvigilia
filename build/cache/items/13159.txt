@@ -1,0 +1,35 @@
+===== #13159
+Retalhadora [1]
+#13159 · Butcher_ · Both_Hand
+Arma Gatling Refinável
+Peso
+250.0
+Compra
+130.000z
+Venda
+—
+Ataque
+75
+Slots
+1
+Nível mínimo
+68
+Efeito neste servidor
+bonus2 bCriticalAddRace,RC_Brute,10;
+bonus2 bCriticalAddRace,RC_Player_Doram,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gemini-S58 Miniboss Nv 72 0.50%
+Como aparece no jogo
+Retalhadora [1]
+Arma · Gatling
+Ataque: 75
+Alcance: 9
+Nível da Arma: 3
+Nível Mínimo: 68
+Efeito neste servidor
+bonus2 bCriticalAddRace,RC_Brute,10;
+bonus2 bCriticalAddRace,RC_Player_Doram,10;
+Classes: Gunslinger
+Peso: 250.0 Compra: 130.000z #13159

@@ -1,0 +1,44 @@
+===== #1089
+← Monstros
+Sapo-Cururu
+#1089 · TOAD
+Miniboss Água 1 Peixe Médio
+Nível
+10
+HP
+5.065
+Ataque
+26
+Defesa
+0
+EXP base
+100
+EXP classe
+50
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mel Curativo 100.00%
+Zircônio Diversos 100.00%
+Bolinha de Gude Diversos 100.00%
+Beijo do Anjo [1] Armadura 100.00%
+Álcool Diversos 10.00%
+Detrimindexta Diversos 10.00%
+Laço Grande Armadura 5.00%
+Carta Sapo-Cururu Carta 0.01%
+Onde encontrar
+2 mapas · 2 ao mesmo tempo
+cmd_fild03 ×1
+gef_fild01 ×1

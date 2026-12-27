@@ -1,0 +1,43 @@
+===== #1636
+Cajado de Espinhos da Escuridão
+#1636 · Thorn_Staff · Right_Hand
+Arma Staff Refinável
+Peso
+70.0
+Compra
+20z
+Venda
+—
+Ataque
+60
+Nível mínimo
+75
+Efeito neste servidor
+bonus bInt,3;
+bonus bDex,3;
+bonus bMatkRate,20;
+.@r = getrefine();
+bonus2 bIgnoreMdefClassRate,Class_Normal,.@r;
+bonus2 bIgnoreMdefClassRate,Class_Boss,.@r;
+bonus bDelayRate,-(.@r*3/2);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Entweihen Crothen Miniboss Nv 90 100.00%
+Como aparece no jogo
+Cajado de Espinhos da Escuridão
+Arma · Staff
+Ataque: 60
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 75
+Efeito neste servidor
+bonus bInt,3;
+bonus bDex,3;
+bonus bMatkRate,20;
+.@r = getrefine();
+bonus2 bIgnoreMdefClassRate,Class_Normal,.@r;
+bonus2 bIgnoreMdefClassRate,Class_Boss,.@r;
+bonus bDelayRate,-(.@r*3/2);
+Classes: Acolyte, Mage, Monk, Priest, Sage, SoulLinker, Wizard
+Peso: 70.0 Compra: 20z #1636

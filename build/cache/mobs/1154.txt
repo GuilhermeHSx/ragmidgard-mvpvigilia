@@ -1,0 +1,44 @@
+===== #1154
+← Monstros
+Pasana
+#1154 · PASANA
+Fogo 2 Demihuman Médio
+Nível
+61
+HP
+8.289
+Ataque
+513
+Defesa
+29
+EXP base
+4.087
+EXP classe
+2.135
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espada Chanfrada Diversos 100.00%
+Pote de Mel Diversos 100.00%
+Alfanje [4] Arma 100.00%
+Stiletto [3] Arma 30.00%
+Camiseta Armadura 20.00%
+Minério de Elunium Diversos 4.00%
+Carta Pasana Carta 0.20%
+Onde encontrar
+3 mapas · 95 ao mesmo tempo
+in_sphinx5 ×70
+in_sphinx4 ×20
+in_sphinx3 ×5

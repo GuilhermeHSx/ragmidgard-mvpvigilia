@@ -1,0 +1,23 @@
+===== #570
+Doce da Sorte
+#570 · Lucky_Candy
+Curativo
+Peso
+3.0
+Compra
+10z
+Venda
+—
+Efeito neste servidor
+itemheal rand(45,65),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gullinbrusti Miniboss Nv 20 100.00%
+Zhu Po Long Miniboss Nv 54 50.00%
+Como aparece no jogo
+Doce da Sorte
+Curativo
+Efeito neste servidor
+itemheal rand(45,65),0;
+Peso: 3.0 Compra: 10z #570

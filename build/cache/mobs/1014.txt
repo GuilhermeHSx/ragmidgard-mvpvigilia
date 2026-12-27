@@ -1,0 +1,48 @@
+===== #1014
+← Monstros
+Esporo
+#1014 · SPORE
+Água 1 Planta Médio
+Nível
+16
+HP
+510
+Ataque
+24
+Defesa
+0
+EXP base
+66
+EXP classe
+108
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esporo de Cogumelo Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Morango Curativo 100.00%
+Erva Azul Curativo 10.00%
+Chapéu Armadura 8.00%
+Musgo Encharcado Consumível 4.00%
+Boneco de Esporo Diversos 2.00%
+Esporo Venenoso Diversos 1.00%
+Carta Esporo Carta 0.20%
+Onde encontrar
+5 mapas · 220 ao mesmo tempo
+pay_fild01 ×100
+pay_fild08 ×70
+prt_sewb2 ×20
+pay_fild06 ×20
+pay_fild02 ×10

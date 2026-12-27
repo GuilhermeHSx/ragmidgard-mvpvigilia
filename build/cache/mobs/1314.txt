@@ -1,0 +1,47 @@
+===== #1314
+← Monstros
+Batedor
+#1314 · PERMETER
+Neutro 2 Bruto Médio
+Nível
+63
+HP
+8.228
+Ataque
+943
+Defesa
+46
+EXP base
+3.756
+EXP classe
+1.955
+Dano que recebe por elemento
+Neutro 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Tartaruga Diversos 100.00%
+Tronco Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Zargônio Diversos 100.00%
+Casca Quebrada Diversos 9.00%
+Mastela Curativo 5.00%
+Analgésico Consumível 0.20%
+Carta Batedor Carta 0.20%
+Onde encontrar
+5 mapas · 72 ao mesmo tempo
+tur_dun02 ×40
+tur_dun03 ×15
+tur_dun01 ×10
+tur_dun04 ×4
+tur_dun05 ×3

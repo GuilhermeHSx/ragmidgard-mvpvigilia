@@ -1,0 +1,42 @@
+===== #1247
+← Monstros
+Antonio
+#1247 · ANTONIO
+Sagrado 3 Planta Médio
+Nível
+10
+HP
+10
+Ataque
+13
+Defesa
+100
+EXP base
+3
+EXP classe
+2
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Meias do Noel Diversos 100.00%
+Bala Curativo 100.00%
+Bengala Doce Curativo 100.00%
+Biscoito de Gengibre Curativo 20.00%
+Pedaço de Bolo Curativo 10.00%
+Gorro de Natal Armadura 2.00%
+Bolsa de Papai Noel Consumível 1.00%
+Caixa de Presente Consumível 0.40%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

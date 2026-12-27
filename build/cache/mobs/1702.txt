@@ -1,0 +1,49 @@
+===== #1702
+← Monstros
+Retribuição
+#1702 · RETRIBUTION
+Miniboss Sombrio 3 Anjo Médio
+Nível
+79
+HP
+46.666
+Ataque
+2022
+Defesa
+35
+EXP base
+28.332
+EXP classe
+33.120
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rubi Diversos 100.00%
+Pena Vermelha Diversos 40.00%
+Pedra do Sábio Consumível 5.00%
+Selo Maldito Diversos 5.00%
+Espada de Duas Mãos [2] Arma 1.00%
+Manteau [1] Armadura 0.50%
+Anel [1] Armadura 0.10%
+Carta Retribuição Carta 0.01%
+Onde encontrar
+7 mapas · 74 ao mesmo tempo
+tha_t08 ×20
+tha_t10 ×20
+tha_t07 ×15
+tha_t09 ×5
+tha_t11 ×5
+tha_t12 ×5
+tha_t02 ×4

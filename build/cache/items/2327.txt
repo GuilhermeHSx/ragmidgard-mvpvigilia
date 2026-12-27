@@ -1,0 +1,38 @@
+===== #2327
+Batina
+#2327 · Holy_Robe · Armor
+Armadura Refinável
+Peso
+170.0
+Compra
+20z
+Venda
+—
+Defesa
+7
+Nível mínimo
+60
+Efeito neste servidor
+bonus bMdef,5;
+bonus2 bSubRace,RC_Demon,15;
+bonus2 bSubEle,Ele_Dark,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 68 100.00%
+Bafomé Miniboss Nv 98 100.00%
+Faraó [dica: MVP] Nv 93 15.00%
+Rei Anubis [dica: MVP] Nv 99 15.00%
+Margaretha Sorin Nv 90 0.20%
+Baú do Tesouro Miniboss Nv 99 0.10%
+Como aparece no jogo
+Batina
+Armadura
+Defesa: 7
+Nível Mínimo: 60
+Efeito neste servidor
+bonus bMdef,5;
+bonus2 bSubRace,RC_Demon,15;
+bonus2 bSubEle,Ele_Dark,10;
+Classes: Acolyte, Monk, Priest
+Peso: 170.0 Compra: 20z #2327

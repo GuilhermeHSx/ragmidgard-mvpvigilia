@@ -1,0 +1,33 @@
+===== #1239
+Adaga Venenosa
+#1239 · Poison_Knife · Right_Hand
+Arma Dagger Refinável
+Peso
+80.0
+Compra
+20z
+Venda
+—
+Ataque
+64
+Nível mínimo
+65
+Efeito neste servidor
+bonus bAtkEle,Ele_Poison;
+bonus2 bAddEff,Eff_Poison,3000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 15.00%
+Yakuza Nv 61 0.60%
+Como aparece no jogo
+Adaga Venenosa
+Arma · Dagger
+Ataque: 64
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 65
+Efeito neste servidor
+bonus bAtkEle,Ele_Poison;
+bonus2 bAddEff,Eff_Poison,3000;
+Peso: 80.0 Compra: 20z #1239

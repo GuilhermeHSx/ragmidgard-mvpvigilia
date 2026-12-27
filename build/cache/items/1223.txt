@@ -1,0 +1,33 @@
+===== #1223
+Adaga da Boa Ventura
+#1223 · Forturn_Sword · Right_Hand
+Arma Dagger Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+90
+Nível mínimo
+24
+Efeito neste servidor
+bonus bLuk,5;
+bonus bFlee2,20;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Freeoni [dica: MVP] Nv 69 50.00%
+Wickebine Tres Nv 62 0.20%
+Como aparece no jogo
+Adaga da Boa Ventura
+Arma · Dagger
+Ataque: 90
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 24
+Efeito neste servidor
+bonus bLuk,5;
+bonus bFlee2,20;
+Peso: 50.0 Compra: 20z #1223

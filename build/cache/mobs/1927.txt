@@ -1,0 +1,35 @@
+===== #1927
+← Monstros
+Sussurro
+#1927 · WHISPER_H
+Fantasma 3 Demônio Pequeno
+Nível
+34
+HP
+100
+Ataque
+5
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Fantasma 3
+Neutro 0%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 175%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tecido Diversos 100.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

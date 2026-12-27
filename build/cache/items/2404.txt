@@ -1,0 +1,46 @@
+===== #2404
+Sapatos [1]
+#2404 · Shoes_ · Shoes
+Armadura Refinável
+Peso
+40.0
+Compra
+3.500z
+Venda
+—
+Defesa
+2
+Slots
+1
+Dropado por (24)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Baú do Tesouro Miniboss Nv 99 8.00%
+Kathryne Keyron Nv 92 4.00%
+Munak Nv 30 3.00%
+Mímico Antigo Nv 60 1.00%
+Kavach Icarus Nv 60 0.40%
+Como aparece no jogo
+Sapatos [1]
+Armadura
+Defesa: 2
+Classes: All, Novice, SuperNovice
+Peso: 40.0 Compra: 3.500z #2404

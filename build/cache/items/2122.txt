@@ -1,0 +1,37 @@
+===== #2122
+Escudo de Platina
+#2122 · Platinum_Shield · Left_Hand
+Armadura Refinável
+Peso
+120.0
+Compra
+20z
+Venda
+—
+Defesa
+5
+Nível mínimo
+68
+Efeito neste servidor
+bonus bMdef,5;
+bonus2 bSubSize,Size_Medium,15;
+bonus2 bSubSize,Size_Large,15;
+bonus2 bSubRace,RC_Undead,10;
+bonus5 bAutoSpellWhenHit,"NPC_MAGICMIRROR",7,150,BF_MAGIC,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espadachim Guardião Miniboss Nv 86 1.00%
+Como aparece no jogo
+Escudo de Platina
+Armadura
+Defesa: 5
+Nível Mínimo: 68
+Efeito neste servidor
+bonus bMdef,5;
+bonus2 bSubSize,Size_Medium,15;
+bonus2 bSubSize,Size_Large,15;
+bonus2 bSubRace,RC_Undead,10;
+bonus5 bAutoSpellWhenHit,"NPC_MAGICMIRROR",7,150,BF_MAGIC,0;
+Classes: All, Novice, SuperNovice
+Peso: 120.0 Compra: 20z #2122

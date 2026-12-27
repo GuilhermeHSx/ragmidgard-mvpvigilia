@@ -1,0 +1,49 @@
+===== #1781
+← Monstros
+Drosera
+#1781 · DROSERA
+Terra 1 Planta Médio
+Nível
+46
+HP
+7.221
+Ataque
+389
+Defesa
+10
+EXP base
+2.612
+EXP classe
+1.022
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Veneno Pegajoso Diversos 100.00%
+Muco Pegajoso Diversos 100.00%
+Flor de Planta Carnívora Diversos 100.00%
+Raiz de Planta Carnívora Diversos 100.00%
+Caule Diversos 100.00%
+Erva Amarga Consumível 0.60%
+Carta Drosera Carta 0.20%
+Onde encontrar
+8 mapas · 170 ao mesmo tempo
+ra_fild09 ×60
+ra_fild01 ×20
+ra_fild02 ×20
+ra_fild05 ×20
+ra_fild08 ×20
+ra_fild03 ×10
+ra_fild06 ×10
+ve_fild05 ×10

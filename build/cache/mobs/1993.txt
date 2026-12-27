@@ -1,0 +1,43 @@
+===== #1993
+← Monstros
+Naga
+#1993 · NAGA
+Terra 2 Bruto Grande
+Nível
+111
+HP
+46.708
+Ataque
+8000
+Defesa
+38
+EXP base
+30.360
+EXP classe
+16.348
+Dano que recebe por elemento
+Terra 2
+Neutro 100%
+Água 100%
+Terra 50%
+Fogo 175%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escamas de Cobra Diversos 100.00%
+Casca Escamada Diversos 100.00%
+Escama Brilhante Diversos 100.00%
+Pique [4] Arma 4.00%
+Cota de Escamas de Naga [1] Armadura 2.00%
+Escudo de Escamas de Naga [1] Armadura 2.00%
+Tridente de Batalha [4] Arma 2.00%
+Onde encontrar
+2 mapas · 55 ao mesmo tempo
+spl_fild01 ×35
+spl_fild03 ×20

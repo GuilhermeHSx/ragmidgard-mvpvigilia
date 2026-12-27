@@ -1,0 +1,35 @@
+===== #2030
+← Monstros
+Hiden Priest
+#2030 · HIDEN_PRIEST
+Miniboss Morto-Vivo 4 Demônio Grande
+Nível
+90
+HP
+240.000
+Ataque
+1300
+Defesa
+0
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Biscoito da Papisa Consumível 100.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

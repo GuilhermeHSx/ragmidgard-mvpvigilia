@@ -1,0 +1,47 @@
+===== #1871
+← Monstros
+Bispo Decadente
+#1871 · FALLINGBISHOP
+[dica: MVP] Sombrio 2 Demônio Médio
+Nível
+80
+HP
+3.333.333
+Ataque
+3220
+Defesa
+50
+EXP base
+1.111.111
+EXP classe
+1.111.111
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Água Benta Curativo 100.00%
+Lança Longa [1] Arma 100.00%
+Lança de Caça [1] Arma 100.00%
+Elunium Diversos 100.00%
+Bastão Xamista Arma 100.00%
+Anel Espiritual Armadura 50.00%
+Carta Bispo Decadente Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Semente de Yggdrasil 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+abbey02 ×1

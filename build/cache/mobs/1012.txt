@@ -1,0 +1,42 @@
+===== #1012
+← Monstros
+Sapo de Rodda
+#1012 · RODA_FROG
+Água 1 Peixe Médio
+Nível
+5
+HP
+133
+Ataque
+11
+Defesa
+0
+EXP base
+6
+EXP classe
+5
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pata Pegajosa Diversos 100.00%
+Ova de Sapo Diversos 100.00%
+Garrafa Vazia Diversos 100.00%
+Erva Verde Curativo 60.00%
+Esmeralda Diversos 1.40%
+Carta Sapo de Rodda Carta 0.20%
+Onde encontrar
+2 mapas · 70 ao mesmo tempo
+gef_fild01 ×50
+gef_fild04 ×20

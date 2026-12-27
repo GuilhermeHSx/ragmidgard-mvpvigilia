@@ -1,0 +1,18 @@
+===== #7322
+Gás Tóxico
+#7322 · Poisonous_Gas
+Diversos
+Peso
+1.0
+Compra
+666z
+Venda
+—
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Nuvem Tóxica Nv 35 100.00%
+Nuvem Venenosa Nv 42 100.00%
+Como aparece no jogo
+Gás Tóxico
+Diversos
+Peso: 1.0 Compra: 666z #7322

@@ -1,0 +1,26 @@
+===== #2286
+Orelhas de Elfo
+#2286 · Elven_Ears · Head_Mid
+Armadura
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Nível mínimo
+70
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 0.25%
+Giearth Nv 29 0.20%
+Golpeador Nv 50 0.20%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Bring it on! Nv 99 9.67%
+Como aparece no jogo
+Orelhas de Elfo
+Armadura
+Nível Mínimo: 70
+Classes: All, Novice, SuperNovice
+Peso: 10.0 Compra: 20z #2286

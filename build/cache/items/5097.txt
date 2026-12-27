@@ -1,0 +1,20 @@
+===== #5097
+Chapéu de 1º Aniversário bRO
+#5097 · Cone_Hat_ · Head_Top
+Armadura Refinável
+Peso
+40.0
+Compra
+—
+Venda
+—
+Dropado por (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal de Vento Miniboss Nv 1 100.00%
+Cristal de Terra Miniboss Nv 1 100.00%
+Cristal de Fogo Miniboss Nv 1 100.00%
+Cristal de Água Miniboss Nv 1 100.00%
+Como aparece no jogo
+Chapéu de 1º Aniversário bRO
+Armadura
+Peso: 40.0 #5097

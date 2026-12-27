@@ -1,0 +1,19 @@
+===== #7512
+Peça Queimada
+#7512 · Burnt_Parts
+Diversos
+Peso
+1.0
+Compra
+1.600z
+Venda
+—
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Alicel Nv 75 100.00%
+Aliot Nv 75 100.00%
+Constant Nv 55 20.00%
+Como aparece no jogo
+Peça Queimada
+Diversos
+Peso: 1.0 Compra: 1.600z #7512

@@ -1,0 +1,52 @@
+===== #1005
+← Monstros
+Familiar
+#1005 · FARMILIAR
+Sombrio 1 Bruto Pequeno
+Nível
+8
+HP
+155
+Ataque
+20
+Defesa
+0
+EXP base
+28
+EXP classe
+15
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Dente de Morcego Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Uvas Curativo 20.00%
+Asa de Mosca Consumível 10.00%
+Poção da Concentração Consumível 10.00%
+Alfanje [4] Arma 4.00%
+Armadilha de Frutas Consumível 4.00%
+Laço [1] Armadura 3.00%
+Carta Familiar Carta 0.20%
+Onde encontrar
+9 mapas · 190 ao mesmo tempo
+moc_pryd01 ×50
+mjo_dun01 ×30
+anthell01 ×20
+anthell02 ×20
+prt_sewb3 ×20
+orcsdun01 ×15
+pay_dun00 ×15
+prt_sewb1 ×10
+prt_sewb2 ×10

@@ -1,0 +1,45 @@
+===== #1117
+← Monstros
+Druida Maligno
+#1117 · EVIL_DRUID
+Morto-Vivo 4 Morto-Vivo Grande
+Nível
+58
+HP
+16.506
+Ataque
+420
+Defesa
+5
+EXP base
+2.890
+EXP classe
+1.827
+Dano que recebe por elemento
+Morto-Vivo 4
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 200%
+Vento 100%
+Veneno -100%
+Sagrado 200%
+Sombrio -100%
+Fantasma 175%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Branca Curativo 100.00%
+Folha de Yggdrasil Consumível 40.00%
+Solidéu [1] Armadura 2.00%
+Bíblia [2] Arma 2.00%
+Receitas de Nível 7 Diversos 0.80%
+Capa Velha Armadura 0.40%
+Bastão Arcano Arma 0.20%
+Carta Druida Maligno Carta 0.20%
+Onde encontrar
+3 mapas · 79 ao mesmo tempo
+gl_church ×60
+gl_chyard ×10
+gl_cas02 ×9

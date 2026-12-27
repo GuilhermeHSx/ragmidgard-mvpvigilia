@@ -1,0 +1,78 @@
+===== #1079
+← Monstros
+Planta Azul
+#1079 · BLUE_PLANT
+Terra 1 Planta Pequeno
+Nível
+1
+HP
+10
+Ataque
+1
+Defesa
+100
+EXP base
+0
+EXP classe
+0
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Azul Curativo 100.00%
+Flor Diversos 100.00%
+Broto Diversos 100.00%
+Caule Diversos 100.00%
+Uvas Curativo 100.00%
+Escama Afiada Diversos 60.00%
+Mastela Curativo 10.00%
+Folha Romântica Armadura 0.40%
+Onde encontrar
+36 mapas · 171 ao mesmo tempo
+ein_fild10 ×20
+odin_tem03 ×15
+yggdrasil01 ×15
+odin_tem02 ×10
+mjolnir_05 ×9
+gef_fild08 ×8
+cmd_fild01 ×6
+gef_fild10 ×6
+hu_fild04 ×6
+mjolnir_02 ×6
+odin_tem01 ×5
+prt_maze03 ×5
+mjolnir_01 ×5
+um_fild03 ×5
+gef_fild02 ×4
+ve_fild01 ×4
+yuno_fild03 ×4
+yuno_fild05 ×4
+prt_maze01 ×3
+gef_fild09 ×3
+pay_fild10 ×3
+ve_fild04 ×3
+glast_01 ×2
+gef_fild00 ×2
+mjolnir_06 ×2
+mjolnir_07 ×2
+mjolnir_08 ×2
+mjolnir_11 ×2
+prt_fild03 ×2
+yuno_fild01 ×2
+gef_dun01 ×1
+pay_dun03 ×1
+gef_fild07 ×1
+moc_fild17 ×1
+prt_fild01 ×1
+prt_fild05 ×1

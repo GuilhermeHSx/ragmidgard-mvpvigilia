@@ -1,0 +1,28 @@
+===== #1163
+Claymore
+#1163 · Claymore · Both_Hand
+Arma 2hSword Refinável
+Peso
+250.0
+Compra
+74.000z
+Venda
+—
+Ataque
+180
+Nível mínimo
+33
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Seyren Windsor Nv 91 40.00%
+Espadachim Guardião Miniboss Nv 86 5.00%
+Mysteltainn Miniboss Nv 76 0.20%
+Como aparece no jogo
+Claymore
+Arma · 2hSword
+Ataque: 180
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 33
+Classes: Crusader, Knight
+Peso: 250.0 Compra: 74.000z #1163

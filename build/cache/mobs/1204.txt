@@ -1,0 +1,50 @@
+===== #1204
+← Monstros
+Tirfing
+#1204 · TIRFING
+Miniboss Sombrio 3 Amorfo Médio
+Nível
+71
+HP
+29.900
+Ataque
+950
+Defesa
+30
+EXP base
+5.412
+EXP classe
+4.235
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Moscovita Diversos 100.00%
+Oridecon Diversos 18.90%
+Aço Diversos 12.00%
+Adaga [3] Arma 7.00%
+Faca de Prata da Castidade Consumível 5.00%
+Stiletto [3] Arma 4.00%
+Bainha Velha Diversos 0.10%
+Carta Tirfing Carta 0.01%
+Onde encontrar
+8 mapas · 8 ao mesmo tempo
+alde_dun04 ×1
+gef_dun01 ×1
+gefenia01 ×1
+gefenia02 ×1
+gefenia03 ×1
+gefenia04 ×1
+gl_cas01 ×1
+gl_cas02 ×1

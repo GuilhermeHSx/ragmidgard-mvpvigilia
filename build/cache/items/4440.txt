@@ -1,0 +1,30 @@
+===== #4440
+Carta Necromante
+#4440 · Necromancer_Card · Right_Hand
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+if (getiteminfo(getequipid(EQI_HAND_R), ITEMINFO_VIEW) == W_STAFF) {
+bonus bInt,1;
+bonus2 bIgnoreMdefClassRate,Class_Normal,2;
+bonus2 bIgnoreMdefClassRate,Class_Boss,2;
+}
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Necromante Miniboss Nv 88 0.01%
+Como aparece no jogo
+Carta Necromante
+Carta
+Efeito neste servidor
+if (getiteminfo(getequipid(EQI_HAND_R), ITEMINFO_VIEW) == W_STAFF) {
+bonus bInt,1;
+bonus2 bIgnoreMdefClassRate,Class_Normal,2;
+bonus2 bIgnoreMdefClassRate,Class_Boss,2;
+}
+Peso: 1.0 Compra: 20z #4440

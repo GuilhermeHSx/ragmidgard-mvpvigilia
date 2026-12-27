@@ -1,0 +1,49 @@
+===== #1377
+← Monstros
+Ancião
+#1377 · ELDER
+Neutro 4 Demihuman Grande
+Nível
+64
+HP
+21.592
+Ataque
+421
+Defesa
+45
+EXP base
+5.650
+EXP classe
+3.408
+Dano que recebe por elemento
+Neutro 4
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pergaminho Antigo Diversos 100.00%
+Velho Grimório Diversos 100.00%
+Pergaminho Gasto Diversos 100.00%
+Chave para o Subterrâneo Diversos 100.00%
+Enciclopédia [2] Arma 2.00%
+Cajado Esfíngico Arma 0.20%
+Velho Álbum de Cartas Consumível 0.20%
+Carta Ancião Carta 0.20%
+Onde encontrar
+7 mapas · 84 ao mesmo tempo
+tha_t04 ×20
+tha_t05 ×20
+tha_t06 ×20
+tha_t02 ×10
+tha_t03 ×10
+c_tower2 ×2
+c_tower4 ×2

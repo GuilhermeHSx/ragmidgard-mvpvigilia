@@ -1,0 +1,44 @@
+===== #1682
+← Monstros
+Remover
+#1682 · REMOVAL
+Morto-Vivo 2 Morto-Vivo Médio
+Nível
+55
+HP
+10.289
+Ataque
+558
+Defesa
+5
+EXP base
+3.831
+EXP classe
+1.278
+Dano que recebe por elemento
+Morto-Vivo 2
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 100%
+Veneno -50%
+Sagrado 175%
+Sombrio -50%
+Fantasma 125%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garrafa Vazia Diversos 100.00%
+Placa de Ferro Usada Diversos 100.00%
+Batata Doce Assada Curativo 100.00%
+Karvodailnirol Diversos 20.00%
+Detrimindexta Diversos 10.00%
+Máscara de Gás Armadura 2.00%
+Chapéu de Balde [1] Armadura 1.20%
+Carta Remover Carta 0.20%
+Onde encontrar
+2 mapas · 120 ao mesmo tempo
+lhz_dun01 ×100
+lhz_dun02 ×20

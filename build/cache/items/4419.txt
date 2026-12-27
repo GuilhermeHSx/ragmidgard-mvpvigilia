@@ -1,0 +1,24 @@
+===== #4419
+Carta Ktullanux
+#4419 · Ktullanux_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus2 bAddEle,Ele_Fire,50;
+bonus5 bAutoSpellWhenHit,"WZ_FROSTNOVA",10,20,BF_WEAPON|BF_MAGIC,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ktullanux [dica: MVP] Nv 98 0.01%
+Como aparece no jogo
+Carta Ktullanux
+Carta
+Efeito neste servidor
+bonus2 bAddEle,Ele_Fire,50;
+bonus5 bAutoSpellWhenHit,"WZ_FROSTNOVA",10,20,BF_WEAPON|BF_MAGIC,0;
+Peso: 1.0 Compra: 20z #4419

@@ -1,0 +1,46 @@
+===== #1715
+← Monstros
+Novus
+#1715 · NOVUS
+Neutro 1 Dragão Pequeno
+Nível
+42
+HP
+5.430
+Ataque
+284
+Defesa
+20
+EXP base
+1.320
+EXP classe
+1.002
+Dano que recebe por elemento
+Neutro 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 25%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (4)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Erva Verde Curativo 100.00%
+Cyfar Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Carta Novus Escarlate Carta 0.20%
+Onde encontrar
+8 mapas · 105 ao mesmo tempo
+hu_fild03 ×30
+hu_fild02 ×21
+hu_fild04 ×20
+hu_fild07 ×10
+abyss_01 ×9
+hu_fild05 ×8
+abyss_02 ×5
+yuno_fild02 ×2

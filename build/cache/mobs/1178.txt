@@ -1,0 +1,43 @@
+===== #1178
+← Monstros
+Zerom
+#1178 · ZEROM
+Fogo 1 Demihuman Médio
+Nível
+23
+HP
+1.109
+Ataque
+127
+Defesa
+0
+EXP base
+240
+EXP classe
+149
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Minério de Ferro Diversos 84.00% [dica: Este item ocupa 2 slots da tabela de drop. A taxa mostrada é a chance combinada de sair pelo menos um.] 2 slots
+Roupa de Baixo Armadura 40.00%
+Ferro Diversos 38.00%
+Emveretarcon Diversos 11.00%
+Grilhões Armadura 2.00%
+Máscara X Armadura 0.60%
+Carta Zerom Carta 0.20%
+Onde encontrar
+2 mapas · 70 ao mesmo tempo
+in_sphinx2 ×50
+in_sphinx1 ×20

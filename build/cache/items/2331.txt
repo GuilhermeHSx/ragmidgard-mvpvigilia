@@ -1,0 +1,35 @@
+===== #2331
+Malha [1]
+#2331 · Tights_ · Armor
+Armadura Refinável
+Peso
+50.0
+Compra
+71.000z
+Venda
+—
+Defesa
+6
+Slots
+1
+Nível mínimo
+45
+Efeito neste servidor
+bonus bDex,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cecil Damon Nv 82 2.00%
+Jirtas Nv 63 1.60%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Jakk Nv 38 1.00%
+Jakk Natalino Nv 38 1.00%
+Como aparece no jogo
+Malha [1]
+Armadura
+Defesa: 6
+Nível Mínimo: 45
+Efeito neste servidor
+bonus bDex,1;
+Classes: Archer, BardDancer, Hunter
+Peso: 50.0 Compra: 71.000z #2331

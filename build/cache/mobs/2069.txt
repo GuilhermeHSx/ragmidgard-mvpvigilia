@@ -1,0 +1,41 @@
+===== #2069
+← Monstros
+Iara
+#2069 · IARA
+Água 3 Peixe Médio
+Nível
+79
+HP
+18.952
+Ataque
+614
+Defesa
+0
+EXP base
+5.517
+EXP classe
+1.500
+Dano que recebe por elemento
+Água 3
+Neutro 100%
+Água -25%
+Terra 100%
+Fogo 0%
+Vento 200%
+Veneno 50%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração de Sereia Diversos 100.00%
+Nadadeira Diversos 100.00%
+Espelho de Cristal Diversos 20.00%
+Rosa Eterna Diversos 10.00%
+Flor das Ilusões Diversos 2.00%
+Gelo Místico Diversos 1.00%
+Vestimenta Arcana Armadura 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,24 @@
+===== #4236
+Carta Amon-Ra
+#4236 · Amon_Ra_Card · Shoes
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bAllStats,1;
+bonus3 bAutoSpellWhenHit,"PR_KYRIE",10,(30+70*(readparam(bInt)>=99));
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Amon Ra [dica: MVP] Nv 88 0.01%
+Como aparece no jogo
+Carta Amon-Ra
+Carta
+Efeito neste servidor
+bonus bAllStats,1;
+bonus3 bAutoSpellWhenHit,"PR_KYRIE",10,(30+70*(readparam(bInt)>=99));
+Peso: 1.0 Compra: 20z #4236

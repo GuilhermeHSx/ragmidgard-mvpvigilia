@@ -1,0 +1,26 @@
+===== #4386
+Carta Detardeurus
+#4386 · Detale_Card · Armor
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bMdef,-20;
+bonus2 bResEff,Eff_Freeze,10000;
+bonus5 bAutoSpellWhenHit,"SA_LANDPROTECTOR",1,70,BF_MAGIC,0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Detardeurus [dica: MVP] Nv 90 0.01%
+Como aparece no jogo
+Carta Detardeurus
+Carta
+Efeito neste servidor
+bonus bMdef,-20;
+bonus2 bResEff,Eff_Freeze,10000;
+bonus5 bAutoSpellWhenHit,"SA_LANDPROTECTOR",1,70,BF_MAGIC,0;
+Peso: 1.0 Compra: 20z #4386

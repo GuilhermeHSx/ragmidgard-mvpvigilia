@@ -1,0 +1,48 @@
+===== #1511
+← Monstros
+Amon Ra
+#1511 · AMON_RA
+[dica: MVP] Terra 3 Demihuman Grande
+Nível
+88
+HP
+1.214.138
+Ataque
+1647
+Defesa
+26
+EXP base
+87.264
+EXP classe
+35.891
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lasca de Pedra Diversos 100.00%
+Elunium Diversos 100.00%
+Fruto de Yggdrasil Curativo 100.00%
+Velho Álbum de Cartas Consumível 40.00%
+Coroa de Faraó Armadura 15.00%
+Anel de Defesa Armadura 5.00%
+Tábula [1] Arma 1.00%
+Carta Amon-Ra Carta 0.01%
+Prêmio de MVP
+Vai direto para a mochila de quem leva o MVP. Sai um item só: a chance é a de ser aquele.
+Fruto de Yggdrasil 33.33%
+Semente de Yggdrasil 33.33%
+Diamante de 3 quilates 33.33%
+Onde encontrar
+1 mapa · 1 ao mesmo tempo
+moc_pryd06 ×1

@@ -1,0 +1,48 @@
+===== #1205
+← Monstros
+Executor
+#1205 · EXECUTIONER
+Miniboss Sombrio 2 Amorfo Grande
+Nível
+65
+HP
+28.980
+Ataque
+570
+Defesa
+35
+EXP base
+4.730
+EXP classe
+3.536
+Dano que recebe por elemento
+Sombrio 2
+Neutro 100%
+Água 75%
+Terra 75%
+Fogo 75%
+Vento 75%
+Veneno 25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 50%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flogopita Diversos 100.00%
+Oridecon Diversos 14.50%
+Aço Diversos 12.00%
+Florete [3] Arma 8.00%
+Cimitarra [3] Arma 6.00%
+Sabre de Impacto [3] Arma 4.00%
+Lâmina Ensanguentada Diversos 0.50%
+Carta Executor Carta 0.01%
+Onde encontrar
+6 mapas · 6 ao mesmo tempo
+alde_dun04 ×1
+c_tower4 ×1
+gefenia01 ×1
+gefenia02 ×1
+gefenia03 ×1
+gefenia04 ×1

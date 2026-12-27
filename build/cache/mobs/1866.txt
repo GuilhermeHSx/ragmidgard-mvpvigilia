@@ -1,0 +1,44 @@
+===== #1866
+← Monstros
+Cão Infernal
+#1866 · HELL_POODLE
+Sombrio 1 Demônio Pequeno
+Nível
+71
+HP
+9.000
+Ataque
+400
+Defesa
+35
+EXP base
+4.000
+EXP classe
+3.000
+Dano que recebe por elemento
+Sombrio 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 50%
+Sagrado 125%
+Sombrio 0%
+Fantasma 75%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ração para Monstros Curativo 100.00%
+Osso Diversos 100.00%
+Couro de Animal Diversos 100.00%
+Ração para Bichinho Curativo 80.00%
+Osso Seco Consumível 4.00%
+Lâmina Dentada [1] Arma 2.00%
+Garra da Fera Selvagem [1] Arma 2.00%
+Carta Cão Infernal Carta 0.20%
+Onde encontrar
+2 mapas · 42 ao mesmo tempo
+abbey01 ×25
+nameless_n ×17

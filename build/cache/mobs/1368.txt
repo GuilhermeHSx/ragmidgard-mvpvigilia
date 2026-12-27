@@ -1,0 +1,56 @@
+===== #1368
+← Monstros
+Planta Carnívora
+#1368 · GEOGRAPHER
+Terra 3 Planta Médio
+Nível
+56
+HP
+8.071
+Ataque
+467
+Defesa
+28
+EXP base
+2.715
+EXP classe
+2.000
+Dano que recebe por elemento
+Terra 3
+Neutro 100%
+Água 100%
+Terra 0%
+Fogo 200%
+Vento 0%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Flor de Planta Carnívora Diversos 100.00%
+Raiz de Planta Carnívora Diversos 100.00%
+Cura Nível 5 Consumível 20.00%
+Florzinha Armadura 10.00%
+Girassol Armadura 6.00%
+Carta Planta Carnívora Carta 0.20%
+Onde encontrar
+16 mapas · 357 ao mesmo tempo
+ein_fild04 ×80
+yuno_fild11 ×32
+hu_fild01 ×30
+ra_fild01 ×30
+yuno_fild08 ×30
+ein_fild03 ×20
+ein_fild07 ×20
+hu_fild07 ×20
+yuno_fild07 ×20
+yuno_fild10 ×20
+yuno_fild03 ×15
+ein_fild05 ×10
+hu_fild02 ×10
+ra_fild05 ×10
+ein_fild10 ×5
+yuno_fild12 ×5

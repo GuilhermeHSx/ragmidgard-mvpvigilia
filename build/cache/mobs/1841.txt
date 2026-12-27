@@ -1,0 +1,37 @@
+===== #1841
+← Monstros
+Serpente
+#1841 · G_SNAKE_
+Miniboss Terra 1 Bruto Médio
+Nível
+15
+HP
+10
+Ataque
+46
+Defesa
+100
+EXP base
+1
+EXP classe
+1
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Moeda de Ouro Diversos 100.00%
+Líquido Verde Curativo 20.00%
+Baú de Tesouro Diversos 1.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

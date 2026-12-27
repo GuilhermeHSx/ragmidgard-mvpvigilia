@@ -1,0 +1,50 @@
+===== #1042
+← Monstros
+Chonchon de Aço
+#1042 · STEEL_CHONCHON
+Vento 1 Inseto Pequeno
+Nível
+17
+HP
+530
+Ataque
+54
+Defesa
+15
+EXP base
+109
+EXP classe
+71
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garleta Diversos 100.00%
+Casca Diversos 100.00%
+Minério de Ferro Diversos 60.00%
+Ferro Diversos 40.00%
+Frescor do Vento Diversos 18.00%
+Aço Diversos 6.00%
+Casca Rija Diversos 6.00%
+Ferro Enferrujado Consumível 4.00%
+Carta Chonchon de Aço Carta 0.20%
+Onde encontrar
+7 mapas · 175 ao mesmo tempo
+moc_fild18 ×70
+moc_fild17 ×30
+orcsdun02 ×20
+cmd_fild09 ×20
+gef_fild08 ×20
+orcsdun01 ×10
+prt_maze01 ×5

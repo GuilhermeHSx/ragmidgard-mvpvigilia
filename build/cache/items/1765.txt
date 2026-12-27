@@ -1,0 +1,24 @@
+===== #1765
+Flecha de Oridecon
+#1765 · Oridecon_Arrow · Ammo
+Munição Arrow
+Peso
+0.3
+Compra
+30z
+Venda
+—
+Ataque
+50
+Nível mínimo
+1
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Goblin Arqueiro Nv 28 100.00%
+Como aparece no jogo
+Flecha de Oridecon
+Munição · Arrow
+Ataque: 50
+Nível Mínimo: 1
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.3 Compra: 30z #1765

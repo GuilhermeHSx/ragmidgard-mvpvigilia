@@ -1,0 +1,35 @@
+===== #13047
+Weihna [2]
+#13047 · Weihna · Right_Hand
+Arma Dagger Refinável
+Peso
+50.0
+Compra
+20z
+Venda
+—
+Ataque
+135
+Slots
+2
+Nível mínimo
+50
+Efeito neste servidor
+bonus3 bAddEffOnSkill,"RG_RAID",Eff_Poison,1000;
+autobonus "{ bonus2 bAddClass,Class_All,10; }",5,5000,BF_WEAPON|BF_SHORT,"{ specialeffect2 EF_POTION_BERSERK; }";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Freeoni [dica: MVP] Nv 69 10.00%
+Como aparece no jogo
+Weihna [2]
+Arma · Dagger
+Ataque: 135
+Alcance: 1
+Nível da Arma: 3
+Nível Mínimo: 50
+Efeito neste servidor
+bonus3 bAddEffOnSkill,"RG_RAID",Eff_Poison,1000;
+autobonus "{ bonus2 bAddClass,Class_All,10; }",5,5000,BF_WEAPON|BF_SHORT,"{ specialeffect2 EF_POTION_BERSERK; }";
+Classes: Assassin, Rogue, Thief
+Peso: 50.0 Compra: 20z #13047

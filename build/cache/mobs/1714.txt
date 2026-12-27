@@ -1,0 +1,45 @@
+===== #1714
+← Monstros
+Ferus
+#1714 · FERUS
+Fogo 2 Dragão Grande
+Nível
+70
+HP
+29.218
+Ataque
+1056
+Defesa
+14
+EXP base
+8.093
+EXP classe
+3.952
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Morango Curativo 100.00%
+Canino de Dragão Diversos 100.00%
+Pele de Dragão Diversos 100.00%
+Escama de Dragão Diversos 100.00%
+Bijuteria Vermelha Diversos 100.00%
+Chapéu de Magni Armadura 10.00%
+Coração Flamejante Diversos 4.00%
+Carta Ferus Escarlate Carta 0.20%
+Onde encontrar
+3 mapas · 90 ao mesmo tempo
+abyss_02 ×50
+abyss_01 ×30
+abyss_03 ×10

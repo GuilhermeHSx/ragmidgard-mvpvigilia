@@ -1,0 +1,24 @@
+===== #711
+Broto
+#711 · Shoot
+Diversos
+Peso
+1.0
+Compra
+16z
+Venda
+—
+Dropado por (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Planta vermelha Nv 1 100.00%
+Planta Azul Nv 1 100.00%
+Planta Amarela Nv 1 100.00%
+Rafflesia Nv 17 100.00%
+Parasita Nv 49 100.00%
+Les Nv 39 100.00%
+Mandrágora Nv 12 60.00%
+Mandrágora Nv 12 60.00%
+Como aparece no jogo
+Broto
+Diversos
+Peso: 1.0 Compra: 16z #711

@@ -1,0 +1,33 @@
+===== #2508
+Capa Velha
+#2508 · Ragamuffin_Cape · Garment
+Armadura Refinável
+Peso
+50.0
+Compra
+56.000z
+Venda
+—
+Defesa
+1
+Efeito neste servidor
+bonus bUnbreakableGarment;
+bonus bMdef,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Baú do Tesouro Miniboss Nv 99 10.00%
+Mascarado Nv 55 10.00%
+Chepet Nv 42 1.00%
+Sombra da Vaidade Miniboss Nv 96 1.00%
+Druida Maligno Nv 58 0.40%
+Ilusão das Trevas Miniboss Nv 77 0.30%
+Como aparece no jogo
+Capa Velha
+Armadura
+Defesa: 1
+Efeito neste servidor
+bonus bUnbreakableGarment;
+bonus bMdef,10;
+Classes: All, Novice, SuperNovice
+Peso: 50.0 Compra: 56.000z #2508

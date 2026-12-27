@@ -1,0 +1,44 @@
+===== #1920
+← Monstros
+Sombra da Vaidade
+#1920 · MOROCC_3
+Miniboss Morto-Vivo 3 Demônio Médio
+Nível
+96
+HP
+143.000
+Ataque
+3400
+Defesa
+15
+EXP base
+50.000
+EXP classe
+80.000
+Dano que recebe por elemento
+Morto-Vivo 3
+Neutro 100%
+Água 125%
+Terra 75%
+Fogo 175%
+Vento 100%
+Veneno -75%
+Sagrado 200%
+Sombrio -75%
+Fantasma 150%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cristal da Escuridão Diversos 100.00%
+Fragmento da Escuridão Diversos 100.00%
+Brigan Diversos 100.00%
+Elunium Diversos 16.00%
+Comedor Sangrento [2] Arma 1.50%
+Capa Velha Armadura 1.00%
+Mão Maldita [1] Armadura 0.30%
+Onde encontrar
+3 mapas · 107 ao mesmo tempo
+moc_fild22 ×60
+moc_fild21 ×46
+moc_fild20 ×1

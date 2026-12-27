@@ -1,0 +1,40 @@
+===== #1813
+← Monstros
+Hydrolancer
+#1813 · EVENT_HYDRO
+Miniboss Fantasma 1 Anjo Grande
+Nível
+99
+HP
+1.880.000
+Ataque
+15000
+Defesa
+60
+EXP base
+4.000.000
+EXP classe
+2.000.000
+Dano que recebe por elemento
+Fantasma 1
+Neutro 25%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 125%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabeça de Dragão Maligno Diversos 100.00%
+Coquetel do Dragão Curativo 100.00%
+Arca de Tesouro Diversos 100.00%
+Matadora de Dragão Arma 50.00%
+Coroa Adornada Armadura 50.00%
+Bardiche [1] Arma 50.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

@@ -1,0 +1,26 @@
+===== #60034
+Ovo Surpresa Natalino
+#60034 · Xmas_Surprise_Egg
+Cash
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Chances ao abrir
+Um item por uso: primeiro sai o grupo, pela chance dele, e depois um item do grupo. Sem espaço ou peso no inventário, a caixa não é gasta.
+Ver chances Ver na wiki, com as outras caixas
+Efeito neste servidor
+callfunc "F_OvoNatalino";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Celine Atormentada [dica: MVP] Nv 95 20.00%
+General Noel Miniboss Nv 77 15.00%
+Como aparece no jogo
+Ovo Surpresa Natalino
+Cash
+Efeito neste servidor
+callfunc "F_OvoNatalino";
+Peso: 1.0 Compra: 20z #60034

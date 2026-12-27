@@ -1,0 +1,43 @@
+===== #1073
+← Monstros
+Caranguejo
+#1073 · CRAB
+Água 1 Peixe Pequeno
+Nível
+20
+HP
+2.451
+Ataque
+71
+Defesa
+35
+EXP base
+163
+EXP classe
+101
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (6)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Casco de Caranguejo Diversos 100.00%
+Garra de Crustáceo Diversos 100.00%
+Pedra Diversos 100.00%
+Minério de Elunium Diversos 7.40%
+Poeira Estelar Diversos 2.60%
+Carta Caranguejo Carta 0.20%
+Onde encontrar
+3 mapas · 45 ao mesmo tempo
+cmd_fild02 ×20
+cmd_fild04 ×20
+cmd_fild07 ×5

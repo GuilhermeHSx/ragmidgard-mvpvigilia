@@ -1,0 +1,44 @@
+===== #1246
+← Monstros
+Cookie Natalino
+#1246 · COOKIE_XMAS
+Sagrado 2 Demihuman Pequeno
+Nível
+28
+HP
+2.090
+Ataque
+140
+Defesa
+0
+EXP base
+461
+EXP classe
+284
+Dano que recebe por elemento
+Sagrado 2
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 50%
+Sagrado -25%
+Sombrio 150%
+Fantasma 50%
+Morto-Vivo 125%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Biscoito de Gengibre Curativo 100.00%
+Erva Vermelha Curativo 100.00%
+Zargônio Diversos 40.00%
+Lanças de Gelo Nível 3 Consumível 20.00%
+Pérola Diversos 9.00%
+Capuz [1] Armadura 5.00%
+Caixa de Presente Consumível 1.00%
+Carta Cookie Natalino Carta 0.20%
+Onde encontrar
+2 mapas · 60 ao mesmo tempo
+xmas_dun01 ×40
+xmas_dun02 ×20

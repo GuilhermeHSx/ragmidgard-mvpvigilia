@@ -1,0 +1,44 @@
+===== #1679
+← Monstros
+Venatu
+#1679 · VENATU_4
+Água 2 Amorfo Médio
+Nível
+75
+HP
+12.300
+Ataque
+800
+Defesa
+30
+EXP base
+4.000
+EXP classe
+2.000
+Dano que recebe por elemento
+Água 2
+Neutro 100%
+Água 0%
+Terra 100%
+Fogo 25%
+Vento 175%
+Veneno 75%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Parafuso Enferrujado Diversos 100.00%
+Pedaço de Crista Diversos 60.00%
+Aço Diversos 60.00%
+Fragmento Misterioso Diversos 60.00%
+Kit de Culinária Profissional Consumível 20.00%
+Talismã da Armadura Armadura 2.00%
+Elunium Diversos 2.00%
+Carta Venatu Carta 0.20%
+Onde encontrar
+2 mapas · 100 ao mesmo tempo
+juperos_01 ×50
+juperos_02 ×50

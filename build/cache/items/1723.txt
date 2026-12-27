@@ -1,0 +1,36 @@
+===== #1723
+Arco de Luna [2]
+#1723 · Luna_Bow · Both_Hand
+Arma Bow Refinável
+Peso
+200.0
+Compra
+20z
+Venda
+—
+Ataque
+100
+Slots
+2
+Nível mínimo
+30
+Efeito neste servidor
+bonus bDef,2+3*(getrefine()>5)+2*(getrefine()>8);
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arqueiro Guardião Miniboss Nv 80 3.00%
+Prêmio de MVP de (1)
+Vai direto para a mochila de quem leva o MVP, que dá um item só: a chance é a de ser este.
+Atirador de Elite Cecil Nv 99 33.33%
+Como aparece no jogo
+Arco de Luna [2]
+Arma · Bow
+Ataque: 100
+Alcance: 5
+Nível da Arma: 3
+Nível Mínimo: 30
+Efeito neste servidor
+bonus bDef,2+3*(getrefine()>5)+2*(getrefine()>8);
+Classes: Hunter
+Peso: 200.0 Compra: 20z #1723

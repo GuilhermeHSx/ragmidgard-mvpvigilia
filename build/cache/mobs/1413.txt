@@ -1,0 +1,44 @@
+===== #1413
+← Monstros
+Ginseng Selvagem
+#1413 · WILD_GINSENG
+Fogo 2 Planta Pequeno
+Nível
+46
+HP
+6.900
+Ataque
+220
+Defesa
+10
+EXP base
+1.038
+EXP classe
+692
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Folha de Hinalle Curativo 100.00%
+Folha de Aloe Curativo 100.00%
+Raiz de Planta Carnívora Diversos 100.00%
+Flor de Planta Carnívora Diversos 100.00%
+Batata Doce Curativo 100.00%
+Morango Curativo 100.00%
+Cordel [4] Arma 0.20%
+Carta Ermitão Selvagem Carta 0.20%
+Onde encontrar
+2 mapas · 22 ao mesmo tempo
+gon_dun03 ×20
+gon_fild01 ×2

@@ -1,0 +1,39 @@
+===== #2993
+← Monstros
+Poltergeist Sangrento
+#2993 · XM_HYLOZOIST
+Sombrio 3 Demônio Pequeno
+Nível
+93
+HP
+75.293
+Ataque
+2182
+Defesa
+40
+EXP base
+55.880
+EXP classe
+58.900
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Espeto Quebrado Diversos 20.00%
+Carretel Diversos 20.00%
+Almofada de Alfinetes Diversos 20.00%
+Boneco de Pelúcia Diversos 10.00%
+Água Amaldiçoada Consumível 10.00%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

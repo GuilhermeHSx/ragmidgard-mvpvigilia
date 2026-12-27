@@ -1,0 +1,45 @@
+===== #1028
+← Monstros
+Esqueleto Soldado
+#1028 · SOLDIER_SKELETON
+Morto-Vivo 1 Morto-Vivo Médio
+Nível
+29
+HP
+2.334
+Ataque
+221
+Defesa
+10
+EXP base
+372
+EXP classe
+226
+Dano que recebe por elemento
+Morto-Vivo 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 125%
+Vento 100%
+Veneno -25%
+Sagrado 150%
+Sombrio -25%
+Fantasma 100%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Osso Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Faca [3] Arma 30.00%
+Minério de Oridecon Diversos 12.00%
+Stiletto [2] Arma 10.00%
+Adaga [3] Arma 2.40%
+Espólio Diversos 2.00%
+Carta Esqueleto Soldado Carta 0.20%
+Onde encontrar
+3 mapas · 95 ao mesmo tempo
+pay_dun01 ×50
+moc_pryd02 ×30
+pay_dun02 ×15

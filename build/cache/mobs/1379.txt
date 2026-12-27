@@ -1,0 +1,45 @@
+===== #1379
+← Monstros
+Pesadelo Sombrio
+#1379 · NIGHTMARE_TERROR
+Sombrio 3 Demônio Grande
+Nível
+78
+HP
+22.605
+Ataque
+757
+Defesa
+37
+EXP base
+6.683
+EXP classe
+4.359
+Dano que recebe por elemento
+Sombrio 3
+Neutro 100%
+Água 50%
+Terra 50%
+Fogo 50%
+Vento 50%
+Veneno 0%
+Sagrado 175%
+Sombrio -50%
+Fantasma 25%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (10)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ferradura em Chamas Diversos 100.00%
+Erva Azul Curativo 30.00%
+Espíritos Anciões Nível 5 Consumível 20.00%
+Poção Azul Curativo 10.00%
+Rosário Armadura 6.00%
+Contrato Infernal Consumível 4.00%
+Chifres Infernais Equipamento de Pet 0.60%
+Rosário [1] Armadura 0.20%
+Infiltrador Arma 0.20%
+Carta Pesadelo Sombrio Carta 0.20%
+Onde encontrar
+1 mapa · 46 ao mesmo tempo
+mag_dun02 ×46

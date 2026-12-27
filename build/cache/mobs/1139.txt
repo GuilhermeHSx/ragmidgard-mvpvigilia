@@ -1,0 +1,53 @@
+===== #1139
+← Monstros
+Louva-a-Deus
+#1139 · MANTIS
+Terra 1 Inseto Médio
+Nível
+26
+HP
+2.472
+Ataque
+118
+Defesa
+10
+EXP base
+393
+EXP classe
+248
+Dano que recebe por elemento
+Terra 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 150%
+Vento 50%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Foice de Louva-a-Deus Diversos 100.00%
+Scell Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Casca Rija Diversos 50.00%
+Vida Verdejante Diversos 22.00%
+Minério de Elunium Diversos 14.00%
+Esmeralda Diversos 2.00%
+Carta Louva-a-Deus Carta 0.20%
+Onde encontrar
+11 mapas · 293 ao mesmo tempo
+mjolnir_08 ×60
+mjolnir_05 ×40
+prt_maze03 ×30
+lou_fild01 ×30
+mjolnir_03 ×30
+mosk_fild02 ×30
+gef_fild06 ×20
+mjolnir_04 ×20
+mjolnir_10 ×20
+mosk_dun01 ×10
+prt_maze01 ×3

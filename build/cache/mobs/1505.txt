@@ -1,0 +1,44 @@
+===== #1505
+← Monstros
+Loli Ruri
+#1505 · LOLI_RURI
+Sombrio 4 Demônio Grande
+Nível
+71
+HP
+23.470
+Ataque
+1476
+Defesa
+39
+EXP base
+6.641
+EXP classe
+4.314
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Boneco de Gato Preto Diversos 100.00%
+Meia Listrada Diversos 100.00%
+Gaiola de Morcegos Diversos 100.00%
+Elunium Diversos 20.00%
+Suco Vermelho-Sangue Consumível 4.00%
+Broche Lunático [1] Armadura 1.00%
+Óculos Engraçados Equipamento de Pet 0.60%
+Sussurros de Loki Diversos 0.20%
+Carta Loli Ruri Carta 0.20%
+Onde encontrar
+1 mapa · 21 ao mesmo tempo
+nif_fild02 ×21

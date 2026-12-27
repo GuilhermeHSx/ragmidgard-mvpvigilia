@@ -1,0 +1,33 @@
+===== #2221
+← Monstros
+Randel
+#2221 · RANDEL
+Sagrado 3 Demihuman Médio
+Nível
+95
+HP
+190.000
+Ataque
+2539
+Defesa
+68
+EXP base
+32.367
+EXP classe
+31.752
+Dano que recebe por elemento
+Sagrado 3
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno 25%
+Sagrado -50%
+Sombrio 175%
+Fantasma 25%
+Morto-Vivo 150%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Onde encontrar
+1 mapa · 42 ao mesmo tempo
+lhz_dun04 ×42

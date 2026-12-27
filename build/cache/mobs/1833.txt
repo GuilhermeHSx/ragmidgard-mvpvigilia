@@ -1,0 +1,44 @@
+===== #1833
+← Monstros
+Kasa
+#1833 · KASA
+Miniboss Fogo 3 Amorfo Grande
+Nível
+85
+HP
+80.375
+Ataque
+3030
+Defesa
+23
+EXP base
+49.000
+EXP classe
+38.000
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coração Incandescente Diversos 100.00%
+Pelugem Incandescente Diversos 100.00%
+Coração Flamejante Diversos 3.00%
+Couraça da Fúria Flamejante Armadura 1.00%
+Arco Incendiário [1] Arma 1.00%
+Cajado Perfurador Arma 1.00%
+Anel Elemental Menor Armadura 0.10%
+Carta Kasa Carta 0.01%
+Onde encontrar
+2 mapas · 85 ao mesmo tempo
+thor_v01 ×45
+thor_v03 ×40

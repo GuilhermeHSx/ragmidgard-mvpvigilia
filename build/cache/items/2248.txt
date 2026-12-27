@@ -1,0 +1,21 @@
+===== #2248
+Chapéu do Velho Oeste
+#2248 · Western_Grace · Head_Top
+Armadura Refinável
+Peso
+40.0
+Compra
+15.000z
+Venda
+—
+Defesa
+3
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lobo Errante Miniboss Nv 24 20.00%
+Como aparece no jogo
+Chapéu do Velho Oeste
+Armadura
+Defesa: 3
+Classes: All, Novice, SuperNovice
+Peso: 40.0 Compra: 15.000z #2248

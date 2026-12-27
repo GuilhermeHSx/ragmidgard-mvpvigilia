@@ -1,0 +1,24 @@
+===== #515
+Cenoura
+#515 · Carrot
+Curativo
+Peso
+2.0
+Compra
+15z
+Venda
+—
+Efeito neste servidor
+itemheal rand(18,20),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Lunático Nv 3 100.00%
+Zhu Po Long Miniboss Nv 54 100.00%
+Duneyrr Nv 107 100.00%
+Como aparece no jogo
+Cenoura
+Curativo
+Efeito neste servidor
+itemheal rand(18,20),0;
+Peso: 2.0 Compra: 15z #515

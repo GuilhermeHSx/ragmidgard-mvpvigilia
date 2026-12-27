@@ -1,0 +1,31 @@
+===== #2506
+Manteau [1]
+#2506 · Manteau_ · Garment
+Armadura Refinável
+Peso
+60.0
+Compra
+32.000z
+Venda
+—
+Defesa
+4
+Slots
+1
+Dropado por (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cavaleiro Tempestuoso [dica: MVP] Nv 77 50.00%
+Apocalipse Nv 66 4.00%
+Apocalipse Infernal Nv 86 4.00%
+Aparição Nv 74 1.60%
+Retribuição Miniboss Nv 79 0.50%
+Baú do Tesouro Miniboss Nv 99 0.43%
+Alma Penada Nv 53 0.40%
+Dullahan Nv 62 0.20%
+Mímico Antigo Nv 60 0.20%
+Como aparece no jogo
+Manteau [1]
+Armadura
+Defesa: 4
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, StarGladiator, Swordman, Taekwon, Thief
+Peso: 60.0 Compra: 32.000z #2506

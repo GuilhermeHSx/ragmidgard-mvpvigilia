@@ -1,0 +1,44 @@
+===== #1033
+← Monstros
+Salgueiro Ancião
+#1033 · ELDER_WILOW
+Fogo 2 Planta Médio
+Nível
+20
+HP
+693
+Ataque
+58
+Defesa
+10
+EXP base
+163
+EXP classe
+101
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Resina Diversos 100.00%
+Tronco Diversos 70.00%
+Lanças de Fogo Nível 3 Consumível 20.00%
+Galho Seco Consumível 20.00%
+Sangue Escarlate Diversos 10.00%
+Minério de Elunium Diversos 8.00%
+Armadura de Madeira [1] Armadura 6.00%
+Carta Salgueiro Ancião Carta 0.20%
+Onde encontrar
+2 mapas · 140 ao mesmo tempo
+moc_fild03 ×70
+pay_fild07 ×70

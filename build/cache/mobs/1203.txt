@@ -1,0 +1,49 @@
+===== #1203
+← Monstros
+Mysteltainn
+#1203 · MYSTELTAINN
+Miniboss Sombrio 4 Amorfo Grande
+Nível
+76
+HP
+33.350
+Ataque
+1160
+Defesa
+30
+EXP base
+6.457
+EXP classe
+5.159
+Dano que recebe por elemento
+Sombrio 4
+Neutro 100%
+Água 25%
+Terra 25%
+Fogo 25%
+Vento 25%
+Veneno -25%
+Sagrado 200%
+Sombrio -100%
+Fantasma 0%
+Morto-Vivo 0%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Biotita Diversos 100.00%
+Oridecon Diversos 24.30%
+Aço Diversos 12.00%
+Espada Matadora [3] Arma 7.00%
+Espada Bastarda [3] Arma 4.00%
+Claymore Arma 0.20%
+Sussurros de Loki Diversos 0.10%
+Carta Mysteltainn Carta 0.01%
+Onde encontrar
+7 mapas · 7 ao mesmo tempo
+alde_dun04 ×1
+gefenia01 ×1
+gefenia02 ×1
+gefenia03 ×1
+gefenia04 ×1
+gl_cas02 ×1
+gl_knt02 ×1

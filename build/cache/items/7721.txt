@@ -1,0 +1,21 @@
+===== #7721
+Baú de Tesouro
+#7721 · Treasure_Box_
+Diversos
+Peso
+50.0
+Compra
+100z
+Venda
+—
+Dropado por (5)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tesouro Miniboss Nv 98 100.00%
+Isis Miniboss Nv 47 5.00%
+Sorrateiro Miniboss Nv 43 3.00%
+Anaconda Miniboss Nv 23 2.00%
+Serpente Miniboss Nv 15 1.00%
+Como aparece no jogo
+Baú de Tesouro
+Diversos
+Peso: 50.0 Compra: 100z #7721

@@ -1,0 +1,53 @@
+===== #1114
+← Monstros
+Poeira
+#1114 · DUSTINESS
+Vento 2 Inseto Pequeno
+Nível
+21
+HP
+1.044
+Ataque
+80
+Defesa
+0
+EXP base
+218
+EXP classe
+140
+Dano que recebe por elemento
+Vento 2
+Neutro 100%
+Água 25%
+Terra 175%
+Fogo 100%
+Vento 0%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (7)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Pó de Traça Diversos 100.00%
+Asas de Traça Diversos 100.00%
+Antenas de Inseto Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Poeira Estelar Diversos 2.00%
+Disfarce Armadura 0.80%
+Carta Poeira Carta 0.20%
+Onde encontrar
+12 mapas · 305 ao mesmo tempo
+mjolnir_12 ×50
+yuno_fild01 ×50
+gef_fild05 ×30
+yuno_fild05 ×30
+yuno_fild12 ×30
+um_fild02 ×20
+yuno_fild02 ×20
+yuno_fild08 ×20
+yuno_fild09 ×20
+yuno_fild10 ×20
+um_fild01 ×10
+prt_maze01 ×5

@@ -1,0 +1,45 @@
+===== #1067
+← Monstros
+Cornutus
+#1067 · CORNUTUS
+Água 1 Peixe Pequeno
+Nível
+23
+HP
+1.620
+Ataque
+109
+Defesa
+30
+EXP base
+240
+EXP classe
+149
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Concha Diversos 100.00%
+Scell Diversos 100.00%
+Casca Rija Diversos 100.00%
+Gema Azul Diversos 20.00%
+Minério de Elunium Diversos 10.60%
+Cristal Azul Diversos 9.00%
+Escudo [1] Armadura 1.00%
+Carta Cornutus Carta 0.20%
+Onde encontrar
+3 mapas · 90 ao mesmo tempo
+iz_dun02 ×60
+iz_dun01 ×15
+cmd_fild02 ×15

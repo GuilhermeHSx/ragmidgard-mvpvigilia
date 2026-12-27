@@ -1,0 +1,44 @@
+===== #1170
+← Monstros
+Sohee
+#1170 · SOHEE
+Água 1 Demônio Médio
+Nível
+33
+HP
+5.628
+Ataque
+210
+Defesa
+0
+EXP base
+739
+EXP classe
+455
+Dano que recebe por elemento
+Água 1
+Neutro 100%
+Água 25%
+Terra 100%
+Fogo 50%
+Vento 175%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelos Morenos Diversos 100.00%
+Erva Vermelha Curativo 100.00%
+Emblema Oficial Consumível 70.00%
+Saia Virginal Diversos 10.00%
+Faca de Prata da Castidade Consumível 4.00%
+Sobrepeliz [1] Armadura 1.00%
+Stiletto [3] Arma 1.00%
+Chapéu de Enfermeira Armadura 0.20%
+Carta Sohee Carta 0.20%
+Onde encontrar
+1 mapa · 70 ao mesmo tempo
+pay_dun03 ×70

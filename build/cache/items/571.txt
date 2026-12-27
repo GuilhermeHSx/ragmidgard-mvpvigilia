@@ -1,0 +1,23 @@
+===== #571
+Bengala Doce da Sorte
+#571 · Lucky_Candy_Cane
+Curativo
+Peso
+4.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+itemheal rand(105,145),0;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Gullinbrusti Miniboss Nv 20 100.00%
+Zhu Po Long Miniboss Nv 54 5.00%
+Como aparece no jogo
+Bengala Doce da Sorte
+Curativo
+Efeito neste servidor
+itemheal rand(105,145),0;
+Peso: 4.0 Compra: 20z #571

@@ -1,0 +1,29 @@
+===== #1767
+Flecha Sombria
+#1767 · Arrow_Of_Shadow · Ammo
+Munição Arrow
+Peso
+0.2
+Compra
+3z
+Venda
+—
+Ataque
+30
+Nível mínimo
+1
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Rosa Selvagem Nv 38 100.00%
+Como aparece no jogo
+Flecha Sombria
+Munição · Arrow
+Ataque: 30
+Nível Mínimo: 1
+Efeito neste servidor
+bonus bAtkEle,Ele_Dark;
+Classes: Archer, Assassin, BardDancer, Hunter, Rogue, Thief
+Peso: 0.2 Compra: 3z #1767

@@ -1,0 +1,43 @@
+===== #1634
+← Monstros
+Seyren Windsor
+#1634 · SEYREN
+Fogo 3 Demônio Médio
+Nível
+91
+HP
+88.402
+Ataque
+2100
+Defesa
+63
+EXP base
+100.000
+EXP classe
+116.460
+Dano que recebe por elemento
+Fogo 3
+Neutro 100%
+Água 200%
+Terra 0%
+Fogo -25%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 50%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algema de Identificação Diversos 100.00%
+Claymore Arma 40.00%
+Velha Caixa Azul Consumível 6.00%
+Elmo [1] Armadura 2.40%
+Matadora de Dragão Arma 0.40%
+Armadura Metálica [1] Armadura 0.20%
+Roubel [1] Arma 0.20%
+Carta Seyren Carta 0.20%
+Onde encontrar
+1 mapa · 42 ao mesmo tempo
+lhz_dun03 ×42

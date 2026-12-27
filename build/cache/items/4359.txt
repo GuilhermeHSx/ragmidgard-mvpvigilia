@@ -1,0 +1,22 @@
+===== #4359
+Carta Algoz Eremes
+#4359 · B_Eremes_Card · Garment
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+skill "AS_CLOAKING",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Algoz Eremes [dica: MVP] Nv 99 0.01%
+Como aparece no jogo
+Carta Algoz Eremes
+Carta
+Efeito neste servidor
+skill "AS_CLOAKING",3;
+Peso: 1.0 Compra: 20z #4359

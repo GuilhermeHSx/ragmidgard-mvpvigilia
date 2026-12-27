@@ -1,0 +1,42 @@
+===== #1861
+← Monstros
+Choco
+#1861 · E_CHOCO
+Fogo 1 Bruto Pequeno
+Nível
+43
+HP
+4.278
+Ataque
+315
+Defesa
+5
+EXP base
+1.265
+EXP classe
+1.265
+Dano que recebe por elemento
+Fogo 1
+Neutro 100%
+Água 150%
+Terra 50%
+Fogo 25%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Garra de Macaco Diversos 100.00%
+Cauda de Yoyo Diversos 100.00%
+Banana Curativo 100.00%
+Doce de Banana Diversos 100.00%
+Elunium Diversos 10.60%
+Fruto de Yggdrasil Curativo 5.00%
+Banana Tropical Consumível 4.00%
+Carta Choco Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

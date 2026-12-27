@@ -1,0 +1,45 @@
+===== #1135
+← Monstros
+Kobold
+#1135 · KOBOLD_3
+Fogo 2 Demihuman Médio
+Nível
+31
+HP
+2.179
+Ataque
+186
+Defesa
+15
+EXP base
+644
+EXP classe
+407
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cabelo Azul Diversos 100.00%
+Zargônio Diversos 40.00%
+Aço Diversos 20.00%
+Erva Amarela Curativo 20.00%
+Sangue Escarlate Diversos 7.00%
+Marreta [3] Arma 1.00%
+Broquel [1] Armadura 0.60%
+Carta Kobold Carta 0.20%
+Onde encontrar
+3 mapas · 60 ao mesmo tempo
+gef_fild12 ×30
+gef_fild08 ×20
+gef_fild06 ×10

@@ -1,0 +1,37 @@
+===== #1141
+Espada Imaterial
+#1141 · Immaterial_Sword · Right_Hand
+Arma 1hSword Refinável
+Peso
+90.0
+Compra
+20z
+Venda
+—
+Ataque
+140
+Nível mínimo
+40
+Efeito neste servidor
+bonus bAtkEle,Ele_Ghost;
+bonus2 bSPVanishRate,30,30;
+bonus bSPDrainValue,-1;
+bonus bUnbreakableWeapon;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+General Tartaruga [dica: MVP] Nv 97 8.00%
+Como aparece no jogo
+Espada Imaterial
+Arma · 1hSword
+Ataque: 140
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 40
+Efeito neste servidor
+bonus bAtkEle,Ele_Ghost;
+bonus2 bSPVanishRate,30,30;
+bonus bSPDrainValue,-1;
+bonus bUnbreakableWeapon;
+Classes: Alchemist, Assassin, Blacksmith, Crusader, Knight, Merchant, Rogue, Swordman, Thief
+Peso: 90.0 Compra: 20z #1141

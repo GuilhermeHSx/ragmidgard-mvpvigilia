@@ -1,0 +1,37 @@
+===== #1270
+Katar Perfurante [1]
+#1270 · Drill_Katar · Both_Hand
+Arma Katar Refinável
+Peso
+140.0
+Compra
+20z
+Venda
+—
+Ataque
+110
+Slots
+1
+Nível mínimo
+55
+Efeito neste servidor
+bonus bHit,30;
+bonus3 bAutoSpell,"ST_FULLSTRIP",1,150;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Byorgue Miniboss Nv 86 5.00%
+Baú do Tesouro Miniboss Nv 99 1.50%
+Alicel Nv 75 1.00%
+Como aparece no jogo
+Katar Perfurante [1]
+Arma · Katar
+Ataque: 110
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 55
+Efeito neste servidor
+bonus bHit,30;
+bonus3 bAutoSpell,"ST_FULLSTRIP",1,150;
+Classes: Assassin
+Peso: 140.0 Compra: 20z #1270

@@ -1,0 +1,37 @@
+===== #1471
+Fogo Infernal
+#1471 · Hell_Fire · Both_Hand
+Arma 2hSpear Refinável
+Peso
+350.0
+Compra
+20z
+Venda
+—
+Ataque
+200
+Nível mínimo
+48
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+bonus3 bAutoSpell,"MG_FIREBALL",3,100;
+bonus bStr,3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (3)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Ifrit [dica: MVP] Nv 99 100.00%
+Boitatá [dica: MVP] Nv 93 10.00%
+Serpente Suprema [dica: MVP] Nv 73 8.00%
+Como aparece no jogo
+Fogo Infernal
+Arma · 2hSpear
+Ataque: 200
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 48
+Efeito neste servidor
+bonus bAtkEle,Ele_Fire;
+bonus3 bAutoSpell,"MG_FIREBALL",3,100;
+bonus bStr,3;
+Classes: Crusader, Knight, Swordman
+Peso: 350.0 Compra: 20z #1471

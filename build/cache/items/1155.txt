@@ -1,0 +1,29 @@
+===== #1155
+Espada Bastarda [3]
+#1155 · Bastard_Sword_ · Both_Hand
+Arma 2hSword Refinável
+Peso
+160.0
+Compra
+22.500z
+Venda
+—
+Ataque
+115
+Slots
+3
+Nível mínimo
+18
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mysteltainn Miniboss Nv 76 4.00%
+Tamruan Nv 52 1.60%
+Como aparece no jogo
+Espada Bastarda [3]
+Arma · 2hSword
+Ataque: 115
+Alcance: 1
+Nível da Arma: 2
+Nível Mínimo: 18
+Classes: Crusader, Knight, Swordman
+Peso: 160.0 Compra: 22.500z #1155

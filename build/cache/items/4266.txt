@@ -1,0 +1,22 @@
+===== #4266
+Carta Eclipse
+#4266 · Eclipse_Card · Garment
+Carta
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+bonus bVit,1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Eclipse Miniboss Nv 6 0.01%
+Como aparece no jogo
+Carta Eclipse
+Carta
+Efeito neste servidor
+bonus bVit,1;
+Peso: 1.0 Compra: 20z #4266

@@ -1,0 +1,32 @@
+===== #1241
+Adaga Profana
+#1241 · Cursed_Dagger · Right_Hand
+Arma Dagger Refinável
+Peso
+40.0
+Compra
+80.000z
+Venda
+—
+Ataque
+55
+Nível mínimo
+85
+Efeito neste servidor
+bonus2 bAddEff,Eff_Curse,5000;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (2)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Arquimaga Kathryne [dica: MVP] Nv 99 100.00%
+Sacerdote Maldito Miniboss Nv 79 0.10%
+Como aparece no jogo
+Adaga Profana
+Arma · Dagger
+Ataque: 55
+Alcance: 1
+Nível da Arma: 4
+Nível Mínimo: 85
+Efeito neste servidor
+bonus2 bAddEff,Eff_Curse,5000;
+Classes: Mage, Sage, SoulLinker, Wizard
+Peso: 40.0 Compra: 80.000z #1241

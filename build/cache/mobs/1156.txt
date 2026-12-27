@@ -1,0 +1,47 @@
+===== #1156
+← Monstros
+Petite
+#1156 · PETIT_
+Vento 1 Dragão Médio
+Nível
+45
+HP
+5.747
+Ataque
+300
+Defesa
+20
+EXP base
+1.758
+EXP classe
+1.075
+Dano que recebe por elemento
+Vento 1
+Neutro 100%
+Água 50%
+Terra 150%
+Fogo 100%
+Vento 25%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 100%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Escama de Dragão Diversos 100.00%
+Erva Branca Curativo 100.00%
+Zargônio Diversos 100.00%
+Cauda de Dragão Diversos 60.00%
+Elunium Diversos 12.20%
+Rabo de Petite Diversos 10.00%
+Aloe Vera Consumível 3.00%
+Khukri Arma 0.40%
+Carta Petite Voador Carta 0.20%
+Onde encontrar
+4 mapas · 200 ao mesmo tempo
+mjolnir_03 ×70
+hu_fild04 ×60
+gef_fild06 ×50
+hu_fild07 ×20

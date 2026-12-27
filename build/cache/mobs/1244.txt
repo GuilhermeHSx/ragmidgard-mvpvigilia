@@ -1,0 +1,42 @@
+===== #1244
+← Monstros
+Jakk Natalino
+#1244 · JAKK_XMAS
+Fogo 2 Amorfo Médio
+Nível
+38
+HP
+3.581
+Ataque
+315
+Defesa
+5
+EXP base
+1.113
+EXP classe
+688
+Dano que recebe por elemento
+Fogo 2
+Neutro 100%
+Água 175%
+Terra 25%
+Fogo 0%
+Vento 100%
+Veneno 125%
+Sagrado 100%
+Sombrio 100%
+Fantasma 75%
+Morto-Vivo 75%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (8)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Zé-Lanterna Diversos 100.00%
+Zargônio Diversos 100.00%
+Papel de presente Diversos 100.00%
+Laço para presente Diversos 100.00%
+Elunium Diversos 6.20%
+Caixa de Presente Consumível 4.00%
+Malha [1] Armadura 1.00%
+Carta Jakk Carta 0.20%
+Onde encontrar
+Sem spawn fixo: este monstro é invocado por script (quest, instância ou evento).

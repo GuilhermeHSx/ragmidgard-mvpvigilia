@@ -1,0 +1,52 @@
+===== #1077
+← Monstros
+Esporo Venenoso
+#1077 · POISON_SPORE
+Veneno 1 Planta Médio
+Nível
+19
+HP
+665
+Ataque
+89
+Defesa
+0
+EXP base
+186
+EXP classe
+93
+Dano que recebe por elemento
+Veneno 1
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 0%
+Sagrado 100%
+Sombrio 50%
+Fantasma 100%
+Morto-Vivo 50%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Esporo Venenoso Diversos 100.00%
+Erva Verde Curativo 100.00%
+Esporo de Cogumelo Diversos 100.00%
+Erva Azul Curativo 12.00%
+Karvodailnirol Diversos 10.00%
+Chapéu [1] Armadura 4.00%
+Erva Letal Consumível 4.00%
+Zargônio Diversos 1.00%
+Carta Esporo Venenoso Carta 0.20%
+Onde encontrar
+9 mapas · 247 ao mesmo tempo
+pay_fild05 ×65
+mjolnir_07 ×60
+gef_dun00 ×25
+cmd_fild01 ×20
+gef_fild08 ×20
+pay_fild10 ×20
+prt_sewb3 ×15
+treasure01 ×12
+gef_fild09 ×10

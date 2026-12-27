@@ -1,0 +1,35 @@
+===== #1476
+Foice [1]
+#1476 · Crescent_Scythe_ · Both_Hand
+Arma 2hSpear Refinável
+Peso
+250.0
+Compra
+20z
+Venda
+—
+Ataque
+180
+Slots
+1
+Nível mínimo
+48
+Efeito neste servidor
+bonus bCritical,30;
+bonus bHit,10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por (1)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Bafomé [dica: MVP] Nv 81 5.00%
+Como aparece no jogo
+Foice [1]
+Arma · 2hSpear
+Ataque: 180
+Alcance: 3
+Nível da Arma: 4
+Nível Mínimo: 48
+Efeito neste servidor
+bonus bCritical,30;
+bonus bHit,10;
+Classes: Crusader, Knight, Swordman
+Peso: 250.0 Compra: 20z #1476

@@ -1,0 +1,51 @@
+===== #1275
+← Monstros
+Alice
+#1275 · ALICE
+Neutro 3 Demihuman Médio
+Nível
+62
+HP
+10.000
+Ataque
+550
+Defesa
+5
+EXP base
+3.583
+EXP classe
+2.400
+Dano que recebe por elemento
+Neutro 3
+Neutro 100%
+Água 100%
+Terra 100%
+Fogo 100%
+Vento 100%
+Veneno 100%
+Sagrado 100%
+Sombrio 100%
+Fantasma 0%
+Morto-Vivo 100%
+Verde: fraqueza (recebe mais). Vermelho: resistência. 0% é imune; negativo cura.
+Drops (9)
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Avental de Alice Diversos 100.00%
+Cura Nível 5 Consumível 20.00%
+Vassoura Velha Consumível 8.00%
+Batom Diversos 6.00%
+Avental Elegante Consumível 4.00%
+Kit de Culinária Real Consumível 2.00%
+Sapatilha de Cristal Armadura 0.60%
+Lacinhos Armadura 0.20%
+Carta Alice Carta 0.20%
+Onde encontrar
+8 mapas · 45 ao mesmo tempo
+kh_dun01 ×25
+tha_t02 ×10
+tha_t01 ×5
+gl_cas01 ×1
+gl_cas02 ×1
+gl_in01 ×1
+gl_knt01 ×1
+gl_knt02 ×1

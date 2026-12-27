@@ -1,0 +1,3260 @@
+===== #585
+Brusti
+# 585 · Wurst
+Consumível
+Peso
+4.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+itemheal rand(15,20),0;
+itemskill "PR_MAGNIFICAT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Brusti
+Consumível
+Efeito neste servidor
+itemheal rand(15,20),0;
+itemskill "PR_MAGNIFICAT",3;
+Peso: 4.0 Compra: 2 z # 585
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #601
+Asa de Mosca
+# 601 · Wing_Of_Fly
+Consumível
+Peso
+5.0
+Compra
+60z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 8 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Punk Nv 43 100.00%
+Quve Nv 40 100.00%
+Gângster Miniboss Nv 40 100.00%
+Anopheles Nv 23 100.00%
+Lavadeira Nv 61 60.00%
+ChonChon Nv 4 20.00%
+ChonChon Nv 4 20.00%
+Familiar Nv 8 10.00%
+Como aparece no jogo
+Asa de Mosca
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 5.0 Compra: 60 z # 601
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #602
+Asa de Borboleta
+# 602 · Wing_Of_Butterfly
+Consumível
+Peso
+5.0
+Compra
+300z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 7 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Alma Penada Nv 53 100.00%
+Escaravelho Nv 46 100.00%
+Borboleta Sanguinária Nv 55 100.00%
+Creamy Nv 16 40.00%
+Creamy Ameaçador Nv 62 40.00%
+Lavadeira Nv 61 30.00%
+Creamy Nv 16 20.00%
+Como aparece no jogo
+Asa de Borboleta
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",3;
+Peso: 5.0 Compra: 300 z # 602
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #605
+Analgésico
+# 605 · Anodyne
+Consumível
+Peso
+10.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "SM_ENDURE",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 10 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Peste Nv 40 20.00%
+Pingu Nv 61 20.00%
+Beholder Invasor Nv 56 20.00%
+Mestre Beholder Nv 70 20.00%
+Nuvem Tóxica Nv 35 10.00%
+Névoa Nv 38 4.00%
+Selvagem Nv 26 3.00%
+Gullinbursti Nv 62 3.00%
+Selvagem Nv 26 2.00%
+Batedor Nv 63 0.20%
+Como aparece no jogo
+Analgésico
+Consumível
+Efeito neste servidor
+itemskill "SM_ENDURE",1;
+Peso: 10.0 Compra: 2.000 z # 605
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #606
+Aloe Vera
+# 606 · Aloebera
+Consumível
+Peso
+10.0
+Compra
+1.500z
+Venda
+—
+Efeito neste servidor
+itemskill "SM_SELFPROVOKE",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 7 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Fumacento Nv 18 100.00%
+Trilobita Nv 32 40.00%
+Pingu Nv 61 20.00%
+Petite Nv 44 3.00%
+Petite Nv 45 3.00%
+Mao Guai Nv 62 2.00%
+Grove Nv 54 2.00%
+Como aparece no jogo
+Aloe Vera
+Consumível
+Efeito neste servidor
+itemskill "SM_SELFPROVOKE",1;
+Peso: 10.0 Compra: 1.500 z # 606
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #610
+Folha de Yggdrasil
+# 610 · Leaf_Of_Yggdrasil
+Consumível
+Peso
+10.0
+Compra
+4.000z
+Venda
+—
+Efeito neste servidor
+itemskill "ALL_RESURRECTION",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 9 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Andarilho Nv 74 100.00%
+ArchAngeling Miniboss Nv 60 100.00%
+Selvagem Dourado Miniboss Nv 99 100.00%
+Angeling Miniboss Nv 20 50.00%
+Escaravelho Nv 46 50.00%
+Druida Maligno Nv 58 40.00%
+Bafomé Jr. Nv 50 20.00%
+Pingu Nv 61 20.00%
+Zangão Gigante Nv 56 3.00%
+Como aparece no jogo
+Folha de Yggdrasil
+Consumível
+Efeito neste servidor
+itemskill "ALL_RESURRECTION",1;
+Peso: 10.0 Compra: 4.000 z # 610
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #611
+Lupa
+# 611 · Spectacles
+Consumível
+Peso
+5.0
+Compra
+40z
+Venda
+—
+Efeito neste servidor
+itemskill "MC_IDENTIFY",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Mímico Nv 51 100.00%
+Alarme Nv 58 100.00%
+Como aparece no jogo
+Lupa
+Consumível
+Efeito neste servidor
+itemskill "MC_IDENTIFY",1;
+Peso: 5.0 Compra: 40 z # 611
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #686
+Coluna de Pedra Nível 3
+# 686 · Earth_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_EARTHSPIKE",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Guardião da Floresta Nv 40 20.00%
+Como aparece no jogo
+Coluna de Pedra Nível 3
+Consumível
+Efeito neste servidor
+itemskill "WZ_EARTHSPIKE",3;
+Peso: 1.0 Compra: 1.000 z # 686
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #687
+Coluna de Pedra Nível 5
+# 687 · Earth_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_EARTHSPIKE",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Tengu Nv 65 20.00%
+Como aparece no jogo
+Coluna de Pedra Nível 5
+Consumível
+Efeito neste servidor
+itemskill "WZ_EARTHSPIKE",5;
+Peso: 1.0 Compra: 2.000 z # 687
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #688
+Lanças de Gelo Nível 3
+# 688 · Cold_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_COLDBOLT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cookie Natalino Nv 28 20.00%
+Como aparece no jogo
+Lanças de Gelo Nível 3
+Consumível
+Efeito neste servidor
+itemskill "MG_COLDBOLT",3;
+Peso: 1.0 Compra: 1.000 z # 688
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #689
+Lanças de Gelo Nível 5
+# 689 · Cold_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_COLDBOLT",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Minhoca Sage Nv 43 20.00%
+Congelador Nv 72 20.00%
+Como aparece no jogo
+Lanças de Gelo Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_COLDBOLT",5;
+Peso: 1.0 Compra: 2.000 z # 689
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #690
+Lanças de Fogo Nível 3
+# 690 · Fire_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREBOLT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Salgueiro Ancião Nv 20 20.00%
+Kaho Nv 60 20.00%
+Como aparece no jogo
+Lanças de Fogo Nível 3
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREBOLT",3;
+Peso: 1.0 Compra: 1.000 z # 690
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #691
+Lanças de Fogo Nível 5
+# 691 · Fire_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREBOLT",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Marduk Nv 40 20.00%
+Minhoca Sage Nv 43 20.00%
+Como aparece no jogo
+Lanças de Fogo Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREBOLT",5;
+Peso: 1.0 Compra: 2.000 z # 691
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #692
+Relâmpago Nível 3
+# 692 · Wind_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_LIGHTNINGBOLT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Creamy Nv 16 20.00%
+Como aparece no jogo
+Relâmpago Nível 3
+Consumível
+Efeito neste servidor
+itemskill "MG_LIGHTNINGBOLT",3;
+Peso: 1.0 Compra: 1.000 z # 692
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #693
+Relâmpago Nível 5
+# 693 · Wind_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_LIGHTNINGBOLT",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 5 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Xamã do Vento Nv 51 20.00%
+Ermitão Maligno Nv 56 20.00%
+Mao Guai Nv 62 20.00%
+Barão Coruja Miniboss Nv 75 10.00%
+Duque Coruja Miniboss Nv 75 10.00%
+Como aparece no jogo
+Relâmpago Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_LIGHTNINGBOLT",5;
+Peso: 1.0 Compra: 2.000 z # 693
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #694
+Espíritos Anciões Nível 3
+# 694 · Ghost_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_SOULSTRIKE",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Deviling Miniboss Nv 31 10.00%
+Como aparece no jogo
+Espíritos Anciões Nível 3
+Consumível
+Efeito neste servidor
+itemskill "MG_SOULSTRIKE",3;
+Peso: 1.0 Compra: 1.000 z # 694
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #695
+Espíritos Anciões Nível 5
+# 695 · Ghost_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_SOULSTRIKE",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 3 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coringa Nv 57 20.00%
+Pesadelo Sombrio Nv 78 20.00%
+Ghostring Miniboss Nv 18 10.00%
+Como aparece no jogo
+Espíritos Anciões Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_SOULSTRIKE",5;
+Peso: 1.0 Compra: 2.000 z # 695
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #696
+Bolas de Fogo Nível 1
+# 696 · Fire_Scroll_2_1
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREBALL",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Bolas de Fogo Nível 1
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREBALL",1;
+Peso: 1.0 Compra: 1.000 z # 696
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #697
+Bolas de Fogo Nível 5
+# 697 · Fire_Scroll_2_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREBALL",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Aquecedor Nv 68 20.00%
+Como aparece no jogo
+Bolas de Fogo Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREBALL",5;
+Peso: 1.0 Compra: 2.000 z # 697
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #698
+Barreira de Fogo Nível 1
+# 698 · Fire_Scroll_3_1
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREWALL",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Barreira de Fogo Nível 1
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREWALL",1;
+Peso: 1.0 Compra: 1.000 z # 698
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #699
+Barreira de Fogo Nível 5
+# 699 · Fire_Scroll_3_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FIREWALL",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Marionete Nv 41 20.00%
+Como aparece no jogo
+Barreira de Fogo Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_FIREWALL",5;
+Peso: 1.0 Compra: 2.000 z # 699
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #700
+Rajada Congelante Nível 1
+# 700 · Cold_Scroll_2_1
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FROSTDIVER",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Marin Nv 15 20.00%
+Marin Nv 15 20.00%
+Como aparece no jogo
+Rajada Congelante Nível 1
+Consumível
+Efeito neste servidor
+itemskill "MG_FROSTDIVER",1;
+Peso: 1.0 Compra: 1.000 z # 700
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12000
+Rajada Congelante Nível 5
+# 12000 · Cold_Scroll_2_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "MG_FROSTDIVER",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Filhote Hatii Nv 61 20.00%
+Como aparece no jogo
+Rajada Congelante Nível 5
+Consumível
+Efeito neste servidor
+itemskill "MG_FROSTDIVER",5;
+Peso: 1.0 Compra: 2.000 z # 12000
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12001
+Cura Nível 3
+# 12001 · Holy_Scroll_1_3
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_HEAL",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Cookie Nv 25 20.00%
+Lude Nv 36 20.00%
+Como aparece no jogo
+Cura Nível 3
+Consumível
+Efeito neste servidor
+itemskill "AL_HEAL",3;
+Peso: 1.0 Compra: 2.000 z # 12001
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12002
+Cura Nível 5
+# 12002 · Holy_Scroll_1_5
+Consumível
+Peso
+1.0
+Compra
+2.000z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_HEAL",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 3 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Alice Nv 62 20.00%
+Planta Carnívora Nv 56 20.00%
+Ninfa Perversa Nv 63 20.00%
+Como aparece no jogo
+Cura Nível 5
+Consumível
+Efeito neste servidor
+itemskill "AL_HEAL",5;
+Peso: 1.0 Compra: 2.000 z # 12002
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12003
+Teleporte Nível 1
+# 12003 · Holy_Scroll_2_1
+Consumível
+Peso
+1.0
+Compra
+1.000z
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Teleporte Nível 1
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 1.0 Compra: 1.000 z # 12003
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12019
+Ovo Sagrado
+# 12019 · Holy_Egg
+Consumível
+Peso
+15.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+itemskill "ALL_RESURRECTION",2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Ovo Sagrado
+Consumível
+Efeito neste servidor
+itemskill "ALL_RESURRECTION",2;
+Peso: 15.0 Compra: 2 z # 12019
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12020
+Água Amaldiçoada
+# 12020 · Water_Of_Darkness
+Consumível
+Peso
+3.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+itemskill "ITEM_ENCHANTARMS",8;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 2 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Anjo Fajuto Nv 65 100.00%
+Violy Nv 75 100.00%
+Como aparece no jogo
+Água Amaldiçoada
+Consumível
+Efeito neste servidor
+itemskill "ITEM_ENCHANTARMS",8;
+Peso: 3.0 Compra: 2 z # 12020
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12029
+Caixa da Escuridão
+# 12029 · Gloomy_Box
+Consumível
+Peso
+20.0
+Compra
+1.000z
+Venda
+10z
+Efeito neste servidor
+itemskill "AC_CONCENTRATION",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Caixa da Escuridão
+Consumível
+Efeito neste servidor
+itemskill "AC_CONCENTRATION",1;
+Peso: 20.0 Compra: 1.000 z # 12029
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12032
+Caixa da Tempestade
+# 12032 · Box_Of_Storm
+Consumível
+Peso
+20.0
+Compra
+1.000z
+Venda
+10z
+Efeito neste servidor
+itemskill "ITEM_ENCHANTARMS",2;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Caixa da Tempestade
+Consumível
+Efeito neste servidor
+itemskill "ITEM_ENCHANTARMS",2;
+Peso: 20.0 Compra: 1.000 z # 12032
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12200
+Bolo Natalino
+# 12200 · Event_Cake
+Consumível
+Peso
+5.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Bolo Natalino
+Consumível
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",3;
+Peso: 5.0 Compra: 20 z # 12200
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12213
+Neuralizador
+# 12213 · Neuralizer
+Consumível
+Peso
+0.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+callfunc "F_CashReset";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Neuralizador
+Consumível
+Efeito neste servidor
+callfunc "F_CashReset";
+Peso: 0.0 Compra: 2 z # 12213
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12236
+Torta de Chocolate
+# 12236 · Choco_Tart
+Consumível
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+percentheal 5,0;
+itemskill "AL_ANGELUS",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Torta de Chocolate
+Consumível
+Efeito neste servidor
+percentheal 5,0;
+itemskill "AL_ANGELUS",5;
+Peso: 10.0 Compra: 20 z # 12236
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12311
+Enorme Galho de Cerejeira
+# 12311 · Large_Spray_Of_Flowers
+Consumível
+Peso
+10.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "ALL_PARTYFLEE",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Enorme Galho de Cerejeira
+Consumível
+Efeito neste servidor
+itemskill "ALL_PARTYFLEE",1;
+Peso: 10.0 # 12311
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12323
+Asa de Mosca de Iniciante
+# 12323 · N_Fly_Wing
+Consumível
+Peso
+0.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Asa de Mosca de Iniciante
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 0.0 # 12323
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12324
+Asa de Borboleta de Iniciante
+# 12324 · N_Butterfly_Wing
+Consumível
+Peso
+0.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Asa de Borboleta de Iniciante
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",3;
+Peso: 0.0 # 12324
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12325
+Lupa de Iniciante
+# 12325 · N_Magnifier
+Consumível
+Peso
+0.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "MC_IDENTIFY",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Lupa de Iniciante
+Consumível
+Efeito neste servidor
+itemskill "MC_IDENTIFY",1;
+Peso: 0.0 # 12325
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12347
+Geleia de Avelã
+# 12347 · Acorn_Jelly
+Consumível
+Peso
+0.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "ALL_REVERSEORCISH",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Geleia de Avelã
+Consumível
+Efeito neste servidor
+itemskill "ALL_REVERSEORCISH",1;
+Peso: 0.0 # 12347
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12350
+Poção de Angeling
+# 12350 · Angeling_Potion
+Consumível
+Peso
+10.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+skilleffect "AL_BLESSING",0;
+sc_start SC_BLESSING,120000,5;
+itemskill "AL_ANGELUS",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Poção de Angeling
+Consumível
+Efeito neste servidor
+skilleffect "AL_BLESSING",0;
+sc_start SC_BLESSING,120000,5;
+itemskill "AL_ANGELUS",5;
+Peso: 10.0 Compra: 20 z # 12350
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12351
+Scream Megaphone
+# 12351 · Shout_Megaphone
+Consumível
+Peso
+5.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+itemskill "MC_LOUD",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Scream Megaphone
+Consumível
+Efeito neste servidor
+itemskill "MC_LOUD",1;
+Peso: 5.0 Compra: 20 z # 12351
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12384
+Rubi Arco-Íris
+# 12384 · Rainbow_Ruby_Water
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_FROSTMISTY",5; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Rubi Arco-Íris
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_FROSTMISTY",5; } */
+Peso: 5.0 # 12384
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12385
+Rubi Arco-Íris
+# 12385 · Rainbow_Ruby_Fire
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_CRIMSONROCK",5; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Rubi Arco-Íris
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_CRIMSONROCK",5; } */
+Peso: 5.0 # 12385
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12386
+Rubi Arco-Íris
+# 12386 · Rainbow_Ruby_Wind
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_CHAINLIGHTNING",5; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Rubi Arco-Íris
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_CHAINLIGHTNING",5; } */
+Peso: 5.0 # 12386
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12387
+Rubi Arco-Íris
+# 12387 · Rainbow_Ruby_Earth
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_EARTHSTRAIN",5; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Rubi Arco-Íris
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_war02") { itemskill "WL_EARTHSTRAIN",5; } */
+Peso: 5.0 # 12387
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12388
+Runa Raido para Iniciantes
+# 12388 · Runstone_Crush
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_CRUSHSTRIKE",1; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Runa Raido para Iniciantes
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_CRUSHSTRIKE",1; } */
+Peso: 1.0 # 12388
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12389
+Runa Wyrd para Iniciantes
+# 12389 · Runstone_Storm
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_STORMBLAST",1; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Runa Wyrd para Iniciantes
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_STORMBLAST",1; } */
+Peso: 1.0 # 12389
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12390
+Runa Berkana para Iniciantes
+# 12390 · Runstone_Millennium
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_MILLENNIUMSHIELD",1; } */
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Runa Berkana para Iniciantes
+Consumível
+Efeito neste servidor
+/* if (strcharinfo(3) == "job3_rune02") { itemskill "RK_MILLENNIUMSHIELD",1; } */
+Peso: 1.0 # 12390
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12396
+Caixa Surpresa
+# 12396 · Fools_Day_Box
+Consumível
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+.@rnd = rand(1,10);
+if (.@rnd == 1) itemskill "AL_TELEPORT",1;
+else if (.@rnd == 2) itemskill "AL_TELEPORT",3;
+else if (.@rnd == 3) percentheal 50,0;
+else if (.@rnd == 4) percentheal 0,50;
+else if (.@rnd == 5) end;
+else if (.@rnd == 6) getitem 512,1;
+else if (.@rnd == 7) itemskill "ALL_REVERSEORCISH",1;
+else if (.@rnd == 8) specialeffect2 EF_MAPPILLAR2;
+else if (.@rnd == 9) specialeffect2 EF_ANGEL2;
+else specialeffect2 EF_COIN;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Caixa Surpresa
+Consumível
+Efeito neste servidor
+.@rnd = rand(1,10);
+if (.@rnd == 1) itemskill "AL_TELEPORT",1;
+else if (.@rnd == 2) itemskill "AL_TELEPORT",3;
+else if (.@rnd == 3) percentheal 50,0;
+else if (.@rnd == 4) percentheal 0,50;
+else if (.@rnd == 5) end;
+else if (.@rnd == 6) getitem 512,1;
+else if (.@rnd == 7) itemskill "ALL_REVERSEORCISH",1;
+else if (.@rnd == 8) specialeffect2 EF_MAPPILLAR2;
+else if (.@rnd == 9) specialeffect2 EF_ANGEL2;
+else specialeffect2 EF_COIN;
+Peso: 1.0 Compra: 20 z # 12396
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12397
+Caixa Surpresa
+# 12397 · Fools_Day_Box2
+Consumível
+Peso
+1.0
+Compra
+20z
+Venda
+—
+Efeito neste servidor
+.@rnd = rand(1,10);
+if (.@rnd == 1) itemskill "TF_DETOXIFY",1;
+else if (.@rnd == 2) itemskill "TF_PICKSTONE",1;
+else if (.@rnd == 3) itemskill "BA_FROSTJOKER",1;
+else if (.@rnd == 4) itemskill "DC_SCREAM",1;
+else if (.@rnd == 5) end;
+else if (.@rnd == 6) getitem 909,1;
+else if (.@rnd == 7) itemskill "AL_RUWACH",1;
+else if (.@rnd == 8) specialeffect2 EF_BEGINASURA;
+else if (.@rnd == 9) specialeffect2 EF_MVP;
+else specialeffect2 EF_CURSEATTACK;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Caixa Surpresa
+Consumível
+Efeito neste servidor
+.@rnd = rand(1,10);
+if (.@rnd == 1) itemskill "TF_DETOXIFY",1;
+else if (.@rnd == 2) itemskill "TF_PICKSTONE",1;
+else if (.@rnd == 3) itemskill "BA_FROSTJOKER",1;
+else if (.@rnd == 4) itemskill "DC_SCREAM",1;
+else if (.@rnd == 5) end;
+else if (.@rnd == 6) getitem 909,1;
+else if (.@rnd == 7) itemskill "AL_RUWACH",1;
+else if (.@rnd == 8) specialeffect2 EF_BEGINASURA;
+else if (.@rnd == 9) specialeffect2 EF_MVP;
+else specialeffect2 EF_CURSEATTACK;
+Peso: 1.0 Compra: 20 z # 12397
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12703
+Holy Egg
+# 12703 · Holy_Egg_2
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Holy Egg
+Consumível
+Peso: 5.0 # 12703
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12706
+Biscoito da Sorte: Glória
+# 12706 · Lucky_Cookie01
+Consumível
+Peso
+10.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "PR_GLORIA",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coelho Nv 12 60.00%
+Como aparece no jogo
+Biscoito da Sorte: Glória
+Consumível
+Efeito neste servidor
+itemskill "PR_GLORIA",5;
+Peso: 10.0 # 12706
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12707
+Biscoito da Sorte: Magnificat
+# 12707 · Lucky_Cookie02
+Consumível
+Peso
+10.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Biscoito da Sorte: Magnificat
+Consumível
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",1;
+Peso: 10.0 # 12707
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12708
+Biscoito da Sorte: Impositio Manus
+# 12708 · Lucky_Cookie03
+Consumível
+Peso
+10.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "PR_IMPOSITIO",3;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Dropado por ( 1 )
+Chance real, já com a rate do servidor, para quem mata sem bônus de drop.
+Coelho Nv 12 60.00%
+Como aparece no jogo
+Biscoito da Sorte: Impositio Manus
+Consumível
+Efeito neste servidor
+itemskill "PR_IMPOSITIO",3;
+Peso: 10.0 # 12708
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12848
+Flauta de Ave
+# 12848 · Falcon_Flute
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+if (getskilllv("HT_FALCON")) {
+if (!checkoption(Option_Wug) && !checkoption(Option_Wugrider))
+setfalcon (!checkfalcon());
+}
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Flauta de Ave
+Consumível
+Efeito neste servidor
+if (getskilllv("HT_FALCON")) {
+if (!checkoption(Option_Wug) && !checkoption(Option_Wugrider))
+setfalcon (!checkfalcon());
+}
+Peso: 1.0 # 12848
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12928
+Pergaminho de Aspersio
+# 12928 · J_Aspersio_5_Scroll
+Consumível
+Peso
+1.0
+Compra
+2z
+Venda
+—
+Efeito neste servidor
+itemskill "PR_ASPERSIO",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Aspersio
+Consumível
+Efeito neste servidor
+itemskill "PR_ASPERSIO",5;
+Peso: 1.0 Compra: 2 z # 12928
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12989
+Pet Egg Scroll 6
+# 12989 · Pet_Egg_Scroll6
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pet Egg Scroll 6
+Consumível
+Peso: 1.0 # 12989
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12990
+Pet Egg Scroll 7
+# 12990 · Pet_Egg_Scroll7
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pet Egg Scroll 7
+Consumível
+Peso: 1.0 # 12990
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12991
+Pacote de Batalha
+# 12991 · Pet_Egg_Scroll8
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pacote de Batalha
+Consumível
+Peso: 1.0 # 12991
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12992
+Pacote de Aventuras
+# 12992 · Pet_Egg_Scroll9
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pacote de Aventuras
+Consumível
+Peso: 1.0 # 12992
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12993
+Pet Egg Scroll 10
+# 12993 · Pet_Egg_Scroll10
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pet Egg Scroll 10
+Consumível
+Peso: 1.0 # 12993
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #12994
+Pet Egg Scroll 11
+# 12994 · Pet_Egg_Scroll11
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Como aparece no jogo
+Pet Egg Scroll 11
+Consumível
+Peso: 1.0 # 12994
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14512
+Pergam. Chuva de Meteoros
+# 14512 · Meteor_10_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_METEOR",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergam. Chuva de Meteoros
+Consumível
+Efeito neste servidor
+itemskill "WZ_METEOR",10;
+Peso: 1.0 # 14512
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14513
+Pergaminho de Nevasca
+# 14513 · Storm_10_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_STORMGUST",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Nevasca
+Consumível
+Efeito neste servidor
+itemskill "WZ_STORMGUST",10;
+Peso: 1.0 # 14513
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14514
+Pergaminho de Ira de Thor
+# 14514 · Vermilion_10_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_VERMILION",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Ira de Thor
+Consumível
+Efeito neste servidor
+itemskill "WZ_VERMILION",10;
+Peso: 1.0 # 14514
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14515
+Pergaminho de Lex Aeterna
+# 14515 · Lex_Aeterna_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "PR_LEXAETERNA",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Lex Aeterna
+Consumível
+Efeito neste servidor
+itemskill "PR_LEXAETERNA",1;
+Peso: 1.0 # 14515
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14516
+Magnificat Scroll
+# 14516 · Magnificat_5_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Magnificat Scroll
+Consumível
+Efeito neste servidor
+itemskill "PR_MAGNIFICAT",5;
+Peso: 1.0 # 14516
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14529
+Pergaminho de Ganância
+# 14529 · Greed_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "BS_GREED",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Ganância
+Consumível
+Efeito neste servidor
+itemskill "BS_GREED",1;
+Peso: 1.0 # 14529
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14587
+Pergaminho de Consertar Armas
+# 14587 · Repair_Scroll_
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "BS_REPAIRWEAPON",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Consertar Armas
+Consumível
+Efeito neste servidor
+itemskill "BS_REPAIRWEAPON",1;
+Peso: 1.0 # 14587
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14588
+Pergaminho Bênção em Grupo
+# 14588 · Pty_Blessing_Scroll
+Consumível
+Peso
+1.0
+Compra
+10z
+Venda
+—
+Efeito neste servidor
+itemskill "CASH_BLESSING",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho Bênção em Grupo
+Consumível
+Efeito neste servidor
+itemskill "CASH_BLESSING",10;
+Peso: 1.0 Compra: 10 z # 14588
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14589
+Pergaminho Agilidade em Grupo
+# 14589 · Pty_Inc_Agi_Scroll
+Consumível
+Peso
+1.0
+Compra
+10z
+Venda
+—
+Efeito neste servidor
+itemskill "CASH_INCAGI",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho Agilidade em Grupo
+Consumível
+Efeito neste servidor
+itemskill "CASH_INCAGI",10;
+Peso: 1.0 Compra: 10 z # 14589
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14590
+Pergaminho Assumptio em Grupo
+# 14590 · Pty_Assumptio_Scroll
+Consumível
+Peso
+1.0
+Compra
+10z
+Venda
+—
+Efeito neste servidor
+itemskill "CASH_ASSUMPTIO",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho Assumptio em Grupo
+Consumível
+Efeito neste servidor
+itemskill "CASH_ASSUMPTIO",5;
+Peso: 1.0 Compra: 10 z # 14590
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14593
+Pergaminho de Amplificação Mística
+# 14593 · Magic_Power_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "HW_MAGICPOWER",10;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Pergaminho de Amplificação Mística
+Consumível
+Efeito neste servidor
+itemskill "HW_MAGICPOWER",10;
+Peso: 1.0 # 14593
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #14594
+Quagmire Scroll
+# 14594 · Quagmire_Scroll
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "WZ_QUAGMIRE",5;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Quagmire Scroll
+Consumível
+Efeito neste servidor
+itemskill "WZ_QUAGMIRE",5;
+Peso: 1.0 # 14594
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #60004
+Asa de Mosca Ilimitada
+# 60004 · Wing_Of_Fly_Inf
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Asa de Mosca Ilimitada
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 5.0 # 60004
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #60024
+Asa de Mosca do Aventureiro
+# 60024 · Wing_Of_Fly_Kit
+Consumível
+Peso
+5.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Asa de Mosca do Aventureiro
+Consumível
+Efeito neste servidor
+itemskill "AL_TELEPORT",1;
+Peso: 5.0 # 60024
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
+
+===== #60401
+Talismã do Espírito
+# 60401 · Merc_Spirit_Talisman
+Consumível
+Peso
+1.0
+Compra
+—
+Venda
+—
+Efeito neste servidor
+callfunc "F_Merc_Menu";
+O script que roda aqui: a fonte da verdade sobre o que o item faz, inclusive se foi customizado.
+Como aparece no jogo
+Talismã do Espírito
+Consumível
+Efeito neste servidor
+callfunc "F_Merc_Menu";
+Peso: 1.0 # 60401
+[dica: Discord] [dica: Instagram]
+Informações
+Informações do Servidor
+Sistema VIP
+Mercado RMT
+Eventos
+Agenda
+Temporada
+Corrida do 99/70
+Comunidade
+Rankings
+Cartas Raras
+Provador de Visual
+Guerra do Emperium
+Atualizações
+Servidor
+Início
+Database
+Projeto sem fins lucrativos
+Servidor mantido por fãs e para fãs, sem vínculo comercial. Ragnarok Online é marca registrada da Gravity Co., Ltd. Este projeto não possui afiliação com a Gravity.
+Midgard Eternal © 2026
